@@ -6,7 +6,7 @@
 ./build_macos_Yosemite_mcstas <version> [meta]
 </pre>
 
-\<version\> should be a lower-case versioning label, such as 2.2beta
+<pre><version></pre> should be a lower-case versioning label, such as 2.2beta
 
 [meta] is an optional flag for the  Mac OS and Windows oriented build scripts to assemble an install bundle with the generated packages for mcstas, components, tools, documentation etc.
 
