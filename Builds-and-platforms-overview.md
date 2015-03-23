@@ -1,1 +1,2 @@
+The image below (also available [here http://doc.mccode.org/McCode-overview.png]) shows the overall structure of the McCode tree, including how packages are interdependent.
 ![](http://doc.mccode.org/McCode-overview.png)
