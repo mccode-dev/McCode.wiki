@@ -1,6 +1,6 @@
 A simple, reactor-based example instrument for MX diffraction is the instrument file [http://trac.mccode.org/browser/trunk/mcstas-comps/examples/templateNMX.instr templateNMX.instr] of the McStas distribution.
 
-Also see [[Generating a new Laue file]]
+Also see this external [http://www.mcstas.org/download/share/Instructions_new_lau_file.pdf PDF document] on generating a new reflection list for use with Single_crystal.
 
 A snapshot of the contents dating from early 2015 is provided below and shows example use of
 * The Single_crystal component
