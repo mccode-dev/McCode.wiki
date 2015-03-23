@@ -5,3 +5,6 @@ Welcome to the McCode developer wiki!
 * [[Writing Components]]
 * [[Builds and platforms overview]]
 * [[How McStas/McXtrace works overview]]
+
+Other useful pieces of information
+* [[Single crystal - and generating its input]]
