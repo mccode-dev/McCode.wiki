@@ -1,0 +1,7 @@
+Welcome to the McCode developer wiki!
+* [[Developer literature]]
+* [[Access to the code tree]]
+* [[Building McStas/McXtrace]]
+* [[Writing Components]]
+* [[Builds and platforms overview]]
+* [[How McStas/McXtrace works overview]]
