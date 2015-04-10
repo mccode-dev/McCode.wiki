@@ -1,4 +1,7 @@
 ===McStas compiling and running===
+
+NOTA BENE: This document is "work in progress"
+
 McStas 2.1 event data and the corresponding IDF for Mantid are generated as follows using these commands from an xterm:
 
 * Compile McStas instrument code
