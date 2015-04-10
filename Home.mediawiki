@@ -8,3 +8,4 @@ Welcome to the McCode developer wiki!
 
 Other useful pieces of information
 * [[Single crystal - and generating its input]]
+* [[McStas and Mantid]]
