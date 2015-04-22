@@ -34,11 +34,11 @@ qmake -spec macx-g++ qscintilla.pro
 make
 make install
 
-5 or 6) ugly hack
+5) link QT libs
 
 sudo ln -s /Users/McCode/anaconda/lib/libQt* /usr/lib
 
-5 or 6) make % install PyQt bindings for QScintilla
+6) make % install PyQt bindings for QScintilla
 
 (start a NEW TERMINAL: TERM02)
 which python (must be the anaconda one)
