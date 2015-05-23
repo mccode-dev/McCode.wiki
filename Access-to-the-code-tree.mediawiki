@@ -30,19 +30,9 @@ README - General README doc
 
 build_debs_mcxtrace
 
-'''build_macos_Lion_mcstas''' - OS X Lion
-
-build_macos_Lion_mcxtrace
-
 '''build_macos_Maverics_mcstas''' - OS X Maverics
 
 build_macos_Maverics_mcxtrace
-
-'''build_macos_Mountain_Lion_mcstas''' - OS X Mountain Lion
-
-build_macos_Mountain_Lion_mcxtrace
-
-'''build_macos_SnowLeopard_mcstas''' - OS X Snow Leopard
 
 '''build_macos_Yosemite_mcstas''' - OS X Yosemite
 
