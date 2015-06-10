@@ -34,29 +34,27 @@ In a few sections, you'll be able to visualize the finished instrument and send 
 AT (0, 0, 0) ABSOLUTE
 </pre>
 
-* Go to the "Insert -> Optics" menu and select "Arm". Now enter the info you need. Name the arm something like "arm_source" perhaps. It should be located at <code>(0, 0, 1E-9)</code> rather than <code>(0, 0, 0)</code> and it should be <code>RELATIVE origin</code> rather than <code>RELATIVE ABSOLUTE</code>. You could also just make it <code>RELATIVE PREVIOUS</code>. Just leave the rotation as it is. Congrats! You've added your first component without reading any documentation what so ever!
+* Go to the "Insert -> Optics" menu and select "Arm". Now enter the info you need. Name the arm something like "arm_source" perhaps. It should be located at <code>(0, 0, 1E-9)</code> rather than <code>(0, 0, 0)</code> and it should be <code>RELATIVE origin</code> rather than <code>RELATIVE ABSOLUTE</code>. You could also just make it <code>RELATIVE PREVIOUS</code>. Just leave the rotation as it is. Congrats - you've added your first component without reading any documentation what so ever.
 
 * Now lay out the rest of the components one by one, as visualized in the sketch above. When you select "Insert -> Source -> Source_simple" or "Insert -> Optics -> Slit", for example, you are shown the relevant documentation for that component in the dialog window. This should help to figure out what parameters to use, and how to use them. (Please note that many of them may not required for the instrument to work.) 
 
-* Place the components relative to eachother according to the sketch above.
+* Place the components relative to each other according to the sketch above.
 
 * If you do get stuck or fed up, here is the link to the solution that works (tested with mcstas 2.2). --> [[tutorial_SANS.instr]]
 
 A bit of Discussion: 
 
-As you may have gleamed from the sketch above, mcstas requires a couple of "virtual" components that don't seem to do anything, such as "Progress_bar()" and "Arm()". These do indeed not affect the simulated neutrons, but they take the place of the stopwatches and gears-and-wheels of real life instruments. mcstas also gives you the option of measuring anything, anywhere, by means of monitors. This is a very convenient way to check various properties of the propagated neutrons at various places of the beamline, before and after the virtual sample.
+As you may have gleamed from the sketch above, mcstas requires a couple of "virtual" components that don't seem to do anything, such as "Progress_bar()" and "Arm()". These do indeed not affect the simulated neutrons, but they take the place of the stopwatches and gears-and-wheels of real life instruments. mcstas also gives you the option of measuring anything, anywhere, by means of monitors. This is a very convenient way to check various properties of the propagated neutrons at various places of the beamline, before and after the sample, etc.
 
-Components are usually laid out RELATIVE to one another. We prefer to reference components to one another like this, because this means that if one changes position or orientation, all of the components down the line also translate and/or rotate accordingly. This is particularly useful for variable collimation, sample and detector distances, or for defining the rotational axes of spectrometers.
-
-Each component instance has a "name" and a "type". For example, the source could have the name "source" and the type "Source_simple". YOU get to decide the name, but the type must be selected from a number of pre defined options - existing components that people have written over the years. For example, there are a number of sources available, you can find them in the menu "Insert -> Source -> ..." of the instrument editor.
+Components are usually laid out RELATIVE to one another. This means that if a component changes position or orientation, all of the components down the line also translate and/or rotate accordingly. This is particularly useful for variable collimation, sample and detector distances, or for defining the rotational axes of spectrometers.
 
 Headache removals:
 
 * Neutrons are propagated along Z-axis, because that is how the components are written.
-* It is extremely important to note that components may NOT be placed on top of each other. This means that when you want components in essentially the same place, you can not have that. What you CAN have, is a very small space between them, for example the distance 1E-9 (m).
+* It is extremely important to note that components may NOT be placed on top of each other. This is why we put a very small space between them instead (see above).
 * Exception: Arm() is an exception to the above.
 * Warning: Only a single Progress_bar is allowed in your instrument definition.
-* Warning: Only a single neutron source is allowed, too. 
-* Components MUST be placed chronologically from the neutron's perspective, and sequentially from mcstas instrument definition perspective. 
+* Warning: Only a single neutron source is allowed.
+* Components must be placed chronologically from the neutron's perspective, and sequentially from the mcstas instrument definition perspective. 
 * When referencing components, we must reference to the component name, NOT the component type. A common error.
-* Each and every monitor MUST have a "filename="myfilename" parameter value, because that part isn't automatic.
+* Each and every monitor MUST have a "filename="some_file.dat" parameter value, because that part isn't automatic.
