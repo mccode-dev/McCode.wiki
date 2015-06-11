@@ -40,11 +40,21 @@ However, don't worry too much about all this - the gui will teach you how to do 
 
 Now insert the following components and enter their relative positions according to the sketch above.
 
-* "Insert -> Source -> Source_simple". Use the parameters <code>radius=0.02</code>, <code>dist=3</code>, <code>focus_xy=0.01</code>, <code>focus_yh=0.01</code>, <code>lambda0=6</code>, <code>dlambda=0.05</code> and <code>flux=1E8</code>.
+* "Insert -> Source -> Source_simple". Use the parameters <code>radius=0.02</code>, <code>dist=3</code>, <code>focus_xy=0.01</code>, <code>focus_yh=0.01</code>, <code>lambda0=6</code>, <code>dlambda=0.05</code> and <code>flux=1E8</code>. After you have inserted the component, you must delete all other parameters! (Delete these: <code>yheight</code>, <code>xwidth</code>, <code>E0</code>,<code>dE</code>,<code>gauss</code>,<code>target_index</code>.) And you must also delete any comma between the last parameter and the exit parentheses.
 
-* "Insert -> Optics -> Slit" twice, make them of  <code>radius=0.05</code>.
+* "Insert -> Optics -> Slit" twice, make them of  <code>radius=0.005</code> and delete the rest of the parameters (including the excess comma), as above. Select different names for each slit. Position the slits correctly in the z direction according to the sketch. Delete the ROTATED line. (This makes your instrument really neat and easy to read.)
 
-* "Insert -> Samples -> S
+* "Insert -> Sample -> Sans_spheres". Use the default values for <code>R</code>, <code>Phy</code>, <code>Delta_rho</code> and <code>sigma_abs</code>. Use <code>xwidth=0.01</code>, <code>yheight=0.01</code> and <code>zdepth=0.005</code>. After inserting the component into the instrument definition, delete all other parameters.
+
+* "Insert -> Optics -> Beamstop". Use <code>radius=0.02</code> and delete all other parameters after inserting the component.
+
+* "Insert -> Monitor -> PSD_monitor". Use <code>nx=128</code>, <code>ny=128</code>, <code>filename="PSD_mon.dat"</code>, <code>xmin=-0.05</code>, <code>xmax=0.05</code>, <code>ymin=-0.05</code> and <code>ymax=0.05</code>. Delete the rest. NOTE: Please be careful with the filename. It must be in quotes (<code>"</code>), it must have a unique name, and it must be there.
+
+* "Insert -> Monitor -> L_monitor". Make it the same size as the PSD monitor above. Use <code>nL=1000</code>, , <code>Lmin=5.5</code> and <code>Lmax=6.5</code>.
+
+* "Insert -> Monitor -> PSD_monitor_rad". Use <code>filename="psd_rad.dat"</code>, <code>filename_av="psd_rad_av.dat"</code> and <code>rmax=0.6</code>.
+
+* "Insert -> Contrib -> SANSQMonitor". Use <code>RFilename="RDetector"</code>, <code>qFilename="QDetector"</code>, <code>NumberOfBins=100</code>, <code>RadiusDetector=0.6</code> and <code>DistanceFromSample=5.8</code>.
 
 * If you do get stuck or fed up, here is the link to the solution that works (tested with mcstas 2.2). --> [[tutorial_SANS.instr]]
 
@@ -56,11 +66,16 @@ Components are usually laid out RELATIVE to one another. This means that if a co
 
 Headache removals:
 
-* Neutrons are propagated along Z-axis, because that is how the components are written.
-* It is extremely important to note that components may NOT be placed on top of each other. This is why we put a very small space between them instead (see above).
-* Exception: Arm() is an exception to the above.
+* All components must have unique names, although components of the same type are often allowed.
+* Neutrons are propagated along Z-axis.
+* Components may NOT be placed on top of each other. This is why we put a very small space between them instead (see above). Exception: Arm() and Progress_bar() are exceptions to the above.
 * Warning: Only a single Progress_bar is allowed in your instrument definition.
 * Warning: Only a single neutron source is allowed.
 * Components must be placed chronologically from the neutron's perspective, and sequentially from the mcstas instrument definition perspective. 
-* When referencing components, we must reference to the component name, NOT the component type. A common error.
+* When referencing component names to specify the position of other components down the line, you must reference to the component name, NOT the component type. A common error.
 * Each and every monitor MUST have a "filename="some_file.dat" parameter value, because that part isn't automatic.
+
+
+
+#### Run a simulation and plot results
+
