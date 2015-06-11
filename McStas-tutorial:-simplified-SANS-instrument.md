@@ -50,13 +50,19 @@ Now insert the following components and enter their relative positions according
 
 If you do get stuck or make a mistake by accident, here is the link to the solution that works (tested with mcstas 2.2). --> [[tutorial_SANS.instr]]
 
-A bit of Discussion: 
+**A few notes:** 
 
 As you may have gleamed from the sketch above, mcstas requires a couple of "virtual" components that don't seem to do anything, such as "Progress_bar()" and "Arm()". These do indeed not affect the simulated neutrons, but they take the place of the stopwatches and gears-and-wheels of real life instruments. mcstas also gives you the option of measuring anything, anywhere, by means of monitors. This is a very convenient way to check various properties of the propagated neutrons at various places of the beamline, before and after the sample, etc.
 
 Components are usually laid out RELATIVE to one another. This means that if a component changes position or orientation, all of the components down the line also translate and/or rotate accordingly. This is particularly useful for variable collimation, sample and detector distances, or for defining the rotational axes of spectrometers.
 
-Headache removals:
+**A few extras:**
+
+Take a look at your sample definition. If you put the word <code>SPLIT</code> before the word <code>COMPONENT</code>, this will significantly improve statistics for your simulations below.
+
+Debugging mcstas instruments takes place by pressing "Run" and then seeing what happens in the "Simulation" tab in the main mcgui-py window. If you see strange messages with errors and linenumbers, something is amiss. Use this information to look at your instrument and try to spot errors and correct them. It's usually things along the lines of a misplaced comma, the use of non-unique component names, or illegal positioning of components relative to one another (see below).
+
+**Headache removers:**
 
 * All components must have unique names, although components of the same type are often allowed.
 * Neutrons are propagated along Z-axis.
