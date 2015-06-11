@@ -10,34 +10,41 @@ This tutorial uses the mcgui-py python tool for editing and simulating a basic, 
 #### Getting started
 
 * Run "mcgui-py" in a terminal (or the mcstas command line environment on Windows)
-* Select the menu "File -> New Instrument..." to create a new instrument. (Tip: Create a new directory and put the instrument file inside it. This eases the work or keeping track of multiple instrument versions and simulation runs later on.) (Example name: tutorial_SANS.)
+* Select the menu "File -> New Instrument..." to create a new instrument. (Tip: Create a new directory and put the instrument file inside it. This eases the work or keeping track of multiple instrument versions and simulation runs later on.) (Example: tutorial_SANS.)
 * Open the instrument editor (it may already be open).
 * If the instrument is blank, you should copy-paste the following instrument template into the instrument editor: [[template_instrument_basic]].
 * Header - name your instrument: Replace the (instrument name) text at the top of the header section with the instrument name.
-* Body - define your instrument: After the words "DEFINE INSTRUMENT" just below the header section, replace the current text with your instrument name, followed by parentheses "()". You may delete the parameter definition Par1=1 inside the parentheses, or leave it as is. (Example: "DEFINE INSTRUMENT tutorial_SANS()")
-* Fill out/delete the rest of the instrument header sections.
+* Body - define your instrument: After the words "<code>DEFINE INSTRUMENT</code>" just below the header section, replace the current text with your instrument name, followed by parentheses "<code>()</code>". You may delete the parameter definition <code>Par1=1</code> inside the parentheses, or leave it as is. (Example: "<code>DEFINE INSTRUMENT tutorial_SANS()</code>")
+* Fill out/delete the rest of the instrument header section.
 * Press ctr-s to save.
 
 #### Instrument sketch
 
-Scientists may have an idealized vision of their instrument, which helps them imagine how it works and what it could do. However, as a computer program, mcstas only thinks in terms of lines of coded text. It looks modest, but really isn't: 
+Scientists often have an idealized vision of their instrument (upper region). As a computer program, mcstas understands lines of coded text (lower region). The words are the names of the mcstas component types, and the numbers are the distance in the z-direction that components are placed, relative to the previous component. Each component has a name as well as a type - the words in the sketch refer to the type. The name is optional.
 
 ![Sketch of a simplified SANS instrument](https://github.com/McStasMcXtrace/McCode/blob/master/doc/tutorial_SANS/tut_01.png)
 
-The words are the names of the mcstas component types, and the numbers are the distance in the z-direction that components are placed, relative to the previous one.
-
 #### Inserting components
 
-* Put the cursor below this section in the middle of the instrument body: 
-<pre>COMPONENT origin = Progress_bar()
-AT (0, 0, 0) ABSOLUTE
-</pre>
+A component is defined by using the keyword "<code>COMPONENT</code>" following by the name, an equals symbol "<code>=</code>", the type, and finally a open-close parentheses "<code>()</code>". Then, a position is specified using the word "<code>AT</code>" followed by an x- y- z coordinate specification and finally the word "<code>RELATIVE</code>" followed by the name of another component above the current one, or the keyword "<code>PREVIOUS</code>", in order to specify relative position. The keyword "<code>ABSOLUTE</code>" in place of <code>PREVIOUS</code> or a component name should only be used for the first component, usually a <code>Progress_bar</code>.
 
-* Go to the "Insert -> Optics" menu and select "Arm". Now enter the info you need. Name the arm something like "arm_source" perhaps. It should be located at <code>(0, 0, 1E-9)</code> rather than <code>(0, 0, 0)</code> and it should be <code>RELATIVE origin</code> rather than <code>RELATIVE ABSOLUTE</code>. You could also just make it <code>RELATIVE PREVIOUS</code>. Just leave the rotation as it is. Congrats - you've added your first component without reading any documentation what so ever.
+Within the parentheses following the component type, parameter values are specified
 
-* Now lay out the rest of the components one by one, as visualized in the sketch above. When you select "Insert -> Source -> Source_simple" or "Insert -> Optics -> Slit", for example, you are shown the relevant documentation for that component in the dialog window. This should help to figure out what parameters to use, and how to use them. (Please note that many of them may not required for the instrument to work.) 
+However, don't worry too much about all this - the gui will teach you how to do it.
 
-* Place the components relative to each other according to the sketch above.
+* Put the cursor below the progress bar specification in the middle of the instrument body text. 
+
+* Go to the "Insert -> Optics" menu and select "Arm". Name the arm something like "<code>arm_source</code>". You can position it <code>RELATIVE origin</code> rather than <code>RELATIVE PREVIOUS</code>. Press enter or click Insert. Congrats - you have added your first component without reading any documentation what so ever :)
+
+* Ignore the <code>ROTATED</code> part - this is SANS and we don't rotate anything in this tutorial. In fact, you can delete all lines that start with <code>ROTATED</code>.
+
+Now insert the following components and enter their relative positions according to the sketch above.
+
+* "Insert -> Source -> Source_simple". Use the parameters <code>radius=0.02</code>, <code>dist=3</code>, <code>focus_xy=0.01</code>, <code>focus_yh=0.01</code>, <code>lambda0=6</code>, <code>dlambda=0.05</code> and <code>flux=1E8</code>.
+
+* "Insert -> Optics -> Slit" twice, make them of  <code>radius=0.05</code>.
+
+* "Insert -> Samples -> S
 
 * If you do get stuck or fed up, here is the link to the solution that works (tested with mcstas 2.2). --> [[tutorial_SANS.instr]]
 
