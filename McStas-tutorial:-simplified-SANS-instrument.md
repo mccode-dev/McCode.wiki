@@ -1,4 +1,4 @@
-In this tutorial, you will write a simplified SANS instrument. When you have completed this tutorial, you will have learned the basics of the mcstas tool.
+In this tutorial, you will write a simplified SANS instrument. When you have completed this tutorial, you will have learned the basics of mcstas.
 
 * Time: A couple of hours.
 * Requirements: mcstas 2.2 or newer.
