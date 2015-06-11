@@ -16,35 +16,31 @@ In this tutorial, you will write a simplified SANS instrument. When you have com
 
 #### Instrument sketch
 
-Scientists often have an idealized vision of their instrument (upper region). As a computer program, mcstas understands lines of coded text (lower region). The words are the names of the mcstas component types, and the numbers are the distance in the z-direction that components are placed, relative to the previous component. Each component has a name as well as a type - the words in the sketch refer to the type. The name is optional.
+Scientists often have an idealized vision of their instrument. As a computer program, mcstas understands lines of coded text. These two views are indicated in the sketch. 
+
+The words are the names of the mcstas component types, and the numbers are the distance in the z-direction that components are placed with respect to each other. Each component has a unique "name" in addition to its "type", and the words in the sketch refer to the type. The name is optional.
 
 ![Sketch of a simplified SANS instrument](https://github.com/McStasMcXtrace/McCode/blob/master/doc/tutorial_SANS/tut_01.png)
 
 #### Inserting components
 
-A component is defined by using the keyword "<code>COMPONENT</code>" following by the name, an equals symbol "<code>=</code>", the type, and finally a open-close parentheses "<code>()</code>". Then, a position is specified using the word "<code>AT</code>" followed by an x- y- z coordinate specification and finally the word "<code>RELATIVE</code>" followed by the name of another component above the current one, or the keyword "<code>PREVIOUS</code>", in order to specify relative position. The keyword "<code>ABSOLUTE</code>" in place of <code>PREVIOUS</code> or a component name should only be used for the first component, usually a <code>Progress_bar</code>.
-
-Within the parentheses following the component type, parameter values are specified
-
-However, don't worry too much about all this - the gui will teach you how to do it.
-
 * Put the cursor below the progress bar specification in the middle of the instrument body text. 
 
-* Go to the "Insert -> Optics" menu and select "Arm". Name the arm something like "<code>arm_source</code>". You can position it <code>RELATIVE origin</code> rather than <code>RELATIVE PREVIOUS</code>. Press enter or click Insert. Congrats - you have added your first component without reading any documentation what so ever :)
+* Go to the the menu "Insert -> Optics" and select "Arm". Name the arm something like "<code>arm_source</code>". You can position it <code>RELATIVE origin</code> rather than <code>RELATIVE PREVIOUS</code> (since <code>origin</code> is the name of the <code>Progress_bar</code> above the Arm). Press enter or click "Insert". Congrats - you have added your first component without reading any documentation what so ever :)
 
-* Ignore the <code>ROTATED</code> part - this is SANS and we don't rotate anything in this tutorial. In fact, you can delete all lines that start with <code>ROTATED</code>.
+* You can delete all lines that start with <code>ROTATED</code>.
 
 Now insert the following components and enter their relative positions according to the sketch above.
 
 * "Insert -> Source -> Source_simple". Use the parameters <code>radius=0.02</code>, <code>dist=3</code>, <code>focus_xy=0.01</code>, <code>focus_yh=0.01</code>, <code>lambda0=6</code>, <code>dlambda=0.05</code> and <code>flux=1E8</code>. After you have inserted the component, you must delete all other parameters! (Delete these: <code>yheight</code>, <code>xwidth</code>, <code>E0</code>,<code>dE</code>,<code>gauss</code>,<code>target_index</code>.) And you must also delete any comma between the last parameter and the exit parentheses.
 
-* "Insert -> Optics -> Slit" twice, make them of  <code>radius=0.005</code> and delete the rest of the parameters (including the excess comma), as above. Select different names for each slit. Position the slits correctly in the z direction according to the sketch. Delete the ROTATED line. (This makes your instrument really neat and easy to read.)
+* "Insert -> Optics -> Slit" twice, make them of  <code>radius=0.005</code> and delete the rest of the parameters (including the excess comma), as above. Select a different name for each slit. Position the slits correctly in the z direction according to the sketch.
 
 * "Insert -> Sample -> Sans_spheres". Use the default values for <code>R</code>, <code>Phy</code>, <code>Delta_rho</code> and <code>sigma_abs</code>. Use <code>xwidth=0.01</code>, <code>yheight=0.01</code> and <code>zdepth=0.005</code>. After inserting the component into the instrument definition, delete all other parameters.
 
 * "Insert -> Optics -> Beamstop". Use <code>radius=0.02</code> and delete all other parameters after inserting the component.
 
-* "Insert -> Monitor -> PSD_monitor". Use <code>nx=128</code>, <code>ny=128</code>, <code>filename="PSD_mon.dat"</code>, <code>xmin=-0.05</code>, <code>xmax=0.05</code>, <code>ymin=-0.05</code> and <code>ymax=0.05</code>. Delete the rest. NOTE: Please be careful with the filename. It must be in quotes (<code>"</code>), it must have a unique name, and it must be there.
+* "Insert -> Monitor -> PSD_monitor". Use <code>nx=128</code>, <code>ny=128</code>, <code>filename="PSD_mon.dat"</code>, <code>xmin=-0.05</code>, <code>xmax=0.05</code>, <code>ymin=-0.05</code> and <code>ymax=0.05</code>. Delete the rest. NOTE: Please be careful with the filename. It must be in quotes (<code>"</code>), it must have a unique name, and it must be there. All monitors are like that.
 
 * "Insert -> Monitor -> L_monitor". Make it the same size as the PSD monitor above. Use <code>nL=1000</code>, , <code>Lmin=5.5</code> and <code>Lmax=6.5</code>.
 
@@ -52,7 +48,7 @@ Now insert the following components and enter their relative positions according
 
 * "Insert -> Contrib -> SANSQMonitor". Use <code>RFilename="RDetector"</code>, <code>qFilename="QDetector"</code>, <code>NumberOfBins=100</code>, <code>RadiusDetector=0.6</code> and <code>DistanceFromSample=5.8</code>.
 
-* If you do get stuck or fed up, here is the link to the solution that works (tested with mcstas 2.2). --> [[tutorial_SANS.instr]]
+If you do get stuck or make a mistake by accident, here is the link to the solution that works (tested with mcstas 2.2). --> [[tutorial_SANS.instr]]
 
 A bit of Discussion: 
 
