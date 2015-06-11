@@ -1,8 +1,4 @@
-In this tutorial, you will write a simplified SANS instrument from scratch, simulate neutrons and transform the raw results into q-space. In the process, you will acquaint yourself with a few mcstas best practices. 
-
-Instrument code examples will be provided for you to prevent you from getting stuck. When you have completed this tutorial, you will have learned the basics of the mcstas tool.
-
-This tutorial uses the mcgui-py python tool for editing and simulating a basic, idealized instrument. The tool is a rewrite of the original and ever popular mcgui. The tool provides an easy interface for inserting components into your instrument, automatically giving you the right parameter names and default values, for your particular version of mcstas.
+In this tutorial, you will write a simplified SANS instrument. When you have completed this tutorial, you will have learned the basics of the mcstas tool.
 
 * Time: A couple of hours.
 * Requirements: mcstas 2.2 or newer.
