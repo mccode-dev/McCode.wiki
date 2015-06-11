@@ -10,12 +10,13 @@ This tutorial uses the mcgui-py python tool for editing and simulating a basic, 
 #### Getting started
 
 * Run "mcgui-py" in a terminal (or the mcstas command line environment on Windows)
-* Select the menu "File -> New..." to create a new instrument. (Tip: Create a new directory and put the instrument file inside it. This eases the work or keeping track of multiple instrument versions and simulation runs later on.)
+* Select the menu "File -> New Instrument..." to create a new instrument. (Tip: Create a new directory and put the instrument file inside it. This eases the work or keeping track of multiple instrument versions and simulation runs later on.) (Example name: tutorial_SANS.)
 * Open the instrument editor (it may already be open).
 * If the instrument is blank, you should copy-paste the following instrument template into the instrument editor: [[template_instrument_basic]].
-* Header - name your instrument: Replace the (instrument name) text at the top of the header section with the instrument name. (Example name: tutorial_SANS.)
-* Body - define your instrument: After the words "DEFINE INSTRUMENT" just below the header section, replace the current text with your instrument name. You may delete the parameter definition (Par1=1) if you like, but the instrument name must always be followed by a paranthesies "()", otherwise it wont work. (Example: "DEFINE INSTRUMENT tutorial_SANS()")
-* Fill out the rest of the instrument header sections (or just leave/delete them for this tutorial)
+* Header - name your instrument: Replace the (instrument name) text at the top of the header section with the instrument name.
+* Body - define your instrument: After the words "DEFINE INSTRUMENT" just below the header section, replace the current text with your instrument name, followed by parentheses "()". You may delete the parameter definition Par1=1 inside the parentheses, or leave it as is. (Example: "DEFINE INSTRUMENT tutorial_SANS()")
+* Fill out/delete the rest of the instrument header sections.
+* Press ctr-s to save.
 
 #### Instrument sketch
 
