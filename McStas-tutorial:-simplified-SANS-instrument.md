@@ -17,15 +17,13 @@ This tutorial uses the mcgui-py python tool for editing and simulating a basic, 
 * Body - define your instrument: After the words "DEFINE INSTRUMENT" just below the header section, replace the current text with your instrument name. You may delete the parameter definition (Par1=1) if you like, but the instrument name must always be followed by a paranthesies "()", otherwise it wont work. (Example: "DEFINE INSTRUMENT tutorial_SANS()")
 * Fill out the rest of the instrument header sections (or just leave/delete them for this tutorial)
 
-Now you are ready to design your instrument and think a little about how it should look and what components go into it.
-
 #### Instrument sketch
 
 Scientists may have an idealized vision of their instrument, which helps them imagine how it works and what it could do. However, as a computer program, mcstas only thinks in terms of lines of coded text. It looks modest, but really isn't: 
 
-(instrument sketch here)
+![Sketch of a simplified SANS instrument](https://github.com/McStasMcXtrace/McCode/blob/master/doc/tutorial_SANS/tut_01.png)
 
-In a few sections, you'll be able to visualize the finished instrument and send neutron beams through it - live! But first, in the following sections you have to take good care that the coded text is 100% correct, otherwise it will not work. A single missing white-space, misplaced comma or inconsistent use of Capitalisation, will make the entire instrument incomprehensible to the instrument compiler. (Compile time errors are printed to the "Simulation" tab in the main window of mcgui... compile time is when you click "Run" or the "Compile Instrument" menu.)).
+The words are the names of the mcstas component types, and the numbers are the distance in the z-direction that components are placed, relative to the previous one.
 
 #### Inserting components
 
