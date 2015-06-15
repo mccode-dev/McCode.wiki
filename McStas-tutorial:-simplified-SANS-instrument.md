@@ -86,7 +86,7 @@ If you get errors simulating, or if nothing happens when you click Plot, then re
 
 * After some time you will see that the simulation has completed. 
 
-* Press "Plot". Press "l" to view your results in log scale. You should now be able to witness the nice rings of a SANS results (pgplot).
+* Press "Plot". Press "l" to view your results in log scale. You should now be able to witness the characteristic "rings" of the simulated SANS results.
 
 * Press q AND close the window with the mouse to exit pgplot.
 
