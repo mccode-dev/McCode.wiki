@@ -62,7 +62,7 @@ COMPONENT sansspheres = SANSSpheres(
     xwidth=0.01, 
     yheight=0.01, 
     zdepth=0.005, 
-    SampleToDetectorDistance=3.8, 
+    SampleToDetectorDistance=5.8, 
     DetectorRadius=1)
 AT (0, 0, 0.2) RELATIVE PREVIOUS
 
@@ -74,15 +74,15 @@ COMPONENT psd_monitor = PSD_monitor(
     nx=90, 
     ny=90, 
     filename="PSD_mon.dat",
-    xwidth=1, 
-    yheight=1)
-AT (0, 0, 1) RELATIVE PREVIOUS
+    xwidth=1.2, 
+    yheight=1.2)
+AT (0, 0, 3) RELATIVE PREVIOUS
 
 COMPONENT l_monitor = L_monitor( 
     nL=1000, 
     filename="L_mon.dat", 
-    xwidth=1, 
-    yheight=1, 
+    xwidth=1.2, 
+    yheight=1.2, 
     Lmin=5.5, 
     Lmax=6.5, 
     restore_neutron=0)
@@ -101,7 +101,7 @@ COMPONENT sansqmonitor = SANSQMonitor(
     NumberOfBins=100, 
     restore_neutron=0, 
     RadiusDetector=0.6, 
-    DistanceFromSample=3.8)
+    DistanceFromSample=5.8)
 AT (0, 0, 1E-9) RELATIVE PREVIOUS
 
 FINALLY
