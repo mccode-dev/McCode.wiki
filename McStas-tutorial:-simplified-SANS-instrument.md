@@ -42,7 +42,7 @@ Now insert the following components sequentially. Give each component a unique n
 
 * "Insert -> Optics -> Beamstop". Use <code>radius=0.02</code> and delete all other parameters after inserting the component.
 
-* "Insert -> Monitor -> PSD_monitor". Use <code>nx=128</code>, <code>ny=128</code>, <code>filename="PSD_mon.dat"</code>, <code>xwidth=1</code> and <code>yheight=1</code>. Delete the rest. WARNING: <code>filename</code> value must be in quotes <code>"..."</code>!
+* "Insert -> Monitor -> PSD_monitor". Use <code>nx=128</code>, <code>ny=128</code>, <code>filename="PSD_mon.dat"</code>, <code>xwidth=1.2</code> and <code>yheight=1.2</code>. Delete the rest. WARNING: the <code>filename</code> value must be in quotes <code>"..."</code>!
 
 * "Insert -> Monitor -> L_monitor". Make it the same as the PSD monitor above (but use a new filename, also in quotes). Use <code>nL=1000</code>, , <code>Lmin=5.5</code> and <code>Lmax=6.5</code>.
 
