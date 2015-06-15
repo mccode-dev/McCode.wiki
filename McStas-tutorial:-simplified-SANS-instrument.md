@@ -51,7 +51,7 @@ Now insert the following components sequentially. Give each component a unique n
 
 * Press ctr-s to save. 
 
-Keep reading to learn a few mcstas tricks and tips which may help you debug your instrument. If results do not appear, it is due to small mistakes in the code.
+Keep reading to learn a few mcstas tricks and tips which may help you debug your instrument. If results do not appear, it is probably due to small yet typical mistakes in the code.
 
 You may also skip directly to the "Simulate and Plot" section. Here's is the link to the solution that works (tested with mcstas 2.2). --> [[tutorial_SANS.instr]].
 
