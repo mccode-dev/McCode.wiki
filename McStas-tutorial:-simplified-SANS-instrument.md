@@ -50,7 +50,9 @@ Now insert the following components sequentially. Give each component a unique n
 
 * "Insert -> Contrib -> SANSQMonitor". Use <code>RFilename="RDetector"</code>, <code>qFilename="QDetector"</code>, <code>NumberOfBins=100</code>, <code>RadiusDetector=0.6</code> and <code>DistanceFromSample=5.8</code>.
 
-If you do get stuck or make a mistake by accident, here is the link to the solution that works (tested with mcstas 2.2). --> [[tutorial_SANS.instr]]
+* Press ctr-s to save.
+
+If you do get stuck or make a mistake by accident, here is the link to the solution that works (tested with mcstas 2.2). --> [[tutorial_SANS.instr]]. You may now skip to the "Simulate and Plot" section below, or keep reading the notes and headache removers...
 
 **A few notes:** 
 
@@ -75,7 +77,16 @@ Debugging mcstas instruments takes place by pressing "Run" and then seeing what 
 * When referencing component names to specify the position of other components down the line, you must reference to the component name, NOT the component type. A common error.
 * Each and every monitor MUST have a "filename="some_file.dat" parameter value, because that part isn't automatic.
 
-
-
 #### Run a simulation and plot results
 
+If you get errors simulating, or if nothing happens when you click Plot, then refer to the tested example above.
+
+* In the mcgui-py main window, click "Run...". A dialog box will open. Set the number of neutrons to 10000000 (10^8). Click "Start".
+
+* After some time you will see that the simulation has completed. 
+
+* Press "Plot". Press "l" to view your results in log scale. You should now witness the nice SANS results which appear in a new window (pgplot).
+
+* Press q AND close the window with the mouse to exit pgplot.
+
+You have now completed this simple tutorial, and you should be able to experiment and run experiments. Remember, one of the best places to look for answers is in the rather large library of (mostly) working instruments that are distributed with mcstas. These are accessed through the menu "File -> New from Template...".
