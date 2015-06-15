@@ -90,4 +90,4 @@ If you get errors simulating, or if nothing happens when you click Plot, then re
 
 * Press q AND close the window with the mouse to exit pgplot.
 
-You have now completed this simple tutorial, and you should be able to experiment and run experiments. Remember, one of the best places to look for answers is in the rather large library of (mostly) working instruments that are distributed with mcstas. These are accessed through the menu "File -> New from Template...".
+You have now completed this simple tutorial, and you should be able to create and/or modify your instruments, and run simulations. Remember, one of the best places to look for answers is in the library of instruments that are distributed with mcstas. These are accessed through the menu "File -> New from Template...".
