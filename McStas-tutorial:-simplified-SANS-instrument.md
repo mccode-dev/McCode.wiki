@@ -49,9 +49,11 @@ Now insert the following components sequentially. Give each component a unique n
 
 * "Insert -> Contrib -> SANSQMonitor". Use <code>RFilename="RDetector"</code>, <code>qFilename="QDetector"</code>, <code>NumberOfBins=100</code>, <code>RadiusDetector=0.6</code> and <code>DistanceFromSample=5.8</code>.
 
-* Press ctr-s to save.
+* Press ctr-s to save. 
 
-If you do get stuck or make a mistake by accident, here is the link to the solution that works (tested with mcstas 2.2). --> [[tutorial_SANS.instr]]. You may now skip to the "Simulate and Plot" section below, or keep reading the notes and headache removers...
+Keep reading to learn a few mcstas tricks and tips which may help you debug your instrument. If results do not appear, it is due to small mistakes in the code.
+
+You may also skip directly to the "Simulate and Plot" section. Here's is the link to the solution that works (tested with mcstas 2.2). --> [[tutorial_SANS.instr]].
 
 **A few notes:** 
 
