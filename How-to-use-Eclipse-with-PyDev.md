@@ -19,6 +19,8 @@
 5. Click the button on the right called "Quick Auto-Config".
 6. Apply and OK.
 
+This must be done for each new workspace you use. 
+
 ***
 
 * develop a mcstas program with PyDev: 
