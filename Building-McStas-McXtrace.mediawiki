@@ -1,6 +1,6 @@
 <h2>Building McStas McXtrace</h2>
 
-* Use the instructions in the page <ln>https://github.com/McStasMcXtrace/McCode</ln> to check out an SVN or git working copy.
+* Use the instructions in the page https://github.com/McStasMcXtrace/McCode to check out an SVN or git working copy.
 * Install needed dependencies from the file BUILD_DEPS.TXT
 * Use one of the top-level build scripts to start a build, such as
 
