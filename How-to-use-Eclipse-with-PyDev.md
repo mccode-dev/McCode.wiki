@@ -6,7 +6,8 @@
 
 * install PyDev: 
 
-1. Follow the "Installing with the update site" instructions here: http://www.pydev.org/manual_101_install.html
+1. Start up Eclipse and open this link in a browser: http://www.pydev.org/manual_101_install.html
+2. On the website, scroll down and follow the instructions in the chapter called "Installing with the update site".
 
 ***
 
