@@ -25,10 +25,8 @@ Download and install mcsimulator:
 
 Set user rights to www-data for everything:
 
-    $ sudo chown -R www-data:www-data mcvenv
-    $ sudo chmod -R g+w mcvenv
-    $ sudo chown -R www-data:www-data McWeb
-    $ sudo chmod -R g+w McWeb
+    $ sudo chown -R www-data:www-data mcvenv McWeb
+    $ sudo chmod -R g+w mcvenv McWeb
 
 ### CONFIGURE
 
