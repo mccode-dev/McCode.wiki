@@ -6,6 +6,9 @@ Welcome to the McCode developer wiki!
 * [[Builds and platforms overview]]
 * [[How McStas/McXtrace works overview]]
 
+McWeb guides
+* [[Setting up mcsimulator on debian]]
+
 Other useful pieces of information
 * [[Single crystal - and generating its input]]
 * [[McStas and Mantid]]
