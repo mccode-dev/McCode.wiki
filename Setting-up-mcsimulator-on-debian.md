@@ -5,6 +5,7 @@ Get system-wide dependencies:
     $ sudo apt-get install libopenmpi-dev python-pip
     $ sudo apt-get install libsasl2-dev python-dev libldap2-dev libssl-dev
     $ sudo apt-get install python-virtualenv
+    $ sudo apt-get install nginx
 
 Set up the virtual environment "mcvenv" and pip dependencies into it:
 
