@@ -1,8 +1,8 @@
-Install open ldap and utils. When prompted for the ldap admin password, keep in mind that this is required to set up LDAP access: 
+Install open ldap "slapd" and ldap-utils: 
 
     $ apt-get install slapd ldap-utils
 
-If you happen to lose the password, or want to reset it, simply use:
+When prompted for the ldap admin password, keep in mind that this is required to set up LDAP access. If you happen to lose the password, or if want to reset it, simply use:
 
     $ dpkg-reconfigure slapd
 
