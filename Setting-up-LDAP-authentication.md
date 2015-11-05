@@ -12,7 +12,7 @@ The ldap database has to be set up and this is done by a Python script inlcuded 
 
 where dn is the ldap "distinguished name" and pw is the ldap admin password. The ldap dn runs along the lines of <code>dc=risoe,dc=dk</code>. To identify the ldap dn, run (with root access):
 
-    $ slapcat
+    $ slapcat | more
 
 This command outputs the ldap database, and the top line contains the dn that you need.
 
