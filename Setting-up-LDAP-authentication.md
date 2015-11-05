@@ -1,3 +1,5 @@
+### INSTALL
+
 Install open ldap "slapd" and ldap-utils: 
 
     $ apt-get install slapd ldap-utils
@@ -10,7 +12,7 @@ The ldap database has to be set up and this is done by a Python script inlcuded 
 
     $ python ldap_initdb.py <dn> <pw>
 
-where dn is the ldap "distinguished name" and pw is the ldap admin password. The ldap dn runs along the lines of <code>dc=risoe,dc=dk</code>. To identify the ldap dn, run (with root access):
+where dn is the ldap "distinguished name" and pw is the ldap admin password. The ldap dn runs along the lines of <code>dc=fysik,dc=dtu,dc=dk</code>. To identify the ldap dn, run (with root access):
 
     $ slapcat | more
 
@@ -21,3 +23,9 @@ Now, you can add users to the ldap database by first creating a text file (csv) 
     $ python ldap_addusers <dn> <pw> <user-file.csv>
 
 They utility will simultaneously add users to the appropriate simulation groups.
+
+### CONFIGURE
+
+* In the file .../McWeb/mcwww/settings.py, change the value of <code>AUTH_LDAP_USER_SEARCH</code> to conform to your ldap dn (the one you identified above). 
+
+* Notice the variable <code>AUTHENTICATION_BACKENDS</code> in the same file (settings.py). This contains two lines, one of which is out-commented. This should be the django model backend, and not the ldap backend. Please make sure the django model backend is disabled.
