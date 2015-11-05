@@ -34,7 +34,7 @@ Set user rights to www-data for everything:
 * In the files <code>McWeb/mcweb_uwsgi.ini</code> and <code>McWeb/nginx/mcweb_nginx.conf</code>, change everything before "McWeb" in the paths in the to correspond to your setup (NOTE: "home" does not have McWeb in its path, but must still be changed to match your system)
 * Change the server_name in <code>McWeb/nginx/mcweb_nginx.conf</code> to a name that is hosted by your system (e.g. mcstas-01.risoe.dk).
 * Create a symlink from <code>/etc/nginx/sites-enabled/</code> to the file <code>McWeb/nginx/mcweb_nginx.conf</code>.
-* Copy the file <code>McWeb/scripts/uwsgi</code> to <code>/etc/init.d/</code> and change the VIRTUALENV and DIR variable values at the top of the file. 
+* Appropriately change the VIRTUALENV and DIR variable values in the file <code>McWeb/scripts/uwsgi</code> and create a symlink to it from <code>/etc/init.d/</code>. 
 
 ### RUN
 
