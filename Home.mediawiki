@@ -9,6 +9,7 @@ Welcome to the McCode developer wiki!
 McWeb guides
 * [[Setting up mcsimulator on debian]]
 * [[Setting up LDAP authentication]]
+* [[Setting up mediawiki with LDAP authentication]]
 
 Other useful pieces of information
 * [[Single crystal - and generating its input]]
