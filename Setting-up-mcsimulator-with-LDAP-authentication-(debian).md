@@ -29,12 +29,53 @@ Set user rights to www-data for everything:
     $ sudo chown -R www-data:www-data mcvenv McWeb
     $ sudo chmod -R g+w mcvenv McWeb
 
-### CONFIGURE
+### uwsgi
 
-* In the files <code>McWeb/mcweb_uwsgi.ini</code> and <code>McWeb/nginx/mcweb_nginx.conf</code>, change everything before "McWeb" in the paths in the to correspond to your setup (NOTE: "home" does not have McWeb in its path, but must still be changed to match your system)
-* Change the server_name in <code>McWeb/nginx/mcweb_nginx.conf</code> to a name that is hosted by your system (e.g. mcstas-01.risoe.dk).
+* In <code>McWeb/mcweb_uwsgi.ini</code>, change the paths in the to correspond to your setup.
 * Create a symlink from <code>/etc/nginx/sites-enabled/</code> to the file <code>McWeb/nginx/mcweb_nginx.conf</code>.
 * Appropriately change the VIRTUALENV and DIR variable values in the file <code>McWeb/scripts/uwsgi</code> and create a symlink to it from <code>/etc/init.d/</code>. 
+
+### nginx 
+
+Have a single server config contain all of mcsimulator, mediawiki and moodle. Altering a copy of the default configuration is by far the easiest. Add this to your nginx configuration to enable mcsimulator:
+
+<pre>
+	rewrite ^/simulator/(.*)$ /;
+	location /static {
+		alias      /srv/mcweb/McWeb/static;
+	}
+	location /out {
+		alias      /srv/mcweb/McWeb/out;
+	}
+	location / {
+		uwsgi_pass unix:/srv/mcweb/McWeb/mcweb.sock;
+		include    /srv/mcweb/McWeb/nginx/uwsgi_params; #these also exist in /etc/nginx/
+	}
+</pre>
+
+This is required to enable php5:
+
+<pre>
+	location ~ \.php$ {
+		fastcgi_split_path_info ^(.+\.php)(/.+)$;
+		try_files $uri $uri/ = 404;
+	#	# NOTE: You should have "cgi.fix_pathinfo = 0;" in php.ini
+	#	# With php5-fpm:
+		fastcgi_pass unix:/var/run/php5-fpm.sock;
+		fastcgi_index index.php;
+		include fastcgi_params;
+	}
+</pre>
+
+Also, your index line in the server block needs to contain "index.php":
+
+<pre>
+	index index.html index.htm index.php;
+</pre>
+
+After altering any configurations, restarte nginx:
+
+    $ sudo service nginx restart
 
 ### RUN
 
