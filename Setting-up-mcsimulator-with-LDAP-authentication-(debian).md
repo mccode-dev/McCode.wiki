@@ -13,7 +13,7 @@ Set up the virtual environment "mcvenv" and pip dependencies into it:
     $ source mcvenv/bin/activate
     $ pip install django simplejson django_auth_ldap uwsgi python-ldap
 
-Download and install mcsimulator:
+Download and install mcsimulator (enter super-user credentials):
 
     $ source mcvenv/bin/activate
     $ git clone https://github.com/McStasMcXtrace/McWeb
@@ -59,7 +59,7 @@ After altering any configurations, restarte nginx:
 
     $ sudo service nginx restart
 
-### Running mcsimulator 
+### Run mcsimulator 
 
 Use the following to get mcsimulator online:
 
@@ -69,7 +69,9 @@ Use the following to get mcsimulator online:
 
 NOTE: You must stop and start the webserver for changes to static content to take effect (and thus, after installing mcsimulator). You must also stop apache2, if it is running on your system (sudo service apache2 stop). Finally, please note that the entire path of folders containing the web app, all the way to "/", must have rx rights on them for www-data.
 
-### Get LDAP and add users
+You shold be able to test the server at this point, using the super user your created at install time. You should also be able to use the admin site (/admin), but you may not be able to simulate until you have added users to groups (see below). 
+
+### LDAP
 
 Install open ldap "slapd" and ldap-utils: 
 
@@ -89,13 +91,15 @@ where dn is the ldap "distinguished name" and pw is the ldap admin password. The
 
 This command outputs the ldap database, and the top line contains the dn that you need.
 
+### Add users
+
 Now, you can add users to the ldap database by first creating a text file (csv) and putting user data in it. This must have the format of <code>username, password, simgroup1, ...</code> and then a newline. The "<code>...</code>" denotes that you can add the user to multiple simgroups. Now run this command:
 
     $ python ldap_addusers <dn> <pw> <user-file.csv>
 
 They utility will simultaneously add users to the appropriate simulation groups.
 
-### LDAP configuration
+### LDAP auth 
 
 * In the file .../McWeb/mcwww/settings.py, change the value of <code>AUTH_LDAP_USER_SEARCH</code> to conform to your ldap dn (the one you identified above). 
 
