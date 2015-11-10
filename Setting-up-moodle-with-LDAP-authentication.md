@@ -11,9 +11,9 @@ First, download the latest moodle from moodle.org, e.g.
 Enable moodle in nginx using e.g.
 
 <pre>
-location /moodle {
-        alias /srv/mcweb/moodle;
-}
+	location /moodle {
+	        alias /srv/mcweb/moodle;
+	}
 </pre>
 
 Point your browser to e.g. mcstas-01.risoe.dk/moodle to perform the installation. Perform suggested adjustments to e.g. Opcache
