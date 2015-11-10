@@ -1,4 +1,4 @@
-First, install required packages using
+First, install required packages using:
 
     $ apt-get install mediawiki mediawiki-extensions-base mediawiki-extensions-collection mediawiki-extensions-ldapauth mediawiki-extensions-math mediawiki-math-texvc
 
@@ -10,9 +10,9 @@ Next, create a location entry in your nginx configuration, e.g.
 	}
 </pre>
 
-Perform the standard mediawiki web-installation by visiting e.g. http://mcstas-01.risoe.dk/mediawiki and generate a LocalSettings.php
+Perform the standard mediawiki web-installation by visiting e.g. http://mcstas-01.risoe.dk/mediawiki and generate a LocalSettings.php.
 
-Insert the following lines to enable LDAP auth
+Insert the following lines to enable LDAP auth:
 
 <pre>
 # LDAP
