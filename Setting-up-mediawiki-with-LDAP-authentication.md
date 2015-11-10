@@ -5,9 +5,9 @@ First, install required packages using
 Next, create a location entry in your nginx configuration, e.g. 
 
 <pre>	
-location /mediawiki {
-	alias /srv/mcweb/mediawiki;
-}
+	location /mediawiki {
+		alias /srv/mcweb/mediawiki;
+	}
 </pre>
 
 Perform the standard mediawiki web-installation by visiting e.g. http://mcstas-01.risoe.dk/mediawiki and generate a LocalSettings.php
