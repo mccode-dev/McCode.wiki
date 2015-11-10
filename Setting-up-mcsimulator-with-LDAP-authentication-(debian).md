@@ -1,4 +1,4 @@
-### INSTALL
+### Install mcsimulator
 
 Get system-wide dependencies:
 
@@ -29,7 +29,7 @@ Set user rights to www-data for everything:
     $ sudo chown -R www-data:www-data mcvenv McWeb
     $ sudo chmod -R g+w mcvenv McWeb
 
-### uwsgi
+### uwsgi config
 
 In <code>McWeb/mcweb_uwsgi.ini</code>, change the paths in the to correspond to your setup (must be absolute).
 
@@ -37,7 +37,7 @@ Appropriately change the VIRTUALENV and DIR variable values in the file <code>Mc
 
     $ ln -s /srv/mcweb/McWeb/scripts/uwsgi /etc/init.d/uwsgi_mcweb
 
-### nginx 
+### nginx config
 
 Have a single server config contain all of mcsimulator, mediawiki and moodle. Altering a copy of the default configuration is by far the easiest. Add this to your nginx configuration to enable mcsimulator:
 
@@ -59,7 +59,7 @@ After altering any configurations, restarte nginx:
 
     $ sudo service nginx restart
 
-### RUN
+### Running mcsimulator 
 
 Use the following to get mcsimulator online:
 
@@ -69,7 +69,7 @@ Use the following to get mcsimulator online:
 
 NOTE: You must stop and start the webserver for changes to static content to take effect (and thus, after installing mcsimulator). You must also stop apache2, if it is running on your system (sudo service apache2 stop). Finally, please note that the entire path of folders containing the web app, all the way to "/", must have rx rights on them for www-data.
 
-### LDAP authentication
+### Get LDAP and add users
 
 Install open ldap "slapd" and ldap-utils: 
 
@@ -95,7 +95,7 @@ Now, you can add users to the ldap database by first creating a text file (csv) 
 
 They utility will simultaneously add users to the appropriate simulation groups.
 
-### CONFIGURE LDAP
+### LDAP configuration
 
 * In the file .../McWeb/mcwww/settings.py, change the value of <code>AUTH_LDAP_USER_SEARCH</code> to conform to your ldap dn (the one you identified above). 
 
