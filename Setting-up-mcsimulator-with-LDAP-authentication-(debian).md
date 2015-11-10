@@ -39,7 +39,7 @@ Appropriately change the VIRTUALENV and DIR variable values in the file <code>Mc
 
 ### nginx config
 
-Have a single server config contain all of mcsimulator, mediawiki and moodle. Altering a copy of the default configuration is by far the easiest. Add this to your nginx configuration to enable mcsimulator:
+Having a single server config contain all of mcsimulator, mediawiki and moodle, and altering a copy of the default configuration is by far the easiest. Add this to your nginx configuration to enable mcsimulator:
 
 <pre>
 	rewrite ^/simulator/(.*)$ /;
