@@ -1,3 +1,32 @@
 First, install required packages using
 
     $ apt-get install mediawiki mediawiki-extensions-base mediawiki-extensions-collection mediawiki-extensions-ldapauth mediawiki-extensions-math mediawiki-math-texvc
+
+Perform the standard mediawiki web-installation by visiting e.g. http://mcstas-01.risoe.dk/mediawiki and generate a LocalSettings.php
+
+Insert the following lines to enable LDAP auth
+
+# LDAP
+require_once 'extensions/LdapAuthentication/LdapAuthentication.php';
+require_once 'includes/AuthPlugin.php';
+$wgAuth = new LdapAuthenticationPlugin();
+$wgLDAPDomainNames = array(
+  'mediawiki_risoe_dk',
+);
+$wgLDAPServerNames = array(
+  'mediawiki_risoe_dk' => 'localhost',
+);
+$wgLDAPUseLocal = false;
+$wgLDAPEncryptionType = array(
+  'mediawiki_risoe_dk' => 'clear',
+);
+$wgLDAPPort = array(
+  'mediawiki_risoe_dk' => 389,
+);
+
+$wgLDAPSearchAttributes = array(
+  'mediawiki_risoe_dk' => 'uid'
+);
+$wgLDAPBaseDNs = array(
+  'mediawiki_risoe_dk' => 'dc=risoe,dc=dk',
+);
