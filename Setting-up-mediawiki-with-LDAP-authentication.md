@@ -4,8 +4,9 @@ First, install required packages using
 
 Next, create a location entry in your nginx configuration, e.g. 
 
-<pre>	
-	location /mediawiki {
+<pre>
+	location /mediawiki 
+	{
 		alias /srv/mcweb/mediawiki;
 	}
 </pre>
