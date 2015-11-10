@@ -31,9 +31,11 @@ Set user rights to www-data for everything:
 
 ### uwsgi
 
-* In <code>McWeb/mcweb_uwsgi.ini</code>, change the paths in the to correspond to your setup.
-* Create a symlink from <code>/etc/nginx/sites-enabled/</code> to the file <code>McWeb/nginx/mcweb_nginx.conf</code>.
-* Appropriately change the VIRTUALENV and DIR variable values in the file <code>McWeb/scripts/uwsgi</code> and create a symlink to it from <code>/etc/init.d/</code>. 
+In <code>McWeb/mcweb_uwsgi.ini</code>, change the paths in the to correspond to your setup (must be absolute).
+
+Appropriately change the VIRTUALENV and DIR variable values in the file <code>McWeb/scripts/uwsgi</code>. Create a symlink of this in <code>/etc/init.d/</code>, e.g.:
+
+    $ ln -s /srv/mcweb/McWeb/scripts/uwsgi /etc/init.d/uwsgi_mcweb
 
 ### nginx 
 
@@ -51,26 +53,6 @@ Have a single server config contain all of mcsimulator, mediawiki and moodle. Al
 		uwsgi_pass unix:/srv/mcweb/McWeb/mcweb.sock;
 		include    /srv/mcweb/McWeb/nginx/uwsgi_params; #these also exist in /etc/nginx/
 	}
-</pre>
-
-This is required to enable php5:
-
-<pre>
-	location ~ \.php$ {
-		fastcgi_split_path_info ^(.+\.php)(/.+)$;
-		try_files $uri $uri/ = 404;
-	#	# NOTE: You should have "cgi.fix_pathinfo = 0;" in php.ini
-	#	# With php5-fpm:
-		fastcgi_pass unix:/var/run/php5-fpm.sock;
-		fastcgi_index index.php;
-		include fastcgi_params;
-	}
-</pre>
-
-Also, your index line in the server block needs to contain "index.php":
-
-<pre>
-	index index.html index.htm index.php;
 </pre>
 
 After altering any configurations, restarte nginx:
