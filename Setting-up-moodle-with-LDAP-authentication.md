@@ -25,6 +25,8 @@ Enable moodle in nginx using e.g.
 
 This is required to enable php5:
 
+    $ apt-get install php5-cli php5-fpm 
+
 <pre>
 	location ~ \.php$ {
 		fastcgi_split_path_info ^(.+\.php)(/.+)$;
