@@ -8,7 +8,6 @@ Welcome to the McCode developer wiki!
 
 McWeb guides
 * [[Setting up mcsimulator with LDAP authentication (debian)]]
-* [[Setting up LDAP authentication]]
 * [[Setting up mediawiki with LDAP authentication]]
 * [[Setting up moodle with LDAP authentication]]
 
