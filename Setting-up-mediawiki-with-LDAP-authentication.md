@@ -2,10 +2,19 @@ First, install required packages using
 
     $ apt-get install mediawiki mediawiki-extensions-base mediawiki-extensions-collection mediawiki-extensions-ldapauth mediawiki-extensions-math mediawiki-math-texvc
 
+Next, create a location entry in your nginx configuration, e.g. 
+
+<pre>	
+location /mediawiki {
+	alias /srv/mcweb/mediawiki;
+}
+</pre>
+
 Perform the standard mediawiki web-installation by visiting e.g. http://mcstas-01.risoe.dk/mediawiki and generate a LocalSettings.php
 
 Insert the following lines to enable LDAP auth
 
+<pre>
 # LDAP
 require_once 'extensions/LdapAuthentication/LdapAuthentication.php';
 require_once 'includes/AuthPlugin.php';
@@ -30,3 +39,4 @@ $wgLDAPSearchAttributes = array(
 $wgLDAPBaseDNs = array(
   'mediawiki_risoe_dk' => 'dc=risoe,dc=dk',
 );
+</pre>
