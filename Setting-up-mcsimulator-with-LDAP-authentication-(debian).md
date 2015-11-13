@@ -7,6 +7,11 @@ Get system-wide dependencies:
     $ sudo apt-get install python-virtualenv
     $ sudo apt-get install nginx
 
+IMPORTANT: If your system already includes a webserver like apache2, you may need to run the two following commands for a successful installation / configuration of nginx:
+
+    $ sudo update-rc.d apache2 remove
+    $ sudo service apache2 stop
+
 Set up the virtual environment "mcvenv" and pip dependencies into it:
 
     $ virtualenv mcvenv
