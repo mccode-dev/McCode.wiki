@@ -1,6 +1,7 @@
 Install dependencies for moodle:
 
     $ apt-get install php5-gd php5-xmlrpc php5-intl
+    $ apt-get install mysql-client mysql-server php5-mysql php5-curl
 
 Create a folder for moodledata - that needs to reside outside the webserver root, e.g. in /srv/moodledata. Should be owned by www-data:www-data. 
 
@@ -15,6 +16,7 @@ And unpack it:
     $ tar -xzf moodle-2.9.3.tgz
 
 Enable moodle in nginx using e.g.
+NOTE: probably better to remove all these suggested edits to the nginx conf and just use the 'monolithic' nginx server file from the repo...
 
 <pre>
 	rewrite ^/moodle/(.*\.php)(/)(.*)$ /moodle/$1?file=/$3 last;
