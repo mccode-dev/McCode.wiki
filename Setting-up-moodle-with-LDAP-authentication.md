@@ -1,7 +1,7 @@
 Install dependencies for moodle:
 
     $ apt-get install php5-gd php5-xmlrpc php5-intl
-    $ apt-get install mysql-client mysql-server php5-mysql php5-curl
+    $ apt-get install mysql-client mysql-server php5-mysql php5-curl php5-ldap
 
 Create a folder for moodledata - that needs to reside outside the webserver root, e.g. in /srv/moodledata. Should be owned by www-data:www-data. 
 
