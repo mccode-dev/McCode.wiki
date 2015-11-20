@@ -41,4 +41,13 @@ $wgLDAPBaseDNs = array(
 );
 </pre>
 
-IMPORTANT!!! On Debian 8, one needs to make a local change to the mediawiki source, see https://www.mediawiki.org/wiki/Topic:Sl9i17el9a1g9tv1 :-((
+IMPORTANT!!! On Debian 8, one needs to make a local change to the mediawiki source, see https://www.mediawiki.org/wiki/Topic:Sl9i17el9a1g9tv1 :-(( (rtrim -> trim close to line 600 in mediawiki/extensions/LdapAuthentication/LdapAuthentication.php )
+For debugging purposes theses extra localsetting lines are handy:
+<pre>
+$wgDebugLogFile = '/srv/mcweb/mediawiki-logfile.log';
+$wgDebugLogGroups['ldap'] = '/srv/mcweb/mediawiki-logfile.log';
+$wgLDAPDebug = 3;
+
+error_reporting( -1 );
+ini_set( 'display_errors', 1 )
+</pre>
