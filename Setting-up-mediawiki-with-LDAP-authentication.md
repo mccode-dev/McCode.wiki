@@ -40,3 +40,5 @@ $wgLDAPBaseDNs = array(
   'mediawiki_risoe_dk' => 'dc=risoe,dc=dk',
 );
 </pre>
+
+IMPORTANT!!! On Debian 8, one needs to make a local change to the mediawiki source, see https://www.mediawiki.org/wiki/Topic:Sl9i17el9a1g9tv1 :-((
