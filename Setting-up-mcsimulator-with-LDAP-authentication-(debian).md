@@ -18,7 +18,7 @@ Set up the virtual environment "mcvenv" and pip dependencies into it:
     $ source mcvenv/bin/activate
     $ pip install django simplejson django_auth_ldap uwsgi python-ldap
 
-Download and install mcsimulator (enter super-user credentials):
+Download and install mcsimulator. Note: Write down the super-user credentials that you enter during "syncdb".
 
     $ source mcvenv/bin/activate
     $ git clone https://github.com/McStasMcXtrace/McWeb
