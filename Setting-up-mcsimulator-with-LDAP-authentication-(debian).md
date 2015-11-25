@@ -25,8 +25,7 @@ Download and install mcsimulator (enter super-user credentials):
     $ cd McWeb
     $ python manage.py syncdb
     $ python manage.py generate_docs
-    $ ./bin/update-simulations.sh
-    $ python manage.py populate_db
+    $ ./scripts/update_instr.sh
     $ cd ..
 
 Set user rights to www-data for everything:
