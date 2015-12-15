@@ -5,6 +5,7 @@ Get system-wide dependencies: (McStas/McXtrace is unlisted here, needs to be ins
     $ sudo apt-get install libopenmpi-dev python-pip
     $ sudo apt-get install libsasl2-dev python-dev libldap2-dev libssl-dev
     $ sudo apt-get install python-virtualenv
+    $ sudo apt-get install makepasswd
     $ sudo apt-get install nginx
 
 If your system already includes a webserver like apache2, you may need to run the two following commands for a successful installation / configuration of nginx:
