@@ -78,3 +78,13 @@ Furthermore, the file fastcgi_params located in '/etc/nginx' must be extended a 
 Restart nginx.
 
 Point your browser to e.g. mcstas-01.risoe.dk/moodle to perform the installation. Perform suggested adjustments to e.g. Opcache.
+
+### Configure Moodle for LDAP support:
+
+Plugins -> Authentication -> LDAP server -> 
+
+    - bind settings: don't cache passwords: yes
+    - data mapping:
+        - cn
+        - sn
+        - mail
