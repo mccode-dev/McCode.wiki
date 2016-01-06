@@ -1,6 +1,6 @@
 In this tutorial, you will write a simplified SANS instrument. When you have completed this tutorial, you will have learned the basics of mcstas.
 
-* Requirements: mcstas 2.2a or newer.
+* Requirements: mcstas 2.2a.
 
 #### Getting started
 
