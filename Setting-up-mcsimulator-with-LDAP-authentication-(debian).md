@@ -1,6 +1,6 @@
 ### Install mcsimulator
 
-Get system-wide dependencies: (McStas/McXtrace is unlisted here, needs to be installed using the normal [guidelines from mcstas.org](http://www.mcstas.org/download/install_linux/))
+Get system-wide dependencies: (McStas/McXtrace is unlisted here, it needs to be installed using the normal [guidelines from mcstas.org](http://www.mcstas.org/download/install_linux/). MPI is also a requirement, for example openmpi.)
 
     $ sudo apt-get install git
     $ sudo apt-get install libopenmpi-dev python-pip
@@ -8,8 +8,6 @@ Get system-wide dependencies: (McStas/McXtrace is unlisted here, needs to be ins
     $ sudo apt-get install python-virtualenv
     $ sudo apt-get install makepasswd
     $ sudo apt-get install nginx
-
-Also follow the instructions on mcstas.org to install mcstas if you haven't already.
 
 If your system already includes a webserver like apache2, you may need to run the two following commands for a successful installation / configuration of nginx:
 
