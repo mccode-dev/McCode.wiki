@@ -2,6 +2,7 @@
 
 Get system-wide dependencies: (McStas/McXtrace is unlisted here, needs to be installed using the normal [guidelines from mcstas.org](http://www.mcstas.org/download/install_linux/))
 
+    $ sudo apt-get install git
     $ sudo apt-get install libopenmpi-dev python-pip
     $ sudo apt-get install libsasl2-dev python-dev libldap2-dev libssl-dev
     $ sudo apt-get install python-virtualenv
