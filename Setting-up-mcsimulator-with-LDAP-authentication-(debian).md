@@ -9,6 +9,8 @@ Get system-wide dependencies: (McStas/McXtrace is unlisted here, needs to be ins
     $ sudo apt-get install makepasswd
     $ sudo apt-get install nginx
 
+Also follow the instructions on mcstas.org to install mcstas if you haven't already.
+
 If your system already includes a webserver like apache2, you may need to run the two following commands for a successful installation / configuration of nginx:
 
     $ sudo update-rc.d apache2 remove
