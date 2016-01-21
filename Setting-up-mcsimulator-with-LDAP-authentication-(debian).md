@@ -26,6 +26,12 @@ Download and install mcsimulator. Note: Write down the super-user credentials th
     $ source mcvenv/bin/activate
     $ git clone https://github.com/McStasMcXtrace/McWeb
     $ cd McWeb
+    $ python manage.py migrate
+    $ python manage.py collect_instr
+    $ cd ..
+
+...or this for mcsimulator (legacy):
+
     $ python manage.py syncdb
     $ python manage.py generate_docs
     $ ./scripts/update_instr.sh
