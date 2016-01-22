@@ -86,13 +86,9 @@ When prompted for the ldap admin password, keep in mind that this is required to
 
 The ldap database has to be set up and this is done by a Python script inlcuded with the mcstas simulator app. Go to the directory .../McWeb/ldifs/ and run:
 
-    $ python ldap_initdb.py <dn> <pw>
+    $ python ldap_initdb.py <pw>
 
-where dn is the ldap "distinguished name" and pw is the ldap admin password. The ldap dn runs along the lines of <code>dc=fysik,dc=dtu,dc=dk</code>. To identify the ldap dn, run (with root access):
-
-    $ slapcat | more
-
-This command outputs the ldap database, and the top line contains the dn that you need.
+where pw is the ldap admin password.
 
 ### Run mcsimulator 
 
