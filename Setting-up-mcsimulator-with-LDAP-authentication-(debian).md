@@ -76,6 +76,10 @@ After altering any configurations, restart nginx:
 
     $ sudo service nginx restart
 
+### mcsimrunner_ng config
+
+In McWeb/mcsimrunner_ng/mcweb/settings.py add your hosting hostname or ip address to the list ALLOWED_HOSTS.
+
 ### LDAP
 
 Install open ldap "slapd" and ldap-utils: 
