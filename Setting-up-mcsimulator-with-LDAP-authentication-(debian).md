@@ -21,7 +21,7 @@ Set up the virtual environment "mcvenv" and pip dependencies into it:
     $ pip install -I Django==1.8.2
     $ pip install simplejson django_auth_ldap uwsgi python-ldap
 
-(NOTE: Make sure that you are using the mcvenv pip, and do not use sudo here.)
+NOTE: You may have to sudo to build uwsgi, in which case you must use the absolute pip path (e.g. /srv/mcweb/mcvenv/bin/pip).
 
 Download and install mcsimulator.
 
