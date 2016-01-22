@@ -28,14 +28,12 @@ Download and install mcsimulator.
     $ cd McWeb
     $ python manage.py migrate
     $ python manage.py collect_instr
-    $ cd ..
 
 ...or this for mcsimulator (legacy):
 
     $ python manage.py syncdb
     $ python manage.py generate_docs
     $ ./scripts/update_instr.sh
-    $ cd ..
 
 Set user rights to www-data for everything:
 
