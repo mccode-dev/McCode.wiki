@@ -48,6 +48,10 @@ Appropriately change the VIRTUALENV and DIR variable values in the file <code>Mc
 
     $ ln -s /srv/mcweb/McWeb/scripts/uwsgi /etc/init.d/uwsgi_mcweb
 
+Check that it works by running 
+
+    $ sudo /etc/init.d/uwsgi_mcweb start
+
 ### nginx config
 
 Having a single server config contain all of mcsimulator, mediawiki and moodle, and altering a copy of the default configuration is by far the easiest. Add this to your nginx configuration to enable mcsimulator:
