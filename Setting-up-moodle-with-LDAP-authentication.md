@@ -81,6 +81,10 @@ Point your browser to e.g. mcstas-01.risoe.dk/moodle to perform the installation
 
 ### Configure Moodle for LDAP support:
 
+Enable LDAP through Plugins -> Authentication -> Manage athentication 
+
+(Click on the "eye" next to LDAP server.)
+
 Plugins -> Authentication -> LDAP server -> 
 
     - bind settings: don't cache passwords: yes
