@@ -88,9 +88,10 @@ Enable LDAP through Plugins -> Authentication -> Manage athentication
 Plugins -> Authentication -> LDAP server -> 
 
     - bind settings: don't cache passwords: yes
-    - user lookup: Contexts: ou=users,dc=fysik,dc=dtu,dc=dk (e.g.)
-    - user attribute: uid
+    - user lookup settings: 
+        - Contexts: ou=users,dc=fysik,dc=dtu,dc=dk (e.g.)
+        - User attribute: uid
     - data mapping:
-        - cn
-        - sn
-        - mail
+        - First name: cn
+        - Surname: sn
+        - Email address: mail
