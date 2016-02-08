@@ -4,8 +4,8 @@ In this tutorial, you will write a simplified SANS instrument. When you have com
 
 #### Getting started
 
-* Run "mcgui-py" in a terminal (or the mcstas command line environment on Windows)
-* Select the menu "File -> New Instrument..." to create a new instrument. (Example: <code>tutorial_SANS</code>.) (Tip: Create a new directory and put the instrument file inside it. This eases the work or keeping track of multiple instrument versions and simulation runs later on.)
+* cd to your workind directory and run "mcgui-py" in a terminal (or the mcstas command line environment on Windows)
+* Select the menu "File -> New Instrument..." to create a new instrument (or click New/Edit in the mcgui Perl based tool). Example: <code>tutorial_SANS</code>.
 * Open the instrument editor (it may already be open).
 * If the instrument is blank, you should copy-paste the following instrument template into the instrument editor: [[template_instrument_basic]].
 * Header top: Replace (instrument name) with your instrument name.
