@@ -25,7 +25,7 @@ Each component has a unique "name" in addition to its "type", and the words in t
 
 * Put the cursor in the middle of the instrument body (a couple of lines below the Progress_bar). 
 
-* Go to the menu "Insert -> Optics" and select "Arm". Name the Arm "<code>arm_source</code>". (And enter a zero in each of the spaces in AT(  ,  ,  ) if you are using mcgui rather than mcgui-py.). Position should be <code>RELATIVE origin</code> rather than <code>RELATIVE PREVIOUS</code>, since <code>origin</code> is the name of the <code>Progress_bar</code> above the Arm. Click "Insert".
+* Go to the menu "Insert -> Optics" and select "Arm". Name the Arm "<code>arm_source</code>". (And enter a zero in each of the spaces in AT(  ,  ,  ) if you are using mcgui rather than mcgui-py.) Position should be <code>RELATIVE origin</code> rather than <code>RELATIVE PREVIOUS</code>, since <code>origin</code> is the name of the <code>Progress_bar</code> above the Arm. Click "Insert".
 
 * You can delete all lines that start with <code>ROTATED</code>.
 
@@ -57,7 +57,7 @@ You may also skip directly to the "Simulate and Plot" section. Here's is the lin
 
 **A few notes:** 
 
-As you may have gleamed from the sketch above, mcstas requires a couple of "virtual" components that don't seem to do anything, such as "Progress_bar()" and "Arm()". These do indeed not affect the simulated neutrons, but they take the place of the stopwatches and gears-and-wheels of real life instruments. mcstas also gives you the option of measuring anything, anywhere, by means of monitors. This is a very convenient way to check various properties of the propagated neutrons at various places of the beamline, before and after the sample, etc.
+As you may have gleamed from the sketch above, mcstas requires a couple of "virtual" components that don't seem to do anything, such as "Progress_bar()" and "Arm()". These do indeed not affect the simulated neutrons, but they take the place of the timers and gears-and-wheels of real life instruments. mcstas also gives you the option of measuring anything, anywhere, by means of monitors. This is a very convenient way to check various properties of the propagated neutrons at various places of the beamline, before and after the sample, etc.
 
 Components are usually laid out RELATIVE to one another. This means that if a component changes position or orientation, all of the components down the line also translate and/or rotate accordingly. This is particularly useful for variable collimation, sample and detector distances, or for defining the rotational axes of spectrometers.
 
