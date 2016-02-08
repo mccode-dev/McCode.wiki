@@ -5,7 +5,7 @@ In this tutorial, you will write a simplified SANS instrument. When you have com
 #### Getting started
 
 * cd to your workind directory and run "mcgui-py" in a terminal (or the mcstas command line environment on Windows)
-* Select the menu "File -> New Instrument..." to create a new instrument (or click New/Edit in the mcgui Perl based tool). Example: <code>tutorial_SANS</code>.
+* Select the menu "File -> New Instrument..." to create a new instrument (or click Edit/New in the mcgui Perl based tool). Example: <code>tutorial_SANS</code>.
 * Open the instrument editor (it may already be open).
 * If the instrument is blank, you should copy-paste the following instrument template into the instrument editor: [[template_instrument_basic]].
 * Header top: Replace (instrument name) with your instrument name.
@@ -25,7 +25,7 @@ Each component has a unique "name" in addition to its "type", and the words in t
 
 * Put the cursor in the middle of the instrument body (a couple of lines below the Progress_bar). 
 
-* Go to the menu "Insert -> Optics" and select "Arm". Name the Arm "<code>arm_source</code>". You can position it <code>RELATIVE origin</code> rather than <code>RELATIVE PREVIOUS</code> (since <code>origin</code> is the name of the <code>Progress_bar</code> above the Arm). Click "Insert".
+* Go to the menu "Insert -> Optics" and select "Arm". Name the Arm "<code>arm_source</code>". (And enter a zero in each of the spaces in AT(  ,  ,  ) if you are using mcgui rather than mcgui-py.). Position should be <code>RELATIVE origin</code> rather than <code>RELATIVE PREVIOUS</code>, since <code>origin</code> is the name of the <code>Progress_bar</code> above the Arm. Click "Insert".
 
 * You can delete all lines that start with <code>ROTATED</code>.
 
