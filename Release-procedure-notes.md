@@ -22,4 +22,19 @@
     - on 3 macs, build for the 3 newest macos releases, currently: El Capitan (64), Yosemite (64), Mavericks (64). 
 
 - Distribute:
-    - make available online
+    - Transfer all packages to download.mccode.org - location is /srv/web/mccode.org/download. 
+    - Create separate folders pr. platform, with platform-relevant README instructions
+    - Copy rpm packages to their 32/64 bit relevant location under /srv/web/mccode.org/packages/rpm
+    - Copy deb packages to their 32/64 bit relevant location under /srv/web/mccode.org/packages/debian
+    - Run the script /srv/web/mccode.org/packages/update_all
+
+- Website:
+    - Repo is /srv/cvs/web at mcc-01.risoe.dk
+    - Write news-flash item at top of contents/main.html page, seperator is <pre><hr></pre>
+    - Update contents of contents/download/current to match the current version
+    - Push contents/CHANGES_McStas from last version to contents/developments/
+    - Update contents of contents/CHANGES_McStas, contents/download/CHANGES contents/download/CHANGES_McStas
+    - Put PDF manual copies under contents/documentation/manual/ - with version number in filename
+    - Update the pages under contents/download/install_linux, install_mac_os_x, install_unix, install_windows if anything needs changes from last version
+
+- Once all of this is in place, send the emails!
