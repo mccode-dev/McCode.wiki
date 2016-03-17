@@ -5,6 +5,7 @@ Welcome to the McCode developer wiki!
 * [[Writing Components]]
 * [[Builds and platforms overview]]
 * [[How McStas/McXtrace works overview]]
+* [[Release procedure/notes]]
 
 McWeb guides
 * [[Setting up mcsimulator with LDAP authentication (debian)]]
