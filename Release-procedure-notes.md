@@ -30,7 +30,7 @@
 
 - Website:
     - Repo is /srv/cvs/web at mcc-01.risoe.dk
-    - Write news-flash item at top of contents/main.html page, seperator is <pre><hr></pre>
+    - Write news-flash item at top of contents/main.html page, seperator is the html < hr > tag
     - Update contents of contents/download/current to match the current version
     - Push contents/CHANGES_McStas from last version to contents/developments/
     - Update contents of contents/CHANGES_McStas, contents/download/CHANGES contents/download/CHANGES_McStas
