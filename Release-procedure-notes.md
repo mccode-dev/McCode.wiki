@@ -1,3 +1,9 @@
+- Tests: 
+    - "mcrun --test" should look ok
+    - compile test (the above does not fail for instruments which do not have a test)
+    - verify tools: use mcgui, mcgui-py with mcrun, mcrun-py and mcplot, mcplot-afewothers to run a few instruments
+    - mcdoc should output a nice table for most/every component and instrument
+
 - Documentation: 
     - release notes: edit CHANGES_McStas
     - update version number in doc/manuals/preamble_common.tex
@@ -14,12 +20,6 @@
         - run build_rpm_metas
         - copy resulting .rpm files (typically in your local (home directory) rpmbuild folder) to RPMS 
     - on 3 macs, build for the 3 newest macos releases, currently: El Capitan (64), Yosemite (64), Mavericks (64). 
-
-- Tests: 
-    - "mcrun --test" should look ok
-    - compile test (the above does not fail for instruments which do not have a test)
-    - verify tools: use mcgui, mcgui-py with mcrun, mcrun-py and mcplot, mcplot-afewothers to run a few instruments
-    - mcdoc should output a nice table for most/every component and instrument
 
 - Distribute:
     - make available online
