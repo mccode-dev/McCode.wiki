@@ -95,3 +95,8 @@ Plugins -> Authentication -> LDAP server ->
         - First name: cn
         - Surname: sn
         - Email address: mail
+
+### Configure Moodle to use the "self service password" for password resets etc.
+
+In Plugins -> Authentication -> Manage Authentication -> Common Settings (below in page)
+    - insert e.g. https://www.e-neutrons.org/?page_id=268 as the value in Forgotten password URL
