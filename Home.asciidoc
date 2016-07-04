@@ -8,10 +8,7 @@ Welcome to the McCode developer wiki!
 * [[Release procedure/notes]]
 
 McWeb guides
-* [[Setting up mcsimulator with LDAP authentication (debian)]]
-* [[Setting up moodle with LDAP authentication]]
-* [[Setting up mediawiki with LDAP authentication]]
-
+https://github.com/McStasMcXtrace/McWeb/wiki[McWeb documentation]
 Other useful pieces of information
 * [[Single crystal - and generating its input]]
 * [[McStas and Mantid]]
