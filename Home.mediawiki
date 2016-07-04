@@ -8,7 +8,8 @@ Welcome to the McCode developer wiki!
 * [[Release procedure/notes]]
 
 McWeb guides
-https://github.com/McStasMcXtrace/McWeb/wiki[McWeb documentation]
+* https://github.com/McStasMcXtrace/McWeb/wiki
+
 Other useful pieces of information
 * [[Single crystal - and generating its input]]
 * [[McStas and Mantid]]
