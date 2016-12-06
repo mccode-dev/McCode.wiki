@@ -4,17 +4,15 @@ NOTA BENE: This document is "work in progress"
 
 McStas 2.1 event data and the corresponding IDF for Mantid are generated as follows using these commands from an xterm:
 
-* Compile McStas instrument code
-** mcstas templateSANS_Mantid.instr --trace
-
-* Compile c code
-** gcc -o templateSANS_Mantid.out templateSANS_Mantid.c -lm -DUSE_NEXUS -lNeXus
+* Compile McStas instrument code including support for NeXus output:
+** export MCSTAS_CFLAGS="-g -O2 -lm -DUSE_NEXUS -lNeXus"
+** mcrun -c -n0 templateSANS_Mantid.instr 
 
 * Generate IDF
 ** mcdisplay templateSANS_Mantid.instr --format=Mantid -n0
 
 * Run simulation
-** ./templateSANS_Mantid.out --format=Nexus 
+** mcrun templateSANS_Mantid.instr -n1e6 --format=Nexus 
 
 
 
