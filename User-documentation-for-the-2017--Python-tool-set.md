@@ -1,0 +1,5 @@
+[[ mcgui ]]
+[[ mcrun ]]
+[[ mcplot-pyqtgraph ]]
+[[ mcdisplay-pyqtgraph ]]
+[[ mcdisplay-webgl ]]
