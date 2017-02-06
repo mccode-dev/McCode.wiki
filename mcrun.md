@@ -1,4 +1,4 @@
-The --help information from mcrun:
+The below information is accessible via the mcrun --help:
 
 <pre>
 Usage: mcrun.py [-cpnN] Instr [-sndftgahi] params={val|min,max|min,guess,max}...
@@ -9,7 +9,7 @@ Options:
 
   mcrun options:
     -c, --force-compile
-                        force rebuilding of instrument
+                        <b>force</b> rebuilding of instrument
     -p FILE, --param=FILE
                         read parameters from file FILE
     -N NP, --numpoints=NP
