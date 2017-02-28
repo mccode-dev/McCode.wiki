@@ -4,7 +4,7 @@ This version of mcdisplay is essentially a re-implementation of the Perl-based t
 
 - Mouse: Click to enter a subplot, right-click to go back.
 
-##Time of Flight mode: 
+####Time of Flight mode: 
 
 Call with --tof to enter time of flight mode, plotting the instrument as a set of horizontal lines and neutrons as sets t-z events.
 
