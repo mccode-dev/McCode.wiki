@@ -15,4 +15,6 @@ Other useful pieces of information
 * [[McStas and Mantid]]
 * [[McStas tutorial: simplified SANS instrument]]
 * [[How to use Eclipse with PyDev]]
+
+Documentation
 * [[User documentation for the 2017- Python tool set]]
