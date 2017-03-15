@@ -10,12 +10,12 @@ Component names: To display component names in a dialogue, press 'h' or 'F1'. To
 
 ***
 
-Time of Flight mode: 
+Time of Flight mode: A useful tool for validating timed setups.
 
-Call mcdisplay with --tof (--TOF or --ToF) to enter time of flight mode in a t-z plot. This will plot the instrument as a set of horizontal lines, and particles as rays in time, with scatter, absorb and component intersection events as circular dots. This is a useful too to validate chopper setups, for example.
+Call mcdisplay with --tof (--TOF or --ToF) to enter time of flight mode in a t-z plot. This will plot the instrument as a set of horizontal lines, and particles as rays in time. Scatter, absorb and component intersection events as represented by the circular dots.
 
 ![](https://github.com/McStasMcXtrace/McCode/blob/master/tools/Python/doc/mcdisplay_tof.png)
 
-Component drawing: Full lines are component POS z coordinates. The dotted lines represent bounding-box min and max values of the component.
+Component drawing: The full lines are the component POS-z coordinates as defined in the instrument file. The dotted lines represent component bounding-box minimum and maximum values.
 
-Component names: Press F1/h to see how component names match colours of lines in the plot.
+Component names: Press 'h' or 'F1' to enable/disable a dialogue window showing component names by colour.
