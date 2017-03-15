@@ -1,8 +1,8 @@
 This version of mcdisplay features a webgl visualization of instruments and particle rays. mcdisplay-webgl is intended to be an instructive and immersive visualization, as well as a method of validation, to be applied while writing or editing instruments. It can be quickly run by a menu option in mcgui.
 
-Drag the instrument using the right mouse button (meta-click on some platforms) to center the area you wish to view in greater detail. Zoom in on a detail using the mouse-wheel/scroll, and rotate around the detail by dragging with the left mouse button. Reset the view using the buttons "Home", "Side" or "Top" at the top of the mcdisplay page. 
-
 ![](https://github.com/McStasMcXtrace/McCode/blob/master/tools/Python/doc/mcdisplay_webgl.png)
+
+View controls: Drag the instrument using the right mouse button (meta-click on some platforms) to center the area you wish to view in greater detail. Zoom in on a detail using the mouse-wheel/scroll, and rotate around the detail by dragging with the left mouse button. Reset the view using the buttons "Home", "Side" or "Top" at the top of the mcdisplay page (not shown above).
 
 During the mcdisplay trace run, a few files are written into a subfolder. This is done in a completely self-contained and portable way, making the result viewable in any modern browser, offline or hosted. (The particle rays are thus fixed after this step.)
 
