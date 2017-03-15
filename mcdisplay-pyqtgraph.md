@@ -14,7 +14,7 @@ Time of Flight mode:
 
 Call mcdisplay with --tof (--TOF or --ToF) to enter time of flight mode in a t-z plot. This will plot the instrument as a set of horizontal lines, and particles as rays in time, with scatter, absorb and component intersection events as circular dots. This is a useful too to validate chopper setups, for example.
 
-https://github.com/McStasMcXtrace/McCode/blob/master/tools/Python/doc/mcdisplay_tof.png
+![](https://github.com/McStasMcXtrace/McCode/blob/master/tools/Python/doc/mcdisplay_tof.png)
 
 Component drawing: Full lines are component POS z coordinates. The dotted lines represent bounding-box min and max values of the component.
 
