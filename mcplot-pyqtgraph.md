@@ -1,4 +1,4 @@
-This plotter has been built to display simulation data in a convenient and fast way for mcstas/mxtrace users. Based on PyQt4, it can plot large data sets much faster than matplotlib.
+This plotter has been built to display simulation data in a convenient and fast way for mcstas/mxtrace users. Based on PyQt4, it can plot large data sets much faster than matplotlib, and almost as fast as the old perl/PGPLOT mcplot.
 
 ![](https://github.com/McStasMcXtrace/McCode/blob/master/tools/Python/doc/mcplot.png)
 
