@@ -18,6 +18,9 @@ Options:
     -M, --multi         run a multi-dimensional scan
     --autoplot          open plotter on generated dataset
     --mpi=NB_CPU        spread simulation over NB_CPU machines using MPI
+    --machines=machines
+                        defines path of MPI machinefile to use in parallel
+                        mode
     --optimise-file=FILE
                         store scan results in FILE (defaults to: "mccode.dat")
     --test              execute McStas self-test and generate report
