@@ -2,18 +2,32 @@
 
 NOTA BENE: This document is "work in progress"
 
-McStas 2.1 event data and the corresponding IDF for Mantid are generated as follows using these commands from an xterm:
+McStas 2.4 event data and the corresponding IDF for Mantid are generated as follows using these commands from an xterm:
 
+====Linux====
 * Compile McStas instrument code including support for NeXus output:
 ** export MCSTAS_CFLAGS="-g -O2 -lm -DUSE_NEXUS -lNeXus"
-** mcrun -c -n0 templateSANS_Mantid.instr 
+** mcrun.pl -c -n0 templateSANS_Mantid.instr 
 
 * Generate IDF
-** mcdisplay templateSANS_Mantid.instr --format=Mantid -n0
+** mcdisplay.pl templateSANS_Mantid.instr --format=Mantid -n0
 
 * Run simulation
-** mcrun templateSANS_Mantid.instr -n1e6 --format=Nexus 
+** mcrun.pl templateSANS_Mantid.instr -n1e6 --format=Nexus 
 
+
+====Windows====
+Must have Nexus format libraries installed. At http://downloads.mcstas.org/ find folder named after most recent version of McStas and then run the file under /windows/extras/nexus-4.3-0-win32.exe. Default installation path is C:\Program Files (x86)\NeXus Data Format.
+
+* Compile McStas instrument code including support for NeXus output (using the default installation path):
+** SET MCSTAS_CFLAGS=-g -O2 -DUSE_NEXUS -llibNeXus-0 -I "C:\Program Files (x86)\NeXus Data Format\include\nexus" -L "C:\Program Files (x86)\NeXus Data Format\lib\nexus"
+** mcrun-pl -c -n0 templateSANS_Mantid.instr 
+
+* Generate IDF
+** mcdisplay-pl templateSANS_Mantid.instr --format=Mantid -n0
+
+* Run simulation
+** mcrun-pl templateSANS_Mantid.instr -n1e6 --format=Nexus
 
 
 The templateSANS_Mantid.instr file used in the above example can be found in  McStas neutron suite.
@@ -42,8 +56,9 @@ The McStas component monitor_nD must be called with the argument: options ="mant
 
  
 ===Tested versions===
-The new features added to McStas has been tested on the following platforms:
+The McStas-Mantid interface for McStas 2.4 has been tested on the following platforms:
 
-* Linux
+* Linux (Ubuntu 16.04)
+* Windows (Windows 7)
 * Mac
 **Use either the Intel or gcc 4.8 compiler. Simulations using Nexus format and event data does not work using the Clang compiler.
