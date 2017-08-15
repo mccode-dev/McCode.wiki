@@ -1,0 +1,195 @@
+******--<><><>Warning: This is a draft. Work in progress******
+
+
+
+# A small note on the McStas Mantid integration [1]
+
+## Introduction
+The McStas-Mantid data interface can be used to read McStas event data into Mantid, from whereon further data reduction and analysis can be performed. The purpose of this page is to demonstrate the methodologies, techniques and workflows used when combining McStas and Mantid. To demonstrate the usage of the algorithm, we first use the templateSANS_Mantid.instr file which is distributed along with McStas in the neutron suite of instrument files. As a second example, we show how-to apply the McStas – Mantid interface to the ISIS SANS2D beamline.
+
+## Background and Motivation
+The McStas [2, 3] neutron ray-tracing simulation package is a versatile tool for producing accurate simulations of neutron scattering instruments at reactors and pulsed spallation sources. McStas is extensively used for design and optimization of instruments, virtual experiments, and user training. McStas is an abbreviation for Monte Carlo Simulation of triple axis spectrometers, but allows for describing and simulating any type of neutron scattering instrument.
+
+The Mantid [4, 5] project provides a framework that supports high-performance computing and visualisation of scientific data. Mantid has been created with the purpose to manipulate and analyse neutron and muon scattering data. Mantid is a short name for Manipulation and Analysis Toolkit for Instrument Data.
+
+By combining both the McStas neutron transport and the Mantid reduction framework a full circle of simulating a neutron scattering instrument can be achieved; where neutron transport, reduction and “analysis” can be done in one go.
+
+## The NeXus data format
+A number of large-scale neutron facilities use the NeXus data format [6] for storing neutron data. NeXus is derived from the Hierarchical Data Format (HDF) [7]. The details of how individual neutron facilities store neutron counts and metadata in NeXus files varies. However, the NeXus application programming interface (API) is supported on multiple platforms and has library support for multiple programming languages [6]. McStas can write NeXus files and Mantid can read and write NeXus data files.
+
+To use the McStas-Mantid interface the libraries for the NeXus data format must be installed on your computer.
+
+## McStas – Mantid workflow
+Generating McStas event data for Mantid is a bit different from running a standard McStas simulation. This is related to the way Mantid expects to read in event data. The generation of McStas event data for Mantid is a tree step procedure.
+
+1. From the McStas instrument file generate the IDF file for Mantid.
+2. Compile the McStas c code. Remember to link correctly to NeXus libraries.
+3. Run McStas simulation with the NeXus flag on to produce event data for Mantid.
+
+Step 1 will general an xml file for Mantid with a description of the instrument geometry, which is known as the Instrument Definition File (IDF). The IDF is used for TOF conversions in Mantid. Step 2 is used to make sure you McStas simulation can produce a NeXus file as output. Step 3 is to run the McStas simulation and ask for a NeXus file as output of the simulation, as opposed to several ascii files which is the default setup in McStas.
+
+By proper configuration of McStas this can all be done from the McStas GUI.  Step 2 depends on your OS. In the following we will show how to use the McStas-Mantid interface via the GUI or the CLI for different OS.
+
+## McStas conventions
+For McStas to auto generate an IDF the McStas instrument file must obey:
+
+* McStas instrument file name and the McStas defined name of the instrument must be the same
+  * E.g. templateSANS_Mantid.instr and “DEFINE INSTRUMENT templateSANS_Mantid(…. )”
+* In the McStas instrument file the source must be named “souceMantid”
+  * E.g. "COMPONENT sourceMantid = Source_simple(…. )"
+* In the McStas instrument file the sample must be named “sampleMantid”
+  * E.g. "COMPONENT sampleMantid = Sans_spheres(…. )"
+* In the McStas instrument file the event monitors must be named “nD_Mantid_#”
+  * E.g. "COMPONENT nD_Mantid_1 = Monitor_nD(…. )"
+
+The McStas component monitor_nD must be called with the argument: options ="mantid square x limits=[-0.2] bins=128 y limits=[-0.2] bins=128, neutron pixel t, list all neutrons". Number of bins and limits can be chosen freely.
+
+
+
+## McStas-Mantid GUI
+The McStas-Mantid interface can easily be controlled from the GUI. Below we show how to setup the simulation on Windows OS X, and Ubuntu.
+
+1. Open the McStas configuration file: File -> Configuration
+2. Change the setting as shown in figures below:
+   * In the section "mcrun": select "mcrun --format=NeXus"
+   * In the section "mcplot": select "mcplot-pyqtgraph"
+   * In the section "mcdisplay": select "mcdisplay-pl --format=Mantid" (Windows) or "mcdisplay.pl --format=Mantid" (OSX or Ubuntu)
+   * In the section "C flags": select this line depending on your OS
+     * Windows: "–g –O2 –lm –DUSE_NEXUS –llibNeXus-0 –I “C:/Program Files (x86)/NeXus Data Format/include/nexus” –L "C:/Program Files (x86)/NeXus Data Format/lib/nexus" 
+     * OS X: "–g –O2 –lm –DUSE_NEXUS –lNeXus –I/usr/local/include/nexus"
+     * Ubuntu: "–g –O2 –lm –DUSE_NEXUS –lNeXus" 
+
+
+<img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Win_config.png" height="500">
+
+<img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/OSX_config.png" height="500">
+
+
+<img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Ubuntu_config.png" height="500">
+
+
+You should check your local installation if the above mention paths to libraries and header files are equal – else change accordingly to your laptop settings.
+
+3. Load instrument file:
+   * Select "Open" and choose an instrument file you already have on disk. Download and use the latest version of [templateSANS_Mantid.inst](https://github.com/McStasMcXtrace/McCode/blob/master/mcstas-comps/examples/templateSANS_Mantid.instr)  
+   * From McGui: File -> New From Template -> templateSANS_Mantid.instr
+
+4. Compile the instrument file: Simulation -> Compile Instrument
+5. Generate the IDF: Press "Run" in Mcgui:
+   * In the section "Simulate/Trace" choose "Trace"
+   * In the section "Particle count" choose "1"
+   * Run simulation: Press "Start"
+
+<img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/IDF_gen.png" height="500">
+
+A new file is written to disk: templateSANS_Mantid.instr.xml
+
+6. Run the McStas simulation: Press "Run" in Mcgui:
+   * In the section "Simulate/Trace" choose "Simulate"
+   * In the section "Particle count" choose "1E8"
+   * In the section "Output subdir(optional)" write "1E8"
+   * Run simulation: Press "Start"
+
+<img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Run_NeXus.png" height="500">
+
+<img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Run_NeXus_output.png" height="500">
+
+A new folder is written to disk: 1E8 with two files: mccode.h5 and templateSANS_Mantid.instr. Notice: NeXus files cannot be plotted from McStas.
+
+
+## McStas-Mantid CLI
+The McStas-Mantid interface can also be controlled from the terminal, using this command line interface (CLI). Below we show how to setup the simulation on an OS X system. Windows and Ubuntu are done in a similar way:
+
+1. Compile McStas instrument file
+```{r, engine='bash', count_lines}
+$ mcstas templateSANS_Mantid.instr --trace 
+```
+
+2. Make the IDF for Mantid
+```{r, engine='bash', count_lines}
+$ mcdisplay.pl templateSANS_Mantid.instr --format=Mantid -n0
+```
+
+3. Make executable
+```{r, engine='bash', count_lines}
+$ gcc -o templateSANS_Mantid.out templateSANS_Mantid.c -lm -DUSE_NEXUS -lNeXus -I/usr/local/include/nexus/
+```
+
+4. Run the executable
+```{r, engine='bash', count_lines}
+$ ./templateSANS_Mantid.out --format=NeXus -d 1E8
+```
+
+
+## Mantid view of McStas event data
+Below we show how the simulated data from templateSANS_Mantid.instr can be view in Mantid
+
+1. Open MantidPlot
+2. Press "load" and select the just created Mcstas file: mccode.h5
+
+Below is shown a typical view of McStas data in  Mantid.
+
+<img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Mantid_load.png" height="700">
+ 
+
+## Install NeXus
+In order for McStas to produce Mantid readable output, NeXus needs to be installed.
+
+#### Windows
+The distribution packages for McStas as well as other extra packages may be downloaded via http://downloads.mcstas.org.  The latest NeXus installer can be found here http://downloads.mcstas.org/mcstas-2.4.1/windows/extras/.
+
+#### Mac OS X
+NeXus can be obtained from the Homebrew page. Installation is done from the command line.
+
+1. Open a browser and go to the webpage https://brew.sh
+2. Follow install instructions. Type in a terminal:
+```{r, engine='bash', count_lines}
+$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+3. Add “science” to search path
+```{r, engine='bash', count_lines}
+$ brew tap homebrew/science
+```
+4. Install NeXus data format
+```{r, engine='bash', count_lines}
+$ brew install nexusformat
+```
+
+#### Ubuntu 16.04 LTS
+NeXus can be installed from command line:
+
+1. Search for NeXus
+```{r, engine='bash', count_lines}
+$ apt-cache search libnexus
+```
+2. Install NeXus
+```{r, engine='bash', count_lines}
+$ sudo apt-get install libnexus0v5
+```
+
+Optionally you may download the NeXus source code (https://github.com/nexusformat/code) and compile the library locally.
+
+## Mantid reduction of McStas event data
+more to come later ....
+
+
+## Example 2: ISIS_SANS2d.instr 
+more to come later ....
+
+##  References:
+[1] Nielsen et all, JNR 18, 79
+
+[2] http://www.mcstas.org; Willendrup P. Farhi E. Lefmann K. McStas 1.7 - A New Version of the Flexible Monte Carlo Neutron Scattering Package, Physica B: Condensed Matter. Volume 350, Issues 1–3, Supplement, 15 July 2004, Pages E735–E737 / doi:10.1016/j.physb.2004.03.193
+
+[3] Willendrup, P.; Farhi E.; Knudsen E.; Filges U.; Lefmann K; McStas: past, present and future. Journal of Neutron Research 17, 2014 pp. 35-43 / http://content.iospress.com/articles/journal -of- neutron-research/jnr004
+
+[4] O. Arnold, et al., Mantid—Data analysis and visualization
+package for neutron scattering and μSR experiments, Nuclear Instruments and Methods in
+Physics Research Section A, Volume 764, 11 November 2014, Pages 156-166 /
+http://dx.doi.org/10.1016/j.nima.2014.07.029
+
+[5] http://www.mantidproject.org
+
+[6] http://www.nexusformat.org
+
+[7] https://www.hdfgroup.org/HDF5/
