@@ -170,8 +170,36 @@ $ sudo apt-get install libnexus0v5
 Optionally you may download the NeXus source code (https://github.com/nexusformat/code) and compile the library locally.
 
 ## Mantid reduction of McStas event data
-more to come later ....
+Once McStas event data has been loaded into Mantid, all of Mantid analysis methods can be applied to the dataset. This makes already developed and tested methods from Mantid directly applicable to McStas data, and will in turn make the analysis faster as the users do not have to reinvent and re-implement reduction and analysis methods. As an example of this we consider the McStas simulation from above.
 
+By a proper set operations on the original McStas event data [1], Mantid can eventually return the scattering curve I(q) for the data recorded on the detector, and hence the scattering cross section of the sample can be deduced; including sample specific material parameters. Use the python script below in Mantid to evaluate I(q).
+
+```python
+from mantid.simpleapi import *
+
+# load McStas NeXus file
+ws = Load('mccode.h5')
+
+# Read the event data. Rebin and TOF conversion
+sample = Rebin(ws[0],'10', False)
+sample = ConvertUnits(sample, 'Wavelength')
+binning = '1.75,0.05,16.5'
+sample  = Rebin(sample, binning)
+
+# Read normalizaion data
+mcstasMonitor = CloneWorkspace(mtd['Edet0.dat_ws'])
+mcstasMonitor = ConvertToHistogram(mcstasMonitor)
+mcstasMonitor = rebin(mcstasMonitor, binning)
+monitor = CreateWorkspace(mcstasMonitor.dataX(0), mcstasMonitor.dataY(0), mcstasMonitor.dataE(0), UnitX='Wavelength')
+
+# Reduce data to scattering cuvre I(q)
+binningMASK = '0.0035,0.001,0.7'
+Iq_1D = Q1D(sample, binningMASK, WavelengthAdj='monitor')
+```
+
+See Ref. [1] for full explanation of the specific Mantid methods used. For comparison, we have also included the scattering curve evaluated by SasView, a SANS data analysis tool [8], using the same material parameters as given in the McStas scattering sample “Sans_spheres”.
+
+<img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Mantid_reduction.png" height="700">
 
 ## Example 2: ISIS_SANS2d.instr 
 more to come later ....
@@ -193,3 +221,5 @@ http://dx.doi.org/10.1016/j.nima.2014.07.029
 [6] http://www.nexusformat.org
 
 [7] https://www.hdfgroup.org/HDF5/
+
+[8] http://www.sasview.org
