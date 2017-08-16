@@ -238,9 +238,9 @@ Optionally you may download the NeXus source code (https://github.com/nexusforma
 ##  References
 [1] Nielsen, T.R.;  Markvardsen, A.J. and Willendrup, P. "_McStas and Mantid integration_". Journal of Neutron Research, vol. 18, no. 2-3, pp. 79-92, 2015
 
-[2] http://www.mcstas.org; Willendrup P.; Farhi E. and Lefmann K. "_McStas 1.7 - A New Version of the Flexible Monte Carlo Neutron Scattering Package_", Physica B: Condensed Matter. Volume 350, Issues 1–3, Supplement, 15 July 2004, Pages E735–E737 
+[2] Willendrup P.; Farhi E. and Lefmann K. "_McStas 1.7 - A New Version of the Flexible Monte Carlo Neutron Scattering Package_", Physica B: Condensed Matter. Volume 350, Issues 1–3, Supplement, 15 July 2004, Pages E735–E737. http://www.mcstas.org 
 
-[3] Willendrup, P.; Farhi E.; Knudsen E.; Filges U. and Lefmann K; "_McStas: past, present and future_". Journal of Neutron Research 17, 2014 pp. 35-43.  http://content.iospress.com/articles/journal-of-neutron-research/jnr004
+[3] Willendrup, P.; Farhi E.; Knudsen E.; Filges U. and Lefmann K; "_McStas: past, present and future_". Journal of Neutron Research, vol. 17, no. 1, pp. 35-43, 2014.  http://content.iospress.com/articles/journal-of-neutron-research/jnr004
 
 [4] O. Arnold; et al., "_Mantid—Data analysis and visualization_
 _package for neutron scattering and μSR experiments_", Nuclear Instruments and Methods in
@@ -251,6 +251,6 @@ http://dx.doi.org/10.1016/j.nima.2014.07.029
 
 [6] http://www.nexusformat.org
 
-[7] https://www.hdfgroup.org/HDF5/
+[7] https://www.hdfgroup.org/HDF5
 
 [8] http://www.sasview.org
