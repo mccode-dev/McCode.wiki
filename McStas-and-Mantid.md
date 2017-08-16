@@ -61,7 +61,10 @@ The McStas component monitor_nD must be called with the argument: options ="mant
 
 
 ## McStas Mantid GUI
-The McStas-Mantid interface can easily be controlled from the GUI. Below we show how to setup the simulation on Windows OS X, and Ubuntu.
+The McStas-Mantid interface can easily be controlled from the GUI. Below we show how to setup the simulation on Windows OS X, and Ubuntu. 
+
+
+**Windows users** need to download the latest version of [mccode-r.c](https://github.com/McStasMcXtrace/McCode/blob/master/common/lib/share/mccode-r.c) in order to generate IDF data in the mccode.h5 file which Mantid can read.
 
 1. Open the McStas configuration file: File -> Configuration
 2. Change the setting as shown in figures below:
@@ -112,7 +115,11 @@ A new folder is written to disk: 1E8 with two files: mccode.h5 and templateSANS_
 
 
 ## McStas Mantid CLI
-The McStas-Mantid interface can also be controlled from the terminal, using this command line interface (CLI). Below we show how to setup the simulation on an OS X system. Windows and Ubuntu are done in a similar way:
+The McStas-Mantid interface can also be controlled from the terminal, using this command line interface (CLI). Below we show how to setup the simulation on an OS X system. Windows and Ubuntu are done in a similar way. 
+
+**Windows users** need to download the latest version of [mccode-r.c](https://github.com/McStasMcXtrace/McCode/blob/master/common/lib/share/mccode-r.c) in order to generate IDF data in the mccode.h5 file which Mantid can read.
+
+
 
 1. Compile McStas instrument file
 ```{r, engine='bash', count_lines}
