@@ -22,14 +22,14 @@
 The McStas-Mantid data interface can be used to read McStas event data into Mantid, from whereon further data reduction and analysis can be performed. The purpose of this page is to demonstrate the methodologies, techniques and workflows used when combining McStas and Mantid. To demonstrate the usage of the algorithm, we first use the templateSANS_Mantid.instr file which is distributed along with McStas in the neutron suite of instrument files. As a second example, we show how-to apply the McStas – Mantid interface to the ISIS SANS2D beamline.
 
 ## Background and Motivation
-The McStas [2, 3] neutron ray-tracing simulation package is a versatile tool for producing accurate simulations of neutron scattering instruments at reactors and pulsed spallation sources. McStas is extensively used for design and optimization of instruments, virtual experiments, and user training. McStas is an abbreviation for Monte Carlo Simulation of triple axis spectrometers, but allows for describing and simulating any type of neutron scattering instrument.
+The McStas [2, 3, 5] neutron ray-tracing simulation package is a versatile tool for producing accurate simulations of neutron scattering instruments at reactors and pulsed spallation sources. McStas is extensively used for design and optimization of instruments, virtual experiments, and user training. McStas is an abbreviation for Monte Carlo Simulation of triple axis spectrometers, but allows for describing and simulating any type of neutron scattering instrument.
 
-The Mantid [4, 5] project provides a framework that supports high-performance computing and visualisation of scientific data. Mantid has been created with the purpose to manipulate and analyse neutron and muon scattering data. Mantid is a short name for Manipulation and Analysis Toolkit for Instrument Data.
+The Mantid [4, 6] project provides a framework that supports high-performance computing and visualisation of scientific data. Mantid has been created with the purpose to manipulate and analyse neutron and muon scattering data. Mantid is a short name for Manipulation and Analysis Toolkit for Instrument Data.
 
 By combining both the McStas neutron transport and the Mantid reduction framework a full circle of simulating a neutron scattering instrument can be achieved; where neutron transport, reduction and “analysis” can be done in one go.
 
 ## The NeXus data format
-A number of large-scale neutron facilities use the NeXus data format [6] for storing neutron data. NeXus is derived from the Hierarchical Data Format (HDF) [7]. The details of how individual neutron facilities store neutron counts and metadata in NeXus files varies. However, the NeXus application programming interface (API) is supported on multiple platforms and has library support for multiple programming languages [6]. McStas can write NeXus files and Mantid can read and write NeXus data files.
+A number of large-scale neutron facilities use the NeXus data format [7] for storing neutron data. NeXus is derived from the Hierarchical Data Format (HDF) [8]. The details of how individual neutron facilities store neutron counts and metadata in NeXus files varies. However, the NeXus application programming interface (API) is supported on multiple platforms and has library support for multiple programming languages [7]. McStas can write NeXus files and Mantid can read and write NeXus data files.
 
 To use the McStas-Mantid interface the libraries for the NeXus data format must be installed on your computer.
 
@@ -186,7 +186,7 @@ Iq_1D = Q1D(sample, binningMASK, WavelengthAdj='monitor')
 * Copy the Python code to the Script Window
 * Run reduction: Execute -> Execute All
 
-See Ref. [1] for full explanation of the specific Mantid methods used. For comparison, we have also included the scattering curve evaluated by SasView, a SANS data analysis tool [8], using the same material parameters as given in the McStas scattering sample “Sans_spheres”.
+See Ref. [1] for full explanation of the specific Mantid methods used. For comparison, we have also included the scattering curve evaluated by SasView, a SANS data analysis tool [9], using the same material parameters as given in the McStas scattering sample “Sans_spheres”.
 
 <img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Mantid_reduction.png" height="700">
 
@@ -236,9 +236,10 @@ Optionally you may download the NeXus source code (https://github.com/nexusforma
 
 
 ##  References
-[1] Nielsen, T.R.;  Markvardsen, A.J. and Willendrup, P. "_McStas and Mantid integration_". Journal of Neutron Research, vol. 18, no. 2-3, pp. 79-92, 2015
+[1] Nielsen, T.R.;  Markvardsen, A.J. and Willendrup, P. "_McStas and Mantid integration_". Journal of Neutron Research, vol. 18, no. 2-3, pp. 79-92, 2015. http://content.iospress.com/articles/journal-of-neutron-research/jnr026
 
-[2] Willendrup P.; Farhi E. and Lefmann K. "_McStas 1.7 - A New Version of the Flexible Monte Carlo Neutron Scattering Package_", Physica B: Condensed Matter. Volume 350, Issues 1–3, Supplement, 15 July 2004, Pages E735–E737. http://www.mcstas.org 
+
+[2] Willendrup P.; Farhi E. and Lefmann K. "_McStas 1.7 - A New Version of the Flexible Monte Carlo Neutron Scattering Package_", Physica B: Condensed Matter. Volume 350, Issues 1–3, Supplement, 15 July 2004, Pages E735–E737.  https://doi.org/10.1016/j.physb.2004.03.193
 
 [3] Willendrup, P.; Farhi E.; Knudsen E.; Filges U. and Lefmann K; "_McStas: past, present and future_". Journal of Neutron Research, vol. 17, no. 1, pp. 35-43, 2014.  http://content.iospress.com/articles/journal-of-neutron-research/jnr004
 
@@ -247,10 +248,12 @@ _package for neutron scattering and μSR experiments_", Nuclear Instruments and 
 Physics Research Section A, Volume 764, 11 November 2014, Pages 156-166.
 http://dx.doi.org/10.1016/j.nima.2014.07.029
 
-[5] http://www.mantidproject.org
+[5] http://www.mcstas.org
 
-[6] http://www.nexusformat.org
+[6] http://www.mantidproject.org
 
-[7] https://www.hdfgroup.org/HDF5
+[7] http://www.nexusformat.org
 
-[8] http://www.sasview.org
+[8] https://www.hdfgroup.org/HDF5
+
+[9] http://www.sasview.org
