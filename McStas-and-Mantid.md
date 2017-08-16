@@ -229,14 +229,14 @@ Optionally you may download the NeXus source code (https://github.com/nexusforma
 
 
 ##  References
-[1] Nielsen, T.R.;  Markvardsen, A.J. ; Willendrup, P. Journal of Neutron Research, vol. 18, no. 2-3, pp. 79-92, 2015
+[1] Nielsen, T.R.;  Markvardsen, A.J. ; Willendrup, P. "_McStas and Mantid integration_". Journal of Neutron Research, vol. 18, no. 2-3, pp. 79-92, 2015
 
-[2] http://www.mcstas.org; Willendrup P. Farhi E. Lefmann K. McStas 1.7 - A New Version of the Flexible Monte Carlo Neutron Scattering Package, Physica B: Condensed Matter. Volume 350, Issues 1–3, Supplement, 15 July 2004, Pages E735–E737 
+[2] http://www.mcstas.org; Willendrup P. Farhi E. Lefmann K. "_McStas 1.7 - A New Version of the Flexible Monte Carlo Neutron Scattering Package_", Physica B: Condensed Matter. Volume 350, Issues 1–3, Supplement, 15 July 2004, Pages E735–E737 
 
-[3] Willendrup, P.; Farhi E.; Knudsen E.; Filges U.; Lefmann K; McStas: past, present and future. Journal of Neutron Research 17, 2014 pp. 35-43.  http://content.iospress.com/articles/journal-of-neutron-research/jnr004
+[3] Willendrup, P.; Farhi E.; Knudsen E.; Filges U.; Lefmann K; "_McStas: past, present and future_". Journal of Neutron Research 17, 2014 pp. 35-43.  http://content.iospress.com/articles/journal-of-neutron-research/jnr004
 
-[4] O. Arnold, et al., Mantid—Data analysis and visualization
-package for neutron scattering and μSR experiments, Nuclear Instruments and Methods in
+[4] O. Arnold, et al., "_Mantid—Data analysis and visualization_
+_package for neutron scattering and μSR experiments_", Nuclear Instruments and Methods in
 Physics Research Section A, Volume 764, 11 November 2014, Pages 156-166.
 http://dx.doi.org/10.1016/j.nima.2014.07.029
 
