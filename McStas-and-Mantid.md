@@ -4,6 +4,20 @@
 
 # A small note on the McStas Mantid integration [1]
 
+# Table of Contents
+1. [Introduction](#introduction)
+2. [Background and Motivation](#background-and-motivation)
+3. [The NeXus data format](#the-nexus-data-format)
+4. [McStas Mantid workflow](#mcstas-mantid-workflow)
+5. [McStas conventions](#mcstas-conventions)
+6. [McStas Mantid GUI](#mcstas-mantid-gui)
+7. [McStas Mantid CLI](#mcstas-mantid-cli)
+8. [Mantid view of McStas event data](#mantid-view-of-mcstas-event-data)
+9. [Mantid reduction of McStas event data](#mantid-reduction-of-mcstas-event-data)
+10. [ISIS SANS2D](#isis-sans2d)
+11. [Install NeXus](#install-nexus)
+12. [References](#references)
+
 ## Introduction
 The McStas-Mantid data interface can be used to read McStas event data into Mantid, from whereon further data reduction and analysis can be performed. The purpose of this page is to demonstrate the methodologies, techniques and workflows used when combining McStas and Mantid. To demonstrate the usage of the algorithm, we first use the templateSANS_Mantid.instr file which is distributed along with McStas in the neutron suite of instrument files. As a second example, we show how-to apply the McStas – Mantid interface to the ISIS SANS2D beamline.
 
@@ -19,7 +33,7 @@ A number of large-scale neutron facilities use the NeXus data format [6] for sto
 
 To use the McStas-Mantid interface the libraries for the NeXus data format must be installed on your computer.
 
-## McStas – Mantid workflow
+## McStas Mantid workflow
 Generating McStas event data for Mantid is a bit different from running a standard McStas simulation. This is related to the way Mantid expects to read in event data. The generation of McStas event data for Mantid is a tree step procedure.
 
 1. From the McStas instrument file generate the IDF file for Mantid.
@@ -46,7 +60,7 @@ The McStas component monitor_nD must be called with the argument: options ="mant
 
 
 
-## McStas-Mantid GUI
+## McStas Mantid GUI
 The McStas-Mantid interface can easily be controlled from the GUI. Below we show how to setup the simulation on Windows OS X, and Ubuntu.
 
 1. Open the McStas configuration file: File -> Configuration
@@ -97,7 +111,7 @@ A new file is written to disk: templateSANS_Mantid.instr.xml
 A new folder is written to disk: 1E8 with two files: mccode.h5 and templateSANS_Mantid.instr. Notice: NeXus files cannot be plotted from McStas.
 
 
-## McStas-Mantid CLI
+## McStas Mantid CLI
 The McStas-Mantid interface can also be controlled from the terminal, using this command line interface (CLI). Below we show how to setup the simulation on an OS X system. Windows and Ubuntu are done in a similar way:
 
 1. Compile McStas instrument file
@@ -131,6 +145,44 @@ Below is shown a typical view of McStas data in  Mantid.
 
 <img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Mantid_load.png" height="700">
  
+
+## Mantid reduction of McStas event data
+Once McStas event data has been loaded into Mantid, all of Mantid analysis methods can be applied to the dataset. This makes already developed and tested methods from Mantid directly applicable to McStas data, and will in turn make the analysis faster as the users do not have to reinvent and re-implement reduction and analysis methods. As an example of this we consider the McStas simulation from above.
+
+By a proper set operations on the original McStas event data [1], Mantid can eventually return the scattering curve I(q) for the data recorded on the detector, and hence the scattering cross section of the sample can be deduced; including sample specific material parameters. Use the python script below in Mantid to evaluate I(q).
+
+```python
+from mantid.simpleapi import *
+
+# load McStas NeXus file
+ws = Load('mccode.h5')
+
+# Read the event data. Rebin and TOF conversion
+sample = Rebin(ws[0],'10', False)
+sample = ConvertUnits(sample, 'Wavelength')
+binning = '1.75,0.05,16.5'
+sample  = Rebin(sample, binning)
+
+# Read normalizaion data
+mcstasMonitor = CloneWorkspace(mtd['Edet0.dat_ws'])
+mcstasMonitor = ConvertToHistogram(mcstasMonitor)
+mcstasMonitor = rebin(mcstasMonitor, binning)
+monitor = CreateWorkspace(mcstasMonitor.dataX(0), mcstasMonitor.dataY(0), mcstasMonitor.dataE(0), UnitX='Wavelength')
+
+# Reduce data to scattering cuvre I(q)
+binningMASK = '0.0035,0.001,0.7'
+Iq_1D = Q1D(sample, binningMASK, WavelengthAdj='monitor')
+```
+
+See Ref. [1] for full explanation of the specific Mantid methods used. For comparison, we have also included the scattering curve evaluated by SasView, a SANS data analysis tool [8], using the same material parameters as given in the McStas scattering sample “Sans_spheres”.
+
+<img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Mantid_reduction.png" height="700">
+
+
+## ISIS SANS2D
+more to come later ....
+
+
 
 ## Install NeXus
 In order for McStas to produce Mantid readable output, NeXus needs to be installed.
@@ -169,42 +221,9 @@ $ sudo apt-get install libnexus0v5
 
 Optionally you may download the NeXus source code (https://github.com/nexusformat/code) and compile the library locally.
 
-## Mantid reduction of McStas event data
-Once McStas event data has been loaded into Mantid, all of Mantid analysis methods can be applied to the dataset. This makes already developed and tested methods from Mantid directly applicable to McStas data, and will in turn make the analysis faster as the users do not have to reinvent and re-implement reduction and analysis methods. As an example of this we consider the McStas simulation from above.
 
-By a proper set operations on the original McStas event data [1], Mantid can eventually return the scattering curve I(q) for the data recorded on the detector, and hence the scattering cross section of the sample can be deduced; including sample specific material parameters. Use the python script below in Mantid to evaluate I(q).
 
-```python
-from mantid.simpleapi import *
-
-# load McStas NeXus file
-ws = Load('mccode.h5')
-
-# Read the event data. Rebin and TOF conversion
-sample = Rebin(ws[0],'10', False)
-sample = ConvertUnits(sample, 'Wavelength')
-binning = '1.75,0.05,16.5'
-sample  = Rebin(sample, binning)
-
-# Read normalizaion data
-mcstasMonitor = CloneWorkspace(mtd['Edet0.dat_ws'])
-mcstasMonitor = ConvertToHistogram(mcstasMonitor)
-mcstasMonitor = rebin(mcstasMonitor, binning)
-monitor = CreateWorkspace(mcstasMonitor.dataX(0), mcstasMonitor.dataY(0), mcstasMonitor.dataE(0), UnitX='Wavelength')
-
-# Reduce data to scattering cuvre I(q)
-binningMASK = '0.0035,0.001,0.7'
-Iq_1D = Q1D(sample, binningMASK, WavelengthAdj='monitor')
-```
-
-See Ref. [1] for full explanation of the specific Mantid methods used. For comparison, we have also included the scattering curve evaluated by SasView, a SANS data analysis tool [8], using the same material parameters as given in the McStas scattering sample “Sans_spheres”.
-
-<img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Mantid_reduction.png" height="700">
-
-## Example 2: ISIS_SANS2d.instr 
-more to come later ....
-
-##  References:
+##  References
 [1] Nielsen et all, JNR 18, 79
 
 [2] http://www.mcstas.org; Willendrup P. Farhi E. Lefmann K. McStas 1.7 - A New Version of the Flexible Monte Carlo Neutron Scattering Package, Physica B: Condensed Matter. Volume 350, Issues 1–3, Supplement, 15 July 2004, Pages E735–E737 / doi:10.1016/j.physb.2004.03.193
