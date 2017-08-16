@@ -174,6 +174,11 @@ binningMASK = '0.0035,0.001,0.7'
 Iq_1D = Q1D(sample, binningMASK, WavelengthAdj='monitor')
 ```
 
+* In the Script Interpreter window (i.e. the IPython Console) navigate to the folder with the McStas NeXus event data: cd /path/to/folder
+* Open the Python script editor: View -> Script Window
+* Copy the Python code to the Script Window
+* Run reduction: Execute -> Execute All
+
 See Ref. [1] for full explanation of the specific Mantid methods used. For comparison, we have also included the scattering curve evaluated by SasView, a SANS data analysis tool [8], using the same material parameters as given in the McStas scattering sample “Sans_spheres”.
 
 <img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Mantid_reduction.png" height="700">
