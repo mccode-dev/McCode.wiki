@@ -31,7 +31,7 @@ By combining both the McStas neutron transport and the Mantid reduction framewor
 ## The NeXus data format
 A number of large-scale neutron facilities use the NeXus data format [7] for storing neutron data. NeXus is derived from the Hierarchical Data Format (HDF) [8]. The details of how individual neutron facilities store neutron counts and metadata in NeXus files varies. However, the NeXus application programming interface (API) is supported on multiple platforms and has library support for multiple programming languages [7]. McStas can write NeXus files and Mantid can read and write NeXus data files.
 
-To use the McStas-Mantid interface the libraries for the NeXus data format must be installed on your computer.
+To use the McStas-Mantid interface the libraries for the NeXus data format must be installed on your computer. See section [Install NeXus](#install-nexus) for how-to install NeXus.
 
 ## McStas Mantid workflow
 Generating McStas event data for Mantid is a bit different from running a standard McStas simulation. This is related to the way Mantid expects to read in event data. The generation of McStas event data for Mantid is a tree step procedure.
