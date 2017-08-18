@@ -77,13 +77,15 @@ The McStas-Mantid interface can easily be controlled from the GUI. Below we show
      * Ubuntu: "–g –O2 –lm –DUSE_NEXUS –lNeXus" 
 
 
-<img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Win_config.png" height="500">
+<img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Win_config.png" height="495">
 
-<img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/OSX_config.png" height="500">
+<img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/OSX_config.png" height="495">
 
 
-<img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Ubuntu_config.png" height="500">
+<img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Ubuntu_config.png" height="495">
 
+
+Above is show the McStas mcgui configuration widget for Windows, Mac OS X, and Ubuntu (from left to right).
 
 You should check your local installation if the above mention paths to libraries and header files are equal – else change accordingly to your laptop settings.
 
@@ -107,9 +109,9 @@ A new file is written to disk: templateSANS_Mantid.instr.xml
    * In the section "Output subdir(optional)" type "1E8"
    * Run simulation: Press "Start"
 
-<img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Run_NeXus.png" height="500">
+<img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Run_NeXus.png" height="450">
 
-<img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Run_NeXus_output.png" height="500">
+<img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Run_NeXus_output.png" height="450">
 
 A new folder is written to disk: 1E8 with two files: mccode.h5 and templateSANS_Mantid.instr. Notice: NeXus files cannot be plotted from McStas.
 
