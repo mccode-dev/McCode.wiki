@@ -1,25 +1,25 @@
-******--<><><>Warning: This is a draft. Work in progress******
-
-
-
 # A small note on the McStas Mantid integration [1]
 
 # Table of Contents
 1. [Introduction](#introduction)
-2. [Background and Motivation](#background-and-motivation)
-3. [The NeXus data format](#the-nexus-data-format)
-4. [McStas Mantid workflow](#mcstas-mantid-workflow)
-5. [McStas conventions](#mcstas-conventions)
-6. [McStas Mantid GUI](#mcstas-mantid-gui)
-7. [McStas Mantid CLI](#mcstas-mantid-cli)
-8. [Mantid view of McStas event data](#mantid-view-of-mcstas-event-data)
-9. [Mantid reduction of McStas event data](#mantid-reduction-of-mcstas-event-data)
-10. [ISIS SANS2D](#isis-sans2d)
-11. [Install NeXus](#install-nexus)
-12. [References](#references)
+2. [Quick Start Guide](#quick-start-guide)
+3. [Background and Motivation](#background-and-motivation)
+4. [The NeXus data format](#the-nexus-data-format)
+5. [McStas Mantid workflow](#mcstas-mantid-workflow)
+6. [McStas conventions](#mcstas-conventions)
+7. [McStas Mantid GUI](#mcstas-mantid-gui)
+8. [McStas Mantid CLI](#mcstas-mantid-cli)
+9. [Mantid view of McStas event data](#mantid-view-of-mcstas-event-data)
+10. [Mantid reduction of McStas event data](#mantid-reduction-of-mcstas-event-data)
+11. [ISIS SANS2D](#isis-sans2d)
+12. [Install NeXus](#install-nexus)
+13. [References](#references)
 
 ## Introduction
 The McStas-Mantid data interface can be used to read McStas event data into Mantid, from whereon further data reduction and analysis can be performed. The purpose of this page is to demonstrate the methodologies, techniques and workflows used when combining McStas and Mantid. To demonstrate the usage of the algorithm, we first use the templateSANS_Mantid.instr file which is distributed along with McStas in the neutron suite of instrument files. As a second example, we show how-to apply the McStas – Mantid interface to the ISIS SANS2D beamline.
+
+## Quick Start Guide
+Jump to section [McStas Mantid GUI](#mcstas-mantid-gui) for summary of the McStas Mantid workflow.
 
 ## Background and Motivation
 The McStas [2, 3, 5] neutron ray-tracing simulation package is a versatile tool for producing accurate simulations of neutron scattering instruments at reactors and pulsed spallation sources. McStas is extensively used for design and optimization of instruments, virtual experiments, and user training. McStas is an abbreviation for Monte Carlo Simulation of triple axis spectrometers, but allows for describing and simulating any type of neutron scattering instrument.
@@ -192,7 +192,14 @@ See Ref. [1] for full explanation of the specific Mantid methods used. For compa
 
 
 ## ISIS SANS2D
-more to come later ....
+In this section, we shall consider a more realistic McStas description of a neutron scattering instrument: the ISIS SANS2d beam line. Download and use the latest version of [ISIS_SANS2d_Mantid.instr](https://github.com/McStasMcXtrace/McCode/blob/master/mcstas-comps/examples/ISIS_SANS2d_Mantid.instr) and the latest version [SANS_benchmark2.comp](https://github.com/McStasMcXtrace/McCode/blob/master/mcstas-comps/contrib/SANS_benchmark2.comp). Run the McStas simulation as describe above.
+
+The SANS2D instrument has a curved neutron guide. The bending optics is included in the McStas description, but it poses a problem for Mantid, since the TOF conversion in Mantid assumes a straight flight path from source to sample. To by-pass this, we simply artificially introduce the sourceMantid component as a specific point in space without any neutron transport duties associated (i.e. just as an Arm). At the same time, we keep the ISIS source component at the origin. In summery we have then kept the neutron transport correct, but adjusted the geometry (the IDF file) passed on to Mantid, such that the flight path from source to sample appears as a straight line to Mantid. See the instrument file for implementation details.
+
+In the figure below we show the results of running to different simulation of the ISIS_SANS2D_Mantid.instr file. In both cases the sample consists of monodisperse nano spheres with a radius of 150Å.  In the first simulation, Sim1, we have kept the default aperture settings, i.e. S6=A2=0.006m and run the simulation with 1E8 rays. In the second simulation, Sim2, we have changed the default aperture settings to S6=A2=0.001m and the run the simulation with 3E10 rays. The McStas event data can then be reduced to get the scattering curve I(q) by use the Python script as described above.
+
+
+<img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/ISIS_SANS2d_Iq.png" height="500">
 
 
 
