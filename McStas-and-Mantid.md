@@ -94,7 +94,7 @@ You should check your local installation if the above mention paths to libraries
 4. Compile the instrument file: Simulation -> Compile Instrument
 5. Generate the IDF: Press "Run" in Mcgui:
    * In the section "Simulate/Trace" choose "Trace"
-   * In the section "Particle count" choose "1"
+   * In the section "Particle count" type "1"
    * Run simulation: Press "Start"
 
 <img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/IDF_gen.png" height="500">
@@ -103,8 +103,8 @@ A new file is written to disk: templateSANS_Mantid.instr.xml
 
 6. Run the McStas simulation: Press "Run" in Mcgui:
    * In the section "Simulate/Trace" choose "Simulate"
-   * In the section "Particle count" choose "1E8"
-   * In the section "Output subdir(optional)" write "1E8"
+   * In the section "Particle count" type "1E8"
+   * In the section "Output subdir(optional)" type "1E8"
    * Run simulation: Press "Start"
 
 <img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Run_NeXus.png" height="500">
@@ -196,7 +196,7 @@ In this section, we shall consider a more realistic McStas description of a neut
 
 The SANS2D instrument has a curved neutron guide. The bending optics is included in the McStas description, but it poses a problem for Mantid, since the TOF conversion in Mantid assumes a straight flight path from source to sample. To by-pass this, we simply artificially introduce the sourceMantid component as a specific point in space without any neutron transport duties associated (i.e. just as an Arm). At the same time, we keep the ISIS source component at the origin. In summery we have then kept the neutron transport correct, but adjusted the geometry (the IDF file) passed on to Mantid, such that the flight path from source to sample appears as a straight line to Mantid. See the instrument file for implementation details.
 
-In the figure below we show the results of running to different simulation of the ISIS_SANS2D_Mantid.instr file. In both cases the sample consists of monodisperse nano spheres with a radius of 150Å.  In the first simulation, Sim1, we have kept the default aperture settings, i.e. S6=A2=0.006m and run the simulation with 1E8 rays. In the second simulation, Sim2, we have changed the default aperture settings to S6=A2=0.001m and the run the simulation with 3E10 rays. The McStas event data can then be reduced to get the scattering curve I(q) by use the Python script as described above.
+In the figure below we show the results of running to different simulation of the ISIS_SANS2D_Mantid.instr file. In both cases the sample consists of monodisperse nano spheres with a radius of 150Å.  In the first simulation, Sim1, we have kept the default aperture settings, i.e. S6=A2=0.006m and run the simulation with 1E8 rays. In the second simulation, Sim2, we have changed the default aperture settings to S6=A2=0.001m and the run the simulation with 3E10 rays. The McStas event data can then be reduced to get the scattering curve I(q) by using the Python script as described above.
 
 
 <img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/ISIS_SANS2d_Iq.png" height="500">
