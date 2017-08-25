@@ -194,10 +194,10 @@ To show how the reduction methodology works in Mantid we shall consider the McSt
 
 
 Use the steps and python script listed below in Mantid to evaluate I(q):
-1.  In the Script Interpreter window (i.e. the IPython Console) navigate to the folder with the McStas NeXus event data: cd /path/to/folder
-2. Open the Python script editor: View -> Script Window
-3. Copy the Python code to the Script Window
-4. Run reduction: Execute -> Execute All
+* In the Script Interpreter window (i.e. the IPython Console) navigate to the folder with the McStas NeXus event data: cd /path/to/folder
+* Open the Python script editor: View -> Script Window
+* Copy the Python code to the Script Window
+* Run reduction: Execute -> Execute All
 
 ```python
 from mantid.simpleapi import *
