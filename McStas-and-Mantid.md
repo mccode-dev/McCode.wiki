@@ -9,7 +9,7 @@
 6. [McStas conventions](#mcstas-conventions)
 7. [McStas GUI](#mcstas-gui)
 8. [McStas CLI](#mcstas-cli)
-9. [Mantid view of McStas event data](#mantid-view-of-mcstas-event-data)
+9. [MantidPlot view of McStas event data](#mantidplot-view-of-mcstas-event-data)
 10. [Mantid reduction of McStas event data](#mantid-reduction-of-mcstas-event-data)
 11. [ISIS SANS2D](#isis-sans2d)
 12. [Install NeXus](#install-nexus)
@@ -127,6 +127,7 @@ A new file is written to disk: templateSANS_Mantid.instr.xml
 <figure>
 <img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Run_NeXus.png" height="450">
 <img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Run_NeXus_output.png" height="450">
+<br>
 <figcaption><b>Figure 3:</b> McStas GUI run widget (left). McStas GUI simulation started (right).</figcaption>
 </figure>
 
@@ -137,48 +138,66 @@ A new folder is written to disk `1E8` with two files: `mccode.h5` and `templateS
 
 
 ## McStas CLI
-The McStas-Mantid interface can also be controlled from the terminal, using this command line interface (CLI). Below we show how to setup the simulation on an OS X system. Windows and Ubuntu are done in a similar way. 
+Generating McStas event data for Mantid can also be controlled from the terminal, using this command line interface (CLI). _Below we show how to setup the simulation for OSX 10.12. Windows and Ubuntu are done in a similar way._ For McStas we use version 2.4.1. 
 
-**Windows users** need to download the latest version of [mccode-r.c](https://github.com/McStasMcXtrace/McCode/blob/master/common/lib/share/mccode-r.c) in order to generate IDF data in the mccode.h5 file which Mantid can read.
+**Windows users** need to download the latest version of [mccode-r.c](https://github.com/McStasMcXtrace/McCode/blob/master/common/lib/share/mccode-r.c) in order to generate IDF data in the mccode.h5 file which Mantid can read. Copy the file to the directory where your McStas instrument file is located.
 
 
-
+### Mac OS X
 1. Compile McStas instrument file
 ```{r, engine='bash', count_lines}
 $ mcstas templateSANS_Mantid.instr --trace 
 ```
 
-2. Make the IDF for Mantid
+2. Generate the IDF for Mantid
 ```{r, engine='bash', count_lines}
 $ mcdisplay.pl templateSANS_Mantid.instr --format=Mantid -n0
 ```
 
-3. Make executable
+3. Generate executable
 ```{r, engine='bash', count_lines}
 $ gcc -o templateSANS_Mantid.out templateSANS_Mantid.c -lm -DUSE_NEXUS -lNeXus -I/usr/local/include/nexus/
 ```
 
-4. Run the executable
+4. Run the executable and use the default parameters 
 ```{r, engine='bash', count_lines}
 $ ./templateSANS_Mantid.out --format=NeXus -d 1E8
 ```
 
 
-## Mantid view of McStas event data
-Below we show how the simulated data from templateSANS_Mantid.instr can be view in Mantid
+## MantidPlot view of McStas event data
+Below we show how the simulated data from templateSANS_Mantid.instr can be view in Mantid by just using the Mantid GUI. Use Mantid version 3.4 or later. 
 
 1. Open MantidPlot
-2. Press "load" and select the just created Mcstas file: mccode.h5
+2. Press `load` and select the just created Mcstas file mccode.h5
 
-Below is shown a typical view of McStas data in  Mantid.
+Figure 4 shows a typical view of McStas data in  Mantid. Use the following steps:
+* In `Workspaces` left-click on the McStas data `mccode`
+* Right-click on `EventData_mccode` choose `Show Instrument`
+* Zoom in/out and rotate to find the detector
+* Right-click on `Edet1.dat_mccode` choose `Plot Spectrum`
+* Right-click on `PSD.dat_mccode` choose `Color fill plot`
 
+
+</figure>
 <img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Mantid_load.png" height="700">
- 
+<br>
+<figcaption><b>Figure 4:</b> Mantidplot used to display event and histogram data stored in the McStas file mccode.h5</figcaption>
+</figure>
+
+<hr /> 
 
 ## Mantid reduction of McStas event data
-Once McStas event data has been loaded into Mantid, all of Mantid analysis methods can be applied to the dataset. This makes already developed and tested methods from Mantid directly applicable to McStas data, and will in turn make the analysis faster as the users do not have to reinvent and re-implement reduction and analysis methods. As an example of this we consider the McStas simulation from above.
+Once McStas event data has been loaded into Mantid, all of Mantid analysis methods can be applied to the dataset. This makes already developed and tested methods from Mantid directly applicable to McStas data, and will in turn make the analysis faster as the users do not have to reinvent and re-implement reduction and analysis methods. 
 
-By a proper set operations on the original McStas event data [1], Mantid can eventually return the scattering curve I(q) for the data recorded on the detector, and hence the scattering cross section of the sample can be deduced; including sample specific material parameters. Use the python script below in Mantid to evaluate I(q).
+To show how the reduction methodology works in Mantid we shall consider the McStas event data set generate with the templateSANS_Mantid.instr file. The goal of this small exercise is to compare the reduce scattering curve evaluated by Mantid to the scattering kernel used  in the McStas sample component. By a proper set operations on the original McStas event data [1], Mantid can eventually return the scattering curve I(q) for the data recorded on the detector, and hence the scattering cross section of the sample can be deduced; including sample specific material parameters. 
+
+
+Use the steps and python script listed below in Mantid to evaluate I(q):
+1.  In the Script Interpreter window (i.e. the IPython Console) navigate to the folder with the McStas NeXus event data: cd /path/to/folder
+2. Open the Python script editor: View -> Script Window
+3. Copy the Python code to the Script Window
+4. Run reduction: Execute -> Execute All
 
 ```python
 from mantid.simpleapi import *
@@ -203,10 +222,7 @@ binningMASK = '0.0035,0.001,0.7'
 Iq_1D = Q1D(sample, binningMASK, WavelengthAdj='monitor')
 ```
 
-* In the Script Interpreter window (i.e. the IPython Console) navigate to the folder with the McStas NeXus event data: cd /path/to/folder
-* Open the Python script editor: View -> Script Window
-* Copy the Python code to the Script Window
-* Run reduction: Execute -> Execute All
+
 
 See Ref. [1] for full explanation of the specific Mantid methods used. For comparison, we have also included the scattering curve evaluated by SasView, a SANS data analysis tool [9], using the same material parameters as given in the McStas scattering sample “Sans_spheres”.
 
