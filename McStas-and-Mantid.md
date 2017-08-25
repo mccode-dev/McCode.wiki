@@ -7,8 +7,8 @@
 4. [The NeXus data format](#the-nexus-data-format)
 5. [McStas Mantid workflow](#mcstas-mantid-workflow)
 6. [McStas conventions](#mcstas-conventions)
-7. [McStas Mantid GUI](#mcstas-mantid-gui)
-8. [McStas Mantid CLI](#mcstas-mantid-cli)
+7. [McStas GUI](#mcstas-gui)
+8. [McStas CLI](#mcstas-cli)
 9. [Mantid view of McStas event data](#mantid-view-of-mcstas-event-data)
 10. [Mantid reduction of McStas event data](#mantid-reduction-of-mcstas-event-data)
 11. [ISIS SANS2D](#isis-sans2d)
@@ -43,26 +43,26 @@ Generating McStas event data for Mantid is a bit different from running a standa
 
 Step 1 will generate an xml file for Mantid with a description of the instrument geometry, which is known as the Instrument Definition File (IDF). The IDF is used for time-of-flight (TOF) conversions in Mantid. Step 2 is used to make sure you McStas simulation can produce a NeXus file as output. Step 3 is used to run the McStas simulation and ask for a NeXus file as output of the simulation, as opposed to several ascii files which is the default setup in McStas.
 
-The McStas graphical user interface (GUI) is named _mcgui_. Below we show how-to configure _mcgui_ such that McStas event data for Mantid can easily be performed from the McSts GUI. Step 2 and 3 depend on your computers operating system (OS), as we show. 
+The McStas graphical user interface (GUI) is named `mcgui`. Below we show how-to configure `mcgui` such that McStas event data for Mantid can easily be performed from the McSts GUI. Step 2 and 3 depend on your computers operating system (OS), as we show below. 
 
 ## McStas conventions
 For McStas to auto generate an IDF the McStas instrument file must obey:
 
 * McStas instrument file name and the McStas defined name of the instrument must be the same
-  * E.g. templateSANS_Mantid.instr and “DEFINE INSTRUMENT templateSANS_Mantid(…. )”
+  * E.g. `templateSANS_Mantid.instr` and `DEFINE INSTRUMENT templateSANS_Mantid(…. )`
 * In the McStas instrument file the source must be named “souceMantid”
-  * E.g. "COMPONENT sourceMantid = Source_simple(…. )"
+  * E.g. `COMPONENT sourceMantid = Source_simple(…. )`
 * In the McStas instrument file the sample must be named “sampleMantid”
-  * E.g. "COMPONENT sampleMantid = Sans_spheres(…. )"
+  * E.g. `COMPONENT sampleMantid = Sans_spheres(…. )`
 * In the McStas instrument file the event monitors must be named “nD_Mantid_#”
-  * E.g. "COMPONENT nD_Mantid_1 = Monitor_nD(…. )" for the first event detector bank
-  * E.g. "COMPONENT nD_Mantid_2 = Monitor_nD(…. )" for the second event detector bank
+  * E.g. `COMPONENT nD_Mantid_1 = Monitor_nD(…. )` for the first event detector bank
+  * E.g. `COMPONENT nD_Mantid_2 = Monitor_nD(…. )` for the second event detector bank
 
 The McStas component monitor_nD must be called with the argument: options ="mantid square x limits=[-0.2] bins=128 y limits=[-0.2] bins=128, neutron pixel t, list all neutrons". Number of bins and limits can be chosen freely.
 
 
 
-## McStas Mantid GUI
+## McStas GUI
 The McStas-Mantid interface can easily be controlled from the GUI. Below we show how to setup the simulation on Windows OS X, and Ubuntu. 
 
 
@@ -118,7 +118,7 @@ A new file is written to disk: templateSANS_Mantid.instr.xml
 A new folder is written to disk: 1E8 with two files: mccode.h5 and templateSANS_Mantid.instr. Notice: NeXus files cannot be plotted from McStas.
 
 
-## McStas Mantid CLI
+## McStas CLI
 The McStas-Mantid interface can also be controlled from the terminal, using this command line interface (CLI). Below we show how to setup the simulation on an OS X system. Windows and Ubuntu are done in a similar way. 
 
 **Windows users** need to download the latest version of [mccode-r.c](https://github.com/McStasMcXtrace/McCode/blob/master/common/lib/share/mccode-r.c) in order to generate IDF data in the mccode.h5 file which Mantid can read.
