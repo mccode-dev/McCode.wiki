@@ -16,33 +16,34 @@
 13. [References](#references)
 
 ## Introduction
-The McStas-Mantid data interface can be used to read McStas event data into Mantid, from whereon further data reduction and analysis can be performed. The purpose of this page is to demonstrate the methodologies, techniques and workflows used when combining McStas and Mantid. To demonstrate the usage of the algorithm, we first use the templateSANS_Mantid.instr file which is distributed along with McStas in the neutron suite of instrument files. As a second example, we show how-to apply the McStas – Mantid interface to the ISIS SANS2D beamline.
+The McStas-Mantid data interface can be used to load McStas event data into Mantid, from whereon further data reduction and analysis can be performed. The purpose of this page is to demonstrate the methodologies, techniques and workflows used when combining McStas and Mantid. To demonstrate the usage of the algorithm, we first use the templateSANS_Mantid.instr file which is distributed along with McStas in the neutron suite of instrument files. As a second example, we show how-to apply the McStas–Mantid interface to the ISIS SANS2D beamline.
 
 ## Quick Start Guide
 Jump to section [McStas Mantid GUI](#mcstas-mantid-gui) for summary of the McStas Mantid workflow.
 
 ## Background and Motivation
-The McStas [2, 3, 5] neutron ray-tracing simulation package is a versatile tool for producing accurate simulations of neutron scattering instruments at reactors and pulsed spallation sources. McStas is extensively used for design and optimization of instruments, virtual experiments, and user training. McStas is an abbreviation for Monte Carlo Simulation of triple axis spectrometers, but allows for describing and simulating any type of neutron scattering instrument.
+The McStas neutron ray-tracing simulation package is a versatile tool for producing accurate simulations of neutron scattering instruments at reactors and pulsed spallation sources [2, 3, 5]. McStas is extensively used for design and optimization of instruments, virtual experiments, and user training. McStas is an abbreviation for Monte Carlo Simulation of triple axis spectrometers, but allows for describing and simulating any type of neutron scattering instrument.
 
-The Mantid [4, 6] project provides a framework that supports high-performance computing and visualisation of scientific data. Mantid has been created with the purpose to manipulate and analyse neutron and muon scattering data. Mantid is a short name for Manipulation and Analysis Toolkit for Instrument Data.
+The Mantid project provides a framework that supports high-performance computing and visualisation of scientific data [4, 6]. The Mantid framework is a software solution developed for the analysis and visualization of neutron scattering and muon spin measurements. Mantid is an abbreviation for for Manipulation and Analysis Toolkit for Instrument Data.
 
-By combining both the McStas neutron transport and the Mantid reduction framework a full circle of simulating a neutron scattering instrument can be achieved; where neutron transport, reduction and “analysis” can be done in one go.
+By combining both the McStas neutron transport and the Mantid reduction framework a complete simulation of a neutron scattering experiment can be achieved; where neutron transport, reduction and “analysis” can be done in one go.
+
 
 ## The NeXus data format
-A number of large-scale neutron facilities use the NeXus data format [7] for storing neutron data. NeXus is derived from the Hierarchical Data Format (HDF) [8]. The details of how individual neutron facilities store neutron counts and metadata in NeXus files varies. However, the NeXus application programming interface (API) is supported on multiple platforms and has library support for multiple programming languages [7]. McStas can write NeXus files and Mantid can read and write NeXus data files.
+A number of large-scale neutron facilities use the NeXus data format [7] for storing neutron data. NeXus is derived from the Hierarchical Data Format (HDF) [8]. The specific detail of how the neutron counts and metadata are stored in the NeXus files changes from beam line to beam line. However, the NeXus application programming interface (API) is supported on multiple platforms and has library support for multiple programming languages [7]. McStas can write NeXus files and Mantid can read and write NeXus data files.
 
 To use the McStas-Mantid interface the libraries for the NeXus data format must be installed on your computer. See section [Install NeXus](#install-nexus) for how-to install NeXus.
 
 ## McStas Mantid workflow
 Generating McStas event data for Mantid is a bit different from running a standard McStas simulation. This is related to the way Mantid expects to read in event data. The generation of McStas event data for Mantid is a tree step procedure.
 
-1. From the McStas instrument file generate the IDF file for Mantid.
+1. Generate the IDF file for Mantid.
 2. Compile the McStas c code. Remember to link correctly to NeXus libraries.
 3. Run McStas simulation with the NeXus flag on to produce event data for Mantid.
 
-Step 1 will general an xml file for Mantid with a description of the instrument geometry, which is known as the Instrument Definition File (IDF). The IDF is used for TOF conversions in Mantid. Step 2 is used to make sure you McStas simulation can produce a NeXus file as output. Step 3 is to run the McStas simulation and ask for a NeXus file as output of the simulation, as opposed to several ascii files which is the default setup in McStas.
+Step 1 will generate an xml file for Mantid with a description of the instrument geometry, which is known as the Instrument Definition File (IDF). The IDF is used for time-of-flight (TOF) conversions in Mantid. Step 2 is used to make sure you McStas simulation can produce a NeXus file as output. Step 3 is used to run the McStas simulation and ask for a NeXus file as output of the simulation, as opposed to several ascii files which is the default setup in McStas.
 
-By proper configuration of McStas this can all be done from the McStas GUI.  Step 2 depends on your OS. In the following we will show how to use the McStas-Mantid interface via the GUI or the CLI for different OS.
+The McStas graphical user interface (GUI) is named _mcgui_. Below we show how-to configure _mcgui_ such that McStas event data for Mantid can easily be performed from the McSts GUI. Step 2 and 3 depend on your computers operating system (OS), as we show. 
 
 ## McStas conventions
 For McStas to auto generate an IDF the McStas instrument file must obey:
@@ -54,7 +55,8 @@ For McStas to auto generate an IDF the McStas instrument file must obey:
 * In the McStas instrument file the sample must be named “sampleMantid”
   * E.g. "COMPONENT sampleMantid = Sans_spheres(…. )"
 * In the McStas instrument file the event monitors must be named “nD_Mantid_#”
-  * E.g. "COMPONENT nD_Mantid_1 = Monitor_nD(…. )"
+  * E.g. "COMPONENT nD_Mantid_1 = Monitor_nD(…. )" for the first event detector bank
+  * E.g. "COMPONENT nD_Mantid_2 = Monitor_nD(…. )" for the second event detector bank
 
 The McStas component monitor_nD must be called with the argument: options ="mantid square x limits=[-0.2] bins=128 y limits=[-0.2] bins=128, neutron pixel t, list all neutrons". Number of bins and limits can be chosen freely.
 
