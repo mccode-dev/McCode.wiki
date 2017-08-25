@@ -226,8 +226,13 @@ Iq_1D = Q1D(sample, binningMASK, WavelengthAdj='monitor')
 
 See Ref. [1] for full explanation of the specific Mantid methods used. For comparison, we have also included the scattering curve evaluated by SasView, a SANS data analysis tool [9], using the same material parameters as given in the McStas scattering sample “Sans_spheres”.
 
+<figure>
 <img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Mantid_reduction.png" height="700">
+<br>
+<figcaption><b>Figure 5:</b> Mantidplot used to display event data on the detector and the associated reduced data I(q) compared with a theoretical prediction using SasView.</figcaption>
+</figure>
 
+<hr /> 
 
 ## ISIS SANS2D
 In this section, we shall consider a more realistic McStas description of a neutron scattering instrument: the ISIS SANS2d beam line. Download and use the latest version of [ISIS_SANS2d_Mantid.instr](https://github.com/McStasMcXtrace/McCode/blob/master/mcstas-comps/examples/ISIS_SANS2d_Mantid.instr) and the latest version [SANS_benchmark2.comp](https://github.com/McStasMcXtrace/McCode/blob/master/mcstas-comps/contrib/SANS_benchmark2.comp). Run the McStas simulation as describe above.
@@ -236,9 +241,11 @@ The SANS2D instrument has a curved neutron guide. The bending optics is included
 
 In the figure below we show the results of running to different simulation of the ISIS_SANS2D_Mantid.instr file. In both cases the sample consists of monodisperse nano spheres with a radius of 150Å.  In the first simulation, Sim1, we have kept the default aperture settings, i.e. S6=A2=0.006m and run the simulation with 1E8 rays. In the second simulation, Sim2, we have changed the default aperture settings to S6=A2=0.001m and the run the simulation with 3E10 rays. The McStas event data can then be reduced to get the scattering curve I(q) by using the Python script as described above.
 
-
+<figure>
 <img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/ISIS_SANS2d_Iq.png" height="500">
-
+<br>
+<figcaption><b>Figure 6:</b> Mantid used to evaluate the reduced data I(q) for Sim1 and Sim2 compared with a theoretical prediction using SasView.</figcaption>
+</figure>
 
 
 ## Install NeXus
