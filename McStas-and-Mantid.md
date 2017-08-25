@@ -84,6 +84,7 @@ Generating McStas event data for Mantid can easily be achieved from the McStas G
 <img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Win_config.png" height="495">
 <img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/OSX_config.png" height="495">
 <img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Ubuntu_config.png" height="495">
+<br>
 <figcaption><b>Figure 1:</b> McStas GUI configuration widget. Windows 7 (left), OS X 10.12 (middle), Ubuntu 16.04 (right).</figcaption>
 </figure>
 
