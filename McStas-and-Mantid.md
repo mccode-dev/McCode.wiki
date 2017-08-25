@@ -63,59 +63,76 @@ The McStas component monitor_nD must be called with the argument: options ="mant
 
 
 ## McStas GUI
-The McStas-Mantid interface can easily be controlled from the GUI. Below we show how to setup the simulation on Windows OS X, and Ubuntu. 
+Generating McStas event data for Mantid can easily be achieved from the McStas GUI `mcgui`. Below we show how to setup the simulation on Windows 7, OSX 10.12, and Ubuntu 16.04. For McStas we use version 2.4.1. 
 
 
-**Windows users** need to download the latest version of [mccode-r.c](https://github.com/McStasMcXtrace/McCode/blob/master/common/lib/share/mccode-r.c) in order to generate IDF data in the mccode.h5 file which Mantid can read.
+**Windows users** need to download the latest version of [mccode-r.c](https://github.com/McStasMcXtrace/McCode/blob/master/common/lib/share/mccode-r.c) in order to generate IDF data in the mccode.h5 file which Mantid can read. Copy the file to the directory where your McStas instrument file is located. 
 
-1. Open the McStas configuration file: File -> Configuration
+
+1. Open the McStas configuration file. In `mcgui` go to: File -> Configuration
 2. Change the setting as shown in figures below:
-   * In the section "mcrun": select "mcrun --format=NeXus"
-   * In the section "mcplot": select "mcplot-pyqtgraph"
-   * In the section "mcdisplay": select "mcdisplay-pl --format=Mantid" (Windows) or "mcdisplay.pl --format=Mantid" (OSX or Ubuntu)
-   * In the section "C flags": select this line depending on your OS
-     * Windows: "–g –O2 –lm –DUSE_NEXUS –llibNeXus-0 –I “C:/Program Files (x86)/NeXus Data Format/include/nexus” –L "C:/Program Files (x86)/NeXus Data Format/lib/nexus" 
-     * OS X: "–g –O2 –lm –DUSE_NEXUS –lNeXus –I/usr/local/include/nexus"
-     * Ubuntu: "–g –O2 –lm –DUSE_NEXUS –lNeXus" 
+   * In the section `mcrun` select `mcrun --format=NeXus`
+   * In the section `mcplot` select `mcplot-pyqtgraph`
+   * In the section `mcdisplay` select `mcdisplay-pl --format=Mantid` (Windows) or `mcdisplay.pl --format=Mantid` (OSX or Ubuntu)
+   * In the section `C flags` select this line depending on your OS
+     * Windows: `–g –O2 –lm –DUSE_NEXUS –llibNeXus-0 –I “C:/Program Files (x86)/NeXus Data Format/include/nexus” –L "C:/Program Files (x86)/NeXus Data Format/lib/nexus"` 
+     * OS X: `–g –O2 –lm –DUSE_NEXUS –lNeXus –I/usr/local/include/nexus`
+     * Ubuntu: `–g –O2 –lm –DUSE_NEXUS –lNeXus` 
 
 
+<figure>
 <img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Win_config.png" height="495">
-
 <img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/OSX_config.png" height="495">
-
-
 <img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Ubuntu_config.png" height="495">
+<figcaption><b>Figure 1:</b> McStas GUI configuration widget. Windows 7 (left), OS X 10.12 (middle), Ubuntu 16.04 (right).</figcaption>
+</figure>
+
+<hr />
 
 
-Above is show the McStas mcgui configuration widget for Windows, Mac OS X, and Ubuntu (from left to right).
+In Fig. 1 the `mcgui` configuration widget for Windows, Mac OS X, and Ubuntu is show. Press `Save` to keep the configuration settings.
+ 
 
 You should check your local installation if the above mention paths to libraries and header files are equal – else change accordingly to your laptop settings.
 
 3. Load instrument file:
-   * Select "Open" and choose an instrument file you already have on disk. Download and use the latest version of [templateSANS_Mantid.inst](https://github.com/McStasMcXtrace/McCode/blob/master/mcstas-comps/examples/templateSANS_Mantid.instr)  
-   * From McGui: File -> New From Template -> templateSANS_Mantid.instr
+   * Download and use the latest version of [templateSANS_Mantid.inst](https://github.com/McStasMcXtrace/McCode/blob/master/mcstas-comps/examples/templateSANS_Mantid.instr). Select `Open` and choose an instrument file you already have on disk.   
+   * Or from `mcgui`: File -> New From Template -> templateSANS_Mantid.instr
 
 4. Compile the instrument file: Simulation -> Compile Instrument
-5. Generate the IDF: Press "Run" in Mcgui:
-   * In the section "Simulate/Trace" choose "Trace"
-   * In the section "Particle count" type "1"
-   * Run simulation: Press "Start"
+5. Generate the IDF: Press `Run` in `mcgui`:
+   * In the section `Simulate/Trace` choose `Trace`
+   * In the section `Particle count` type `1`
+   * Run simulation: Press `Start`
 
+<figure>
 <img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/IDF_gen.png" height="500">
+<br>
+<figcaption><b>Figure 2:</b> McStas GUI for generating the IDF xml file for Mantid.</figcaption>
+</figure>
+
+<hr />
+
 
 A new file is written to disk: templateSANS_Mantid.instr.xml
 
-6. Run the McStas simulation: Press "Run" in Mcgui:
-   * In the section "Simulate/Trace" choose "Simulate"
-   * In the section "Particle count" type "1E8"
-   * In the section "Output subdir(optional)" type "1E8"
-   * Run simulation: Press "Start"
+6. Run the McStas simulation: Press `Run` in `mcgui`:
+   * In the section `Simulate/Trace` choose `Simulate`
+   * In the section `Particle count` type `1E8`
+   * In the section `Output subdir(optional)v type `1E8`
+   * Run simulation: Press `Start`
 
+
+<figure>
 <img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Run_NeXus.png" height="450">
-
 <img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Run_NeXus_output.png" height="450">
+<figcaption><b>Figure 3:</b> McStas GUI run widget (left). McStas GUI simulation started (right).</figcaption>
+</figure>
 
-A new folder is written to disk: 1E8 with two files: mccode.h5 and templateSANS_Mantid.instr. Notice: NeXus files cannot be plotted from McStas.
+<hr />
+
+
+A new folder is written to disk `1E8` with two files: `mccode.h5` and `templateSANS_Mantid.instr`. Notice: NeXus files cannot be plotted from McStas.
 
 
 ## McStas CLI
