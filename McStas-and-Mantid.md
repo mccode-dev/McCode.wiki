@@ -291,7 +291,7 @@ $ brew install nexusformat
 ```
 
 #### Ubuntu 16.04 LTS
-NeXus can be installed from command line. (NeXus for Linux distributions are install in a similar manner.)  
+NeXus can be installed from command line. (NeXus for other Linux distributions are install in a similar manner.)  
 
 1. Search for NeXus
 ```{r, engine='bash', count_lines}
