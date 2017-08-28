@@ -257,7 +257,7 @@ The SANS2D instrument has a curved neutron guide. See Fig. 6. The bending optics
 <hr /> 
 
 
-Figure 8 below shows the resulting reduced data I(q) for running two simulations of the ISIS_SANS2D_Mantid.instr file. In both cases the sample consists of identical nano spheres with a radius of 150Å; i.e. monodisperse, homogeneous particles in dilute solution, were the particles are located random in the sample. In the first simulation, Sim1, we have kept the default instrument setting and run a McStas simulation with 1E8 rays. In the second simulation, Sim2, we change the radius of slit S6 and collimation slit A2 to 1mm and run a McStas simulation with 3E10 rays. The McStas event data can then be reduced to get the scattering curve I(q) by use the Python script as described above in the section [Mantid reduction of McStas event data](#mantid-reduction-of-mcstas-event-data). 
+Figure 8 below shows the resulting reduced data I(q) for running two simulations of the ISIS_SANS2D_Mantid.instr file. In both cases the sample consists of identical nano spheres with a radius of 150Å; i.e. monodisperse, homogeneous particles in dilute solution, were the particles are located random in the sample. In the first simulation, Sim1, we have kept the default instrument settings and run a McStas simulation with 1E8 rays. In the second simulation, Sim2, we change the radius of slit S6 and collimation slit A2 to 1mm and run a McStas simulation with 3E10 rays. The McStas event data can then be reduced to get the scattering curve I(q) by use the Python script as described above in the section [Mantid reduction of McStas event data](#mantid-reduction-of-mcstas-event-data). 
 
 
 <figure>
