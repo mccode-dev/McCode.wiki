@@ -269,7 +269,7 @@ Figure 8 below shows the resulting reduced data I(q) for running two simulations
 In order for McStas to produce Mantid readable output, NeXus needs to be installed.
 
 #### Windows
-The latest binary NeXus installer for Windows can be found here http://downloads.mcstas.org/mcstas-2.4.1/windows/extras/. Download the file and follow the install instructions. 
+The latest binary NeXus installer for Windows can be found at the [McStas web site](http://downloads.mcstas.org/mcstas-2.4.1/windows/extras/). Download the NeXus file and follow the install instructions. 
 
 #### Mac OS X
 NeXus can be obtained from the Homebrew page. Installation is done from the command line.
@@ -289,7 +289,7 @@ $ brew install nexusformat
 ```
 
 #### Ubuntu 16.04 LTS
-NeXus can be installed from command line. (NeXus for other Linux distributions are install in a similar manner.)  
+NeXus can be installed from command line. (NeXus for other Linux distributions are installed in a similar manner.)  
 
 1. Search for NeXus
 ```{r, engine='bash', count_lines}
