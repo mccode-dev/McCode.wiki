@@ -269,12 +269,12 @@ Figure 8 below shows the resulting reduced data I(q) for running two simulations
 In order for McStas to produce Mantid readable output, NeXus needs to be installed.
 
 #### Windows
-The distribution packages for McStas as well as other extra packages may be downloaded via http://downloads.mcstas.org.  The latest NeXus installer can be found here http://downloads.mcstas.org/mcstas-2.4.1/windows/extras/.
+The latest binary NeXus installer for Windows can be found here http://downloads.mcstas.org/mcstas-2.4.1/windows/extras/. Download the file and follow the install instructions. 
 
 #### Mac OS X
 NeXus can be obtained from the Homebrew page. Installation is done from the command line.
 
-1. Open a browser and go to the webpage https://brew.sh
+1. Open a browser and go to the webpage https://brew.sh. If brew is installed, then jump to item 3.
 2. Follow install instructions. Type in a terminal:
 ```{r, engine='bash', count_lines}
 $ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
