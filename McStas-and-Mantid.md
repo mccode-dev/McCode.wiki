@@ -58,7 +58,7 @@ For McStas to auto generate an IDF the McStas instrument file must obey:
   * E.g. `COMPONENT nD_Mantid_1 = Monitor_nD(…. )` for the first event detector bank
   * E.g. `COMPONENT nD_Mantid_2 = Monitor_nD(…. )` for the second event detector bank
 
-The McStas component monitor_nD must be called with the argument: options ="mantid square x limits=[-0.2] bins=128 y limits=[-0.2] bins=128, neutron pixel t, list all neutrons". Number of bins and limits can be chosen freely.
+To use a square shaped monitor_nD the COMPONENT nD_Mantid_1 must be called with the argument: options ="mantid square x limits=[-0.2] bins=128 y limits=[-0.2] bins=128, neutron pixel t, list all neutrons". Number of bins and limits can be chosen freely, but "**list all neutrons**" is required. A banana shaped monitor can be added as follows: nD_Mantid_1 = Monitor_nD(xwidth=2*radius, yheight=0.8, options="mantid banana, theta limits=[-173 173] bins=100, y limits=[-0.4 0.4] bins=100, neutron pixel t, list all neutrons"). McStas also supports event monitors defined by [OFF](https://en.wikipedia.org/wiki/OFF_(file_format)) geometry files. Contact McStas on how to use OFF detectors. See e.g. [templateSANS_Mantid.inst](https://raw.githubusercontent.com/McStasMcXtrace/McCode/master/mcstas-comps/examples/templateSANS_Mantid.instr) for details.
 
 
 
@@ -66,7 +66,7 @@ The McStas component monitor_nD must be called with the argument: options ="mant
 Generating McStas event data for Mantid can easily be achieved from the McStas GUI `mcgui`. Below we show how to setup the simulation on Windows 7, OSX 10.12, and Ubuntu 16.04. For McStas we use version 2.4.1. 
 
 
-**Windows users** need to download the latest version of [mccode-r.c](https://github.com/McStasMcXtrace/McCode/blob/master/common/lib/share/mccode-r.c) in order to generate IDF data in the mccode.h5 file which Mantid can read. Copy the file to the directory where your McStas instrument file is located. 
+**Windows users** need to download the latest version of [mccode-r.c](https://raw.githubusercontent.com/McStasMcXtrace/McCode/master/common/lib/share/mccode-r.c) in order to generate IDF data in the mccode.h5 file which Mantid can read. Copy the file to the directory where your McStas instrument file is located. 
 
 
 1. Open the McStas configuration file. In `mcgui` go to: File -> Configuration
@@ -97,9 +97,7 @@ In Fig. 1 the `mcgui` configuration widget for Windows, Mac OS X, and Ubuntu is 
 You should check your local installation if the above mention paths to libraries and header files are equal – else change accordingly to your laptop settings.
 
 3. Load instrument file:
-   * Download and use the latest version of [templateSANS_Mantid.inst](https://github.com/McStasMcXtrace/McCode/blob/master/mcstas-comps/examples/templateSANS_Mantid.instr). Select `Open` and choose an instrument file you already have on disk.   
-   * Or from `mcgui`: File -> New From Template -> templateSANS_Mantid.instr
-
+   * Download and use the latest version of [templateSANS_Mantid.inst](https://raw.githubusercontent.com/McStasMcXtrace/McCode/master/mcstas-comps/examples/templateSANS_Mantid.instr). Select `Open` and choose the downloaded instrument file.   
 4. Compile the instrument file: Simulation -> Compile Instrument
 5. Generate the IDF: Press `Run` in `mcgui`:
    * In the section `Simulate/Trace` choose `Trace`
@@ -140,7 +138,7 @@ A new folder is written to disk `1E8` with two files: `mccode.h5` and `templateS
 ## McStas CLI
 Generating McStas event data for Mantid can also be controlled from the terminal, using this command line interface (CLI). _Below we show how to setup the simulation for OSX 10.12. Windows and Ubuntu are done in a similar way._ For McStas we use version 2.4.1. 
 
-**Windows users** need to download the latest version of [mccode-r.c](https://github.com/McStasMcXtrace/McCode/blob/master/common/lib/share/mccode-r.c) in order to generate IDF data in the mccode.h5 file which Mantid can read. Copy the file to the directory where your McStas instrument file is located.
+**Windows users** need to download the latest version of [mccode-r.c](https://raw.githubusercontent.com/McStasMcXtrace/McCode/master/common/lib/share/mccode-r.c) in order to generate IDF data in the mccode.h5 file which Mantid can read. Copy the file to the directory where your McStas instrument file is located.
 
 
 ### Mac OS X
@@ -175,8 +173,8 @@ Figure 4 shows a typical view of McStas data in  Mantid. Use the following steps
 * In `Workspaces` left-click on the McStas data `mccode`
 * Right-click on `EventData_mccode` choose `Show Instrument`
 * Zoom in/out and rotate to find the detector
-* Right-click on `Edet1.dat_mccode` choose `Plot Spectrum`
-* Right-click on `PSD.dat_mccode` choose `Color fill plot`
+* Right-click on `Edet0.dat_mccode` choose `Plot Spectrum`. (Use log scale for y-axis.)
+* Right-click on `PSD.dat_mccode` choose `Color fill plot`. (Use log scale for colour plot.)
 
 
 </figure>
@@ -229,13 +227,13 @@ See Ref. [1] for full explanation of the specific Mantid methods used. For compa
 <figure>
 <img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Mantid_reduction.png" height="700">
 <br>
-<figcaption><b>Figure 5:</b> Mantidplot used to display event data on the detector and the associated reduced data I(q) compared with a theoretical prediction using SasView.</figcaption>
+<figcaption><b>Figure 5:</b> Mantidplot used reduce McStas event data. The Python script is copied to Script Window (left) and the associated reduced data I(q) is plotted and compared with a theoretical prediction using SasView (right).</figcaption>
 </figure>
 
 <hr /> 
 
 ## ISIS SANS2D
-In this section, we shall consider a more realistic McStas description of a neutron scattering instrument: the ISIS SANS2d beam line. A McStas instrument file of the base line for SANS2d can be found in the McStas neutron suites of instruments: ISIS_SANS2d.instr.  To generate McStas event data for SANS2d ready to be loaded by Mantid we need to change ISIS_SANS2d.instr file according to the McStas conventions described above. This implies adding the keywords and the associated McStas components: soruceMantid, sampleMantid and nD_Mantid_1. The resulting McStas instrument file we will denote [ISIS_SANS2d_Mantid.instr](https://github.com/McStasMcXtrace/McCode/blob/master/mcstas-comps/examples/ISIS_SANS2d_Mantid.instr).  It can be downloaded from the McStas repository. For this tutorial, we shall also need to download the latest version of [SANS_benchmark2.comp](https://github.com/McStasMcXtrace/McCode/blob/master/mcstas-comps/contrib/SANS_benchmark2.comp). It is the SANS scattering sample we will use for the instrument simulation. Run the McStas simulation as describe above. 
+In this section, we shall consider a more realistic McStas description of a neutron scattering instrument: the ISIS SANS2d beam line. A McStas instrument file of the base line for SANS2d can be found in the McStas neutron suites of instruments: ISIS_SANS2d.instr.  To generate McStas event data for SANS2d ready to be loaded by Mantid we need to change ISIS_SANS2d.instr file according to the McStas conventions described above in the section [McStas conventions](#mcstas-conventions). This implies adding the keywords and the associated McStas components: soruceMantid, sampleMantid and nD_Mantid_1. The resulting McStas instrument file we will denote [ISIS_SANS2d_Mantid.instr](https://raw.githubusercontent.com/McStasMcXtrace/McCode/master/mcstas-comps/examples/ISIS_SANS2d_Mantid.instr).  It can be downloaded from the McStas repository. For this tutorial, we shall also need to download the latest version of [SANS_benchmark2.comp](https://raw.githubusercontent.com/McStasMcXtrace/McCode/master/mcstas-comps/contrib/SANS_benchmark2.comp). It is the SANS scattering sample we will use for the instrument simulation. Run the McStas simulation as describe above. 
 
 <figure>
 <img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/ISIS_SANS2d_IDF.png" height="500">
@@ -246,7 +244,7 @@ In this section, we shall consider a more realistic McStas description of a neut
 <hr /> 
 
 
-The SANS2D instrument has a curved neutron guide. See Fig. 6. The bending optics is included in the McStas description, but it poses a problem for Mantid, since the time-of-flight (TOF) conversion in Mantid assumes a straight flight path from source to sample. To by-pass this, we simply artificially introduce the sourceMantid component as a specific point in space without any neutron transport duties associated (i.e. just as an Arm). At the same time, we keep the ISIS source component at the origin, see Fig.7. In summery we have then kept the neutron transport correct, but adjusted the geometry (the IDF file) passed on to Mantid, such that the flight path from source to sample appears as a straight line to Mantid. See the instrument file [ISIS_SANS2d_Mantid.instr](https://github.com/McStasMcXtrace/McCode/blob/master/mcstas-comps/examples/ISIS_SANS2d_Mantid.instr) for implementation details. 
+The SANS2D instrument has a curved neutron guide. See Fig. 6. The bending optics is included in the McStas description, but it poses a problem for Mantid, since the time-of-flight (TOF) conversion in Mantid assumes a straight flight path from source to sample. To by-pass this, we simply artificially introduce the sourceMantid component as a specific point in space without any neutron transport duties associated (i.e. just as an Arm). At the same time, we keep the ISIS source component at the origin, see Fig.7. In summery we have then kept the neutron transport correct, but adjusted the geometry (the IDF file) passed on to Mantid, such that the flight path from source to sample appears as a straight line to Mantid. See the instrument file [ISIS_SANS2d_Mantid.instr](https://raw.githubusercontent.com/McStasMcXtrace/McCode/master/mcstas-comps/examples/ISIS_SANS2d_Mantid.instr) for implementation details. 
 
 <figure>
 <img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/ISIS_SANS2d_IDF_ZOOM.png" height="500">
