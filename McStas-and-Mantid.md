@@ -255,13 +255,13 @@ The SANS2D instrument has a curved neutron guide. See Fig. 6. The bending optics
 <hr /> 
 
 
-Figure 8 below shows the resulting reduced data I(q) for running two simulations of the ISIS_SANS2D_Mantid.instr file. In both cases the sample consists of identical nano spheres with a radius of 150Å; i.e. monodisperse, homogeneous particles in dilute solution, were the particles are located random in the sample. In the first simulation, Sim1, we have kept the default instrument settings and run a McStas simulation with 1E8 rays. In the second simulation, Sim2, we change the radius of slit S6 and collimation slit A2 to 1mm and run a McStas simulation with 3E10 rays. The McStas event data can then be reduced to get the scattering curve I(q) by use the Python script as described above in the section [Mantid reduction of McStas event data](#mantid-reduction-of-mcstas-event-data). 
+Figure 8 below shows the resulting reduced data I(q) for running two simulations of the ISIS_SANS2D_Mantid.instr file. In both cases the sample consists of identical nano spheres with a radius of 150Å; i.e. monodisperse, homogeneous particles in dilute solution, where the particles are located randomly in the sample. In the first simulation, Sim1, we have kept the default instrument settings and run a McStas simulation with 1E8 rays. In the second simulation, Sim2, we have change the radius of slit S6 and collimation slit A2 to 1mm and run a McStas simulation with 3E10 rays. The McStas event data can then be reduced to get the scattering curve I(q) using the Python script as described above in the section [Mantid reduction of McStas event data](#mantid-reduction-of-mcstas-event-data). 
 
 
 <figure>
 <img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/ISIS_SANS2d_Iq.png" height="500">
 <br>
-<figcaption><b>Figure 8:</b> Mantid used to evaluate the reduced data I(q) for Sim1 and Sim2 compared with a theoretical prediction using SasView.</figcaption>
+<figcaption><b>Figure 8:</b> Plots of reduced data I(q) using Mantid for simulation Sim1 and Sim2 compared with the theoretical predictions from SasView.</figcaption>
 </figure>
 
 
@@ -275,7 +275,7 @@ The latest binary NeXus installer for Windows can be found at the [McStas web si
 NeXus can be obtained from the Homebrew page. Installation is done from the command line.
 
 1. Open a browser and go to the webpage https://brew.sh. If brew is installed, then jump to item 3.
-2. Follow install instructions. Type in a terminal:
+2. Follow the install instructions. Type in a terminal:
 ```{r, engine='bash', count_lines}
 $ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
@@ -289,7 +289,7 @@ $ brew install nexusformat
 ```
 
 #### Ubuntu 16.04 LTS
-NeXus can be installed from command line. (NeXus for other Linux distributions are installed in a similar manner.)  
+NeXus can be installed from the command line. (NeXus for other Linux distributions are installed in a similar manner.)  
 
 1. Search for NeXus
 ```{r, engine='bash', count_lines}
