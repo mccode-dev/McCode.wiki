@@ -17,6 +17,7 @@ Other useful pieces of information
 * [[How to use Eclipse with PyDev]]
 * [[How to update the MCPL shipped with McStas/McXtrace]]
 * [[Generate Vitess modules via mcstas2vitess]]
+* [[MCPL-related issue on Ubuntu 17.04]]
 
 Documentation
 * [[User documentation for the 2017- Python tool set]]
