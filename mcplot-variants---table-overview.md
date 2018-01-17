@@ -2,4 +2,4 @@
 | ------------- | ------------- | ------------- |------------- |------------- | -------------|-------------|-------------|
 | mcplot-pyqtgraph | Python3 + [pyqtgraph](http://www.pyqtgraph.org) | Y | <pre>--invcanvas</pre> (invert colors) | Plot monitors "across" scan (Meta/ctrl+click). Choice of colormap (c). |  png(p) svg(s) | fast | |
 | mcplot-matplotlib | Python3 + [matplotlib](http://www.matplotlib.org) | Y  | <pre>--html<pre> html/mpld3 output <pre>--format FMT</pre> save to FMT from cmdline <pre>--backend BCK</pre> use BCK backend for plot | Plot monitors "across" scan (Meta/ctrl+click). | ps(p) pdf(d) png(n) jpg(j) html, ...| slow | |
-| mcplot.pl | Perl + [PGPLOT](http://www.astro.caltech.edu/~tjp/pgplot/) | N | <pre>-pPLOTTER --format=PLOTTER</pre>| | | | |
+| mcplot.pl | Perl + [PGPLOT](http://www.astro.caltech.edu/~tjp/pgplot/) | N | <pre>-pPLOTTER --format=PLOTTER</pre> can be used to forward output to PGPLOT, Gnuplot, Matlab, ... <pre>-i COMP</pre> only plot monitors with matching name <pre>-contour</pre> show 2D plots as contours in PGPLOT <pre>-ps/-psc/-gif</pre> save hardcopy| | | | |
