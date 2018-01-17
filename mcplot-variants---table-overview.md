@@ -1,3 +1,4 @@
+
 | Variant | Type |Zoom| Special cmdline switches | Special feature(s) | Output format(s) | Remark | Example output | 
 | ------------- | ------------- | ------------- |------------- |------------- | -------------|-------------|-------------|
 | mcplot-pyqtgraph | [Python 3](https://www.python.org) + [pyqtgraph](http://www.pyqtgraph.org) | Y | <pre>--invcanvas</pre> (invert colors) | Plot monitors "across" scan (Meta/ctrl+click). Choice of colormap (c). |  png(p) svg(s) | fast | |
