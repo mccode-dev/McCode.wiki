@@ -1,17 +1,17 @@
-Welcome to the McCode developer wiki!
+# Welcome to the McCode developer wiki!
 
-General information
+## General information
 * [[How McStas/McXtrace works overview]]
 * [[Access to the code tree]]
 
-Developer guides
+## Developer guides
 * [[Developer literature]]
 * [[Building McStas/McXtrace]]
 * [[Builds and platforms overview]]
 * [[Release procedure/notes]]
 * [[How to use Eclipse with PyDev]]
 
-For users & comp developers
+## For users & comp developers
 * [[McStas tutorial: simplified SANS instrument]]
 * [[Writing Components]]
 * [[Single crystal - and generating its input]]
@@ -19,12 +19,12 @@ For users & comp developers
 * [[MCPL-related issue on Ubuntu 17.04]]
 * [[Generate Vitess modules via mcstas2vitess]]
 
-Interlinks with other software
+## Interlinks with other software
 * [[McStas and Mantid]]
 
-Documentation on the McCode tools
+## Documentation on the McCode tools
 * [[User documentation for the 2017- Python tool set]]
 
-Guides for McWeb (e-neutrons.org simulator and more) 
+## Guides for McWeb (e-neutrons.org simulator and more) 
 * [https://github.com/McStasMcXtrace/McWeb/wiki](https://github.com/McStasMcXtrace/McWeb/wiki)
 
