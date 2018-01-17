@@ -1,4 +1,4 @@
-# Welcome to the McCode developer wiki!
+# Welcome to the McCode wiki!
 
 ## General information
 * [[How McStas/McXtrace works overview]]
