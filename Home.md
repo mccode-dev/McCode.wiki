@@ -23,7 +23,10 @@
 * [[McStas and Mantid]]
 
 ## Documentation on the McCode tools
-* [[User documentation for the 2017- Python tool set]]
+* [[User documentation for the 2017- Python tool set]]'
+* [[mcrun variants - table overview]]
+* [[mcplot variants - table overview]]
+* [[mcdisplay variants - table overview]]
 
 ## Guides for McWeb (e-neutrons.org simulator and more) 
 * [https://github.com/McStasMcXtrace/McWeb/wiki](https://github.com/McStasMcXtrace/McWeb/wiki)
