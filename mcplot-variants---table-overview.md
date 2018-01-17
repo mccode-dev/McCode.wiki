@@ -1,4 +1,4 @@
-| Variant | --help output | commandline | Available from GUI | Special feature(s) | Output format(s) | Graphics example |
+| Variant | help text | commandline | Available from GUI | Special feature(s) | Output format(s) | Graphics example |
 | ------------- | ------------- |------------- |------------- |------------- |------------- |
 | mcplot-pyqtgraph | | | | | | |
 | mcplot-matplotlib | | | | | | |
