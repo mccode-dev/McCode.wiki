@@ -1,5 +1,5 @@
 - Tests: 
-    - "mcrun --test" should look ok
+    - "mcrun.pl --test" should look ok
     - compile test (the above does not fail for instruments which do not have a test)
     - verify tools: use mcgui, mcgui-py with mcrun, mcrun-py and mcplot, mcplot-afewothers to run a few instruments
     - mcdoc should output a nice table for most/every component and instrument
@@ -10,17 +10,17 @@
     - draft email message for neutron, nobugs, mcstas-users 
 
 - Build: 
-    - build the manual
-    - on debian, build for: debs (64), src_bin (32/64), windows (32)
-    - on CentOS, build for: RPMs (64)
-    - linux meta packages: 
+    1. build the manual
+    2. on debian, build for: debs (64), src_bin (32/64), windows (32)
+    3. on CentOS, build for: RPMs (64)
+    4. linux meta packages: 
         - in meta-pkgs/deb, update version numbers in the control.* files, 
         - run build_deb_metas
         - commit resulting .deb files
         - in meta-pkgs/rpm, create new versions of .spec files with update version numbers
         - run build_rpm_metas
         - copy resulting .rpm files (typically in your local (home directory) rpmbuild folder) to RPMS 
-    - on macOS, build for 64bit systems that should work for most newer releases.
+     5. on macOS, build for 64bit systems that should work for most newer releases.
 
 - Distribute:
     - Transfer all packages to download.mccode.org - location is /srv/web/mccode.org/download. 
