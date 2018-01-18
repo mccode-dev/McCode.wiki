@@ -15,12 +15,12 @@
 * [[McStas tutorial: simplified SANS instrument]]
 * [[Writing Components]]
 * [[Single crystal - and generating its input]]
-* [[How to update the MCPL shipped with McStas/McXtrace]]
-* [[MCPL-related issue on Ubuntu 17.04]]
 * [[Generate Vitess modules via mcstas2vitess]]
 
 ## Interlinks with other software
 * [[McStas and Mantid]]
+* [[How to update the MCPL shipped with McStas/McXtrace]] (McStas and MCNP/Geant4/SIMRES/...)
+* [[MCPL-related issue on Ubuntu 17.04]] (McStas and MCNP/Geant4/SIMRES/...)
 
 ## Documentation on the McCode tools
 * [[User documentation for the 2017- Python tool set]]'
@@ -30,4 +30,3 @@
 
 ## Guides for McWeb (e-neutrons.org simulator and more) 
 * [https://github.com/McStasMcXtrace/McWeb/wiki](https://github.com/McStasMcXtrace/McWeb/wiki)
-
