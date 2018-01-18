@@ -7,4 +7,4 @@
 | mcplot-matlab | [BASH](https://www.gnu.org/software/bash/) + [Matlab](http://www.mathworks.com) or [iFit](http://ifit.mccode.org) or [Octave](https://www.gnu.org/software/octave/) | Y | None | None | Depends on plotter | Fallback solution | | 
 | mcplot.pl (mcplot-pl on Windows) | [Perl 5](http://www.perl.org) + [PGPLOT](http://www.astro.caltech.edu/~tjp/pgplot/) | N | <pre>-pPLOTTER --format=PLOTTER</pre> can be used to forward output to PGPLOT, Gnuplot, Matlab, ... <pre>-i COMP</pre> only plot monitors with matching name <pre>-contour</pre> show 2D plots as contours in PGPLOT <pre>-ps/-psc/-gif</pre> save hardcopy| Legacy implementation | Depends on PGPLOT install, but ps(p)/psc(c) always available | Old | |
 | Plotters  | this | line |not |yet | available| in | release|
-| (mcplot-svg) | [Python 3](https://www.python.org) + SVG output | Y | None | None | Browser dependent | Web-oriented | |
+| (mcplot-svg) | [Python 3](https://www.python.org) + [SVG](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics) output | Y | None | None | Browser dependent | Web-oriented | |
