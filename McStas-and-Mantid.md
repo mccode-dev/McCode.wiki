@@ -75,9 +75,9 @@ Generating McStas event data for Mantid can be achieved from the McStas GUI `mcg
    * In the section `mcplot` select `mcplot-pyqtgraph`
    * In the section `mcdisplay` select `mcdisplay-pl --format=Mantid` (Windows) or `mcdisplay.pl --format=Mantid` (OSX or Ubuntu)
    * In the section `C flags` select this line depending on your OS
-     * Windows: `–g –O2 –lm –DUSE_NEXUS –llibNeXus-0 –I "C:/Program Files (x86)/NeXus Data Format/include/nexus" –L "C:/Program Files (x86)/NeXus Data Format/lib/nexus"` 
-     * OS X: `–g –O2 –lm –DUSE_NEXUS –lNeXus –I/usr/local/include/nexus`
-     * Ubuntu: `–g –O2 –lm –DUSE_NEXUS –lNeXus` 
+     * Windows: `-g -O2 -lm -DUSE_NEXUS -llibNeXus-0 -I "C:/Program Files (x86)/NeXus Data Format/include/nexus" -L "C:/Program Files (x86)/NeXus Data Format/lib/nexus"` 
+     * OS X: `-g -O2 -lm -DUSE_NEXUS -lNeXus -I/usr/local/include/nexus`
+     * Ubuntu: `-g -O2 -lm -DUSE_NEXUS -lNeXus` 
 
 
 <figure>
