@@ -1,4 +1,4 @@
-# A small note on the McStas Mantid integration [1]
+# A note on the McStas Mantid integration [1]
 
 # Table of Contents
 1. [Introduction](#introduction)
@@ -43,7 +43,7 @@ Generating McStas event data for Mantid is a bit different from running a standa
 
 Step 1 will generate an xml file for Mantid with a description of the instrument geometry, which is known as the Instrument Definition File (IDF). The IDF is used for time-of-flight (TOF) conversions in Mantid. Step 2 is used to make sure your McStas simulation can produce a NeXus file as output. Step 3 is used to run the McStas simulation and ask for a NeXus file as output of the simulation, as opposed to several ascii files, which is the default setup in McStas.
 
-The McStas graphical user interface (GUI) is named `mcgui`. Below we show how to configure `mcgui` such that McStas event data for Mantid can easily be performed from the McSts GUI. Step 2 and 3 depend on your computers operating system (OS), as we show below. 
+The McStas graphical user interface (GUI) is named `mcgui`. Below we show how to configure `mcgui` such that McStas event data for Mantid can easily be performed from the McStas GUI. Step 2 and 3 depend on your computers operating system (OS), as we show below. 
 
 ## McStas conventions
 For McStas to autogenerate an IDF the McStas instrument file must obey:
@@ -63,7 +63,7 @@ To use a square shaped monitor_nD the COMPONENT nD_Mantid_1 must be called with 
 
 
 ## McStas GUI
-Generating McStas event data for Mantid can easily be achieved from the McStas GUI `mcgui`. Below we show how to setup the simulation on Windows 7, OSX 10.12, and Ubuntu 16.04. For McStas we use version 2.4.1. For Mantid use version 3.4 or later. 
+Generating McStas event data for Mantid can be achieved from the McStas GUI `mcgui`. Below we show how to setup the simulation on Windows 7, OSX 10.12, and Ubuntu 16.04. For [McStas](http://mcstas.org/download) we use version 2.4.1. For [Mantid](http://download.mantidproject.org) use version 3.4 or later.
 
 
 **Windows users** need to download the latest version of [mccode-r.c](https://raw.githubusercontent.com/McStasMcXtrace/McCode/master/common/lib/share/mccode-r.c) in order to generate IDF data in the mccode.h5 file which Mantid can read. Copy the downloaded file to the directory where your McStas instrument file is located. 
@@ -75,7 +75,7 @@ Generating McStas event data for Mantid can easily be achieved from the McStas G
    * In the section `mcplot` select `mcplot-pyqtgraph`
    * In the section `mcdisplay` select `mcdisplay-pl --format=Mantid` (Windows) or `mcdisplay.pl --format=Mantid` (OSX or Ubuntu)
    * In the section `C flags` select this line depending on your OS
-     * Windows: `–g –O2 –lm –DUSE_NEXUS –llibNeXus-0 –I “C:/Program Files (x86)/NeXus Data Format/include/nexus” –L "C:/Program Files (x86)/NeXus Data Format/lib/nexus"` 
+     * Windows: `–g –O2 –lm –DUSE_NEXUS –llibNeXus-0 –I "C:/Program Files (x86)/NeXus Data Format/include/nexus" –L "C:/Program Files (x86)/NeXus Data Format/lib/nexus"` 
      * OS X: `–g –O2 –lm –DUSE_NEXUS –lNeXus –I/usr/local/include/nexus`
      * Ubuntu: `–g –O2 –lm –DUSE_NEXUS –lNeXus` 
 
