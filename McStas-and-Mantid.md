@@ -5,7 +5,7 @@
 3. [Background and Motivation](#background-and-motivation)
 4. [The NeXus data format](#the-nexus-data-format)
 5. [McStas Mantid workflow](#mcstas-mantid-workflow)
-6. [Setup the McStas instrument to create a Mantid instrument](#setup-the-mcstas-instrument-to-create-a-Mantid-instrument)
+6. [Setup the McStas instrument to create a Mantid instrument](#setup-the-mcstas-instrument-to-create-a-mantid-instrument)
 7. [McStas GUI](#mcstas-gui)
 8. [McStas CLI](#mcstas-cli)
 9. [MantidPlot view of McStas event data](#mantidplot-view-of-mcstas-event-data)
@@ -231,7 +231,7 @@ See Ref. [1] for full explanations of the specific Mantid methods used in this t
 <hr /> 
 
 ## ISIS SANS2D
-In this section, we shall consider a more realistic McStas description of a neutron scattering instrument: the ISIS SANS2d beam line. A McStas instrument file of the base line for SANS2d can be found in the McStas neutron suites of instruments: ISIS_SANS2d.instr.  To generate McStas event data for SANS2d ready to be loaded by Mantid we need to change the ISIS_SANS2d.instr file according to the McStas conventions (described above in the section [Setup the McStas instrument to create a Mantid instrument](#setup-the-mcstas-instrument-to-create-a-Mantid-instrument)). This implies adding the keywords and the associated McStas components: soruceMantid, sampleMantid and nD_Mantid_1. The resulting McStas instrument file we will denote [ISIS_SANS2d_Mantid.instr](https://raw.githubusercontent.com/McStasMcXtrace/McCode/master/mcstas-comps/examples/ISIS_SANS2d_Mantid.instr).  It can be downloaded from the McStas repository. For this tutorial, we shall also need to download the latest version of [SANS_benchmark2.comp](https://raw.githubusercontent.com/McStasMcXtrace/McCode/master/mcstas-comps/contrib/SANS_benchmark2.comp). It is the SANS scattering sample we will use for the instrument simulation. Run the McStas simulation as described above. 
+In this section, we shall consider a more realistic McStas description of a neutron scattering instrument: the ISIS SANS2d beam line. A McStas instrument file of the base line for SANS2d can be found in the McStas neutron suites of instruments: ISIS_SANS2d.instr.  To generate McStas event data for SANS2d ready to be loaded by Mantid we need to change the ISIS_SANS2d.instr file according to the McStas conventions (described above in the section [Setup the McStas instrument to create a Mantid instrument](#setup-the-mcstas-instrument-to-create-a-mantid-instrument)). This implies adding the keywords and the associated McStas components: soruceMantid, sampleMantid and nD_Mantid_1. The resulting McStas instrument file we will denote [ISIS_SANS2d_Mantid.instr](https://raw.githubusercontent.com/McStasMcXtrace/McCode/master/mcstas-comps/examples/ISIS_SANS2d_Mantid.instr).  It can be downloaded from the McStas repository. For this tutorial, we shall also need to download the latest version of [SANS_benchmark2.comp](https://raw.githubusercontent.com/McStasMcXtrace/McCode/master/mcstas-comps/contrib/SANS_benchmark2.comp). It is the SANS scattering sample we will use for the instrument simulation. Run the McStas simulation as described above. 
 
 <figure>
 <img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/ISIS_SANS2d_IDF.png" height="500">
