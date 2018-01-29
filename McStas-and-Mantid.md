@@ -2,11 +2,10 @@
 
 # Table of Contents
 1. [Introduction](#introduction)
-2. [Quick Start Guide](#quick-start-guide)
 3. [Background and Motivation](#background-and-motivation)
 4. [The NeXus data format](#the-nexus-data-format)
 5. [McStas Mantid workflow](#mcstas-mantid-workflow)
-6. [McStas conventions](#mcstas-conventions)
+6. [Setup the McStas instrument to create a Mantid instrument](#mcstas-conventions)
 7. [McStas GUI](#mcstas-gui)
 8. [McStas CLI](#mcstas-cli)
 9. [MantidPlot view of McStas event data](#mantidplot-view-of-mcstas-event-data)
