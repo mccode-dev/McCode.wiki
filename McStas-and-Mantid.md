@@ -58,9 +58,9 @@ For McStas to autogenerate a Mantid IDF the McStas instrument file must obey:
 
 To use a square shaped monitor_nD the COMPONENT nD_Mantid_1 must be called with the argument: options ="mantid square x limits=[-0.2] bins=128 y limits=[-0.2] bins=128, neutron pixel min=0 t, list all neutrons". The number of bins and limits can be chosen freely, but "**list all neutrons**" is required. 'min=0' specifies the detector IDs required for Mantid, where 'min=0' means that the first detector ID will be 0 the next 1 and so on. Each detector pixel in Mantid must have associated with it a unique detector ID. Hence if you if have a mcstas instrument with several detector banks then you much ensure that these are unique. However these numbers don't have to be in increments of one.
 
-For a simple example of an instrument with one bank see: [templateSANS_Mantid.inst](https://raw.githubusercontent.com/McStasMcXtrace/McCode/master/mcstas-comps/examples/templateSANS_Mantid.instr).
+For a simple example of an instrument with one bank see: [templateSANS_Mantid.instr](https://raw.githubusercontent.com/McStasMcXtrace/McCode/master/mcstas-comps/examples/templateSANS_Mantid.instr).
 
-For a simple example of an instrument setup to study multiple scattering see: []. This is a special case where exactly the same Mcstas component in specified more than once. It the example this is:
+For a simple example of an instrument setup to study multiple scattering see: [templateVanadiumMultipleScat_Mantid.instr](https://raw.githubusercontent.com/McStasMcXtrace/McCode/master/mcstas-comps/examples/templateVanadiumMultipleScat_Mantid.instr). Multiple scattering is a special case since exactly the same Mcstas detector components are specified more than once in the McStas instrument file. In the simple example this is:
 ```c
 %{
 if (SCATTERED == 1) single_flag =1 ;
@@ -80,7 +80,7 @@ COMPONENT Mantid_1 = Monitor_nD(
   WHEN (single_flag ==1)
   AT (0, 0, 1) RELATIVE sampleMantid
 ```
-As is seen above exactly the same component is specified twice with particles recorded in file=multi and file=single respectively. To avoid that a Mantid instrument is created with two identical components sitting on top of each other, the Mantid key words are only used for the first component. That way on that is included in the Mantid IDF and Mantid will use this IDF to create workspaces for both file=multi and file=single.
+As is seen above exactly the same component is specified twice with particles recorded in file=multi and file=single respectively. To avoid that a Mantid instrument is created with two identical components sitting on top of each other, the Mantid key-words are only used for the first component. That way only this first component is added to the Mantid IDF and Mantid will use this IDF to create workspaces for both file=multi and file=single.
 
 A banana shaped monitor can be added as follows: nD_Mantid_1 = Monitor_nD(xwidth=2*radius, yheight=0.8, options="mantid banana, theta limits=[-173 173] bins=100, y limits=[-0.4 0.4] bins=100, neutron pixel t, list all neutrons").
 
