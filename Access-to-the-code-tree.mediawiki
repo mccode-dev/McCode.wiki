@@ -3,16 +3,9 @@ The McStas code is part of the McCode tree, currently transferred to GitHub-infr
 Please get yourself a copy via the GitHub fork mechanism or via 
 
 <pre>
-git clone https://github.com/McStasMcXtrace/McCode.git
-
+git clone https://github.com/McStasMcXtrace/McCode.git --recurse-submodules
 </pre>
 
-A read-only, frozen version of the older SVN repo can be checked out via
-
-<pre>
-svn co https://svn.mccode.org/svn/McCode/trunk
-</pre>
-(Can also be browsed via [[http://trac.mccode.org/browser]])
 
 The top level folders and base files at this point are listed below. Those in bold are relevant to the McStas part of the tree
 
