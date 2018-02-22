@@ -83,7 +83,14 @@ COMPONENT Mantid_1 = Monitor_nD(
 ```
 As is seen above exactly the same component is specified twice with particles recorded in file=multi and file=single respectively. To avoid that a Mantid instrument is created with two identical components sitting on top of each other, the Mantid key-words are only used for the first component. That way only this first component is added to the Mantid IDF and Mantid will use this IDF to create workspaces for both file=multi and file=single.
 
-A banana shaped monitor can be added as follows: nD_Mantid_1 = Monitor_nD(xwidth=2*radius, yheight=0.8, options="mantid banana, theta limits=[-173 173] bins=100, y limits=[-0.4 0.4] bins=100, neutron pixel t, list all neutrons").
+A banana shaped monitor can be added as follows: nD_Mantid_1 = Monitor_nD(xwidth=2*radius, yheight=0.8, options="mantid banana, theta limits=[-173 173] bins=100, y limits=[-0.4 0.4] bins=100, neutron pixel min=0 t, list all neutrons"). A full example of how to such a component can be specified is:
+```c
+COMPONENT nD_Mantid_1 = Monitor_nD(
+     xwidth=sampdet, yheight=0.1,
+     options="mantid banana, theta limits=[0 27] bins=256, y bins=1, neutron pixel min=0 t, list all neutrons",
+	 filename = "bank01_events.dat")
+  AT(0.0, 0.0, 0.0) RELATIVE PREVIOUS
+```c
 
 McStas also supports event monitors defined by [OFF](https://en.wikipedia.org/wiki/OFF_(file_format)) geometry files. Contact the McStas developers on how to use OFF detectors at <mcstas-support@mcstas.org>.
 
