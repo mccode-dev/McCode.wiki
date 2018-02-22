@@ -90,7 +90,7 @@ COMPONENT nD_Mantid_1 = Monitor_nD(
      options="mantid banana, theta limits=[0 27] bins=256, y bins=1, neutron pixel min=0 t, list all neutrons",
 	 filename = "bank01_events.dat")
   AT(0.0, 0.0, 0.0) RELATIVE PREVIOUS
-```c
+```
 
 McStas also supports event monitors defined by [OFF](https://en.wikipedia.org/wiki/OFF_(file_format)) geometry files. Contact the McStas developers on how to use OFF detectors at <mcstas-support@mcstas.org>.
 
