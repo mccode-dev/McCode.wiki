@@ -13,6 +13,7 @@
 11. [ISIS SANS2D](#isis-sans2d)
 12. [Install NeXus](#install-nexus)
 13. [References](#references)
+[Label](NewPage)
 
 ## Introduction
 The McStas-Mantid data interface can be used to load McStas event data into Mantid, from whereon further data reduction and analysis can be performed. The purpose of this page is to demonstrate the methodologies, techniques and workflows used when combining McStas and Mantid.
