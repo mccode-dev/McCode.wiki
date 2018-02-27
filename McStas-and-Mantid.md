@@ -171,12 +171,12 @@ A new folder is written to disk `1E8` with two files: `mccode.h5` and `templateS
 
 
 ## McStas CLI
-Generating McStas event data for Mantid can also be controlled from the terminal, using this command line interface (CLI). _Below we show how to setup the simulation for OSX 10.12. The procedure for Windows and Ubuntu is similar._ For McStas we use version 2.4.1. 
+Generating McStas event data for Mantid can also be controlled from the terminal, using this command line interface (CLI). _Below we show how to setup the simulation for OSX 10.12 and Ubuntu 14.04. The procedure for Windows is similar._ For McStas we use version 2.4.1. 
 
 **Windows users** need to download the latest version of [mccode-r.c](https://raw.githubusercontent.com/McStasMcXtrace/McCode/master/common/lib/share/mccode-r.c) in order to generate IDF data in the mccode.h5 file which Mantid can read. Copy the file to the directory where your McStas instrument file is located.
 
 
-### Mac OS X
+### Mac OS X and Ubuntu
 1. Compile McStas instrument file
 ```{r, engine='bash', count_lines}
 $ mcstas templateSANS_Mantid.instr --trace 
@@ -187,9 +187,13 @@ $ mcstas templateSANS_Mantid.instr --trace
 $ mcdisplay.pl templateSANS_Mantid.instr --format=Mantid -n0
 ```
 
-3. Generate the executable
+3. Generate the executable for Mac OS X
 ```{r, engine='bash', count_lines}
 $ gcc -o templateSANS_Mantid.out templateSANS_Mantid.c -lm -DUSE_NEXUS -lNeXus -I/usr/local/include/nexus/
+```
+And for Ubuntu
+```{r, engine='bash', count_lines}
+$ gcc -o templateSANS_Mantid.out templateSANS_Mantid.c -lm -DUSE_NEXUS -lNeXus
 ```
 
 4. Run the executable and use the default parameters 
