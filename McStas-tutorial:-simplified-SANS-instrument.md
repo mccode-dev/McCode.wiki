@@ -29,9 +29,9 @@ Each component has a unique "name" in addition to its "type", and the words in t
 
 Now insert the following components sequentially. Give each component a unique name. The relative z-positions are given by the sketch above.
 
-* "Insert -> Source -> Source_simple". Use the parameters <code>radius=0.02</code>, <code>dist=3</code>, <code>focus_xy=0.01</code>, <code>focus_yh=0.01</code>, <code>lambda0=6</code>, <code>dlambda=0.05</code> and <code>flux=1E8</code>. And you must also delete the excess comma between the last parameter and the exit parentheses. Remember to check the right distance in the z direction to the previous component.
+* "Insert -> Source -> Source_simple". Use the parameters <code>radius=0.02</code>, <code>dist=3</code>, <code>focus_xy=0.01</code>, <code>focus_yh=0.01</code>, <code>lambda0=6</code>, <code>dlambda=0.05</code> and <code>flux=1E8</code>. Remember to check the right distance in the z direction to the previous component.
 
-* "Insert -> Optics -> Slit" twice, make them of  <code>radius=0.005</code> and delete the rest of the parameters (including the excess comma), as above. Select a different name for each slit. Position the slits correctly in the z direction according to the sketch.
+* "Insert -> Optics -> Slit" twice, make them of  <code>radius=0.005</code>. Select a different name for each slit. Position the slits correctly in the z direction according to the sketch.
 
 * Press ctr-s to save.
 
