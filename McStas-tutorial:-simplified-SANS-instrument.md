@@ -27,11 +27,9 @@ Each component has a unique "name" in addition to its "type", and the words in t
 
 * Go to the menu "Insert -> Optics" and select "Arm". Name the Arm "<code>arm_source</code>". (And enter a zero in each of the spaces in AT(  ,  ,  ) if you are using mcgui rather than mcgui-py.) Position should be <code>RELATIVE origin</code> rather than <code>RELATIVE PREVIOUS</code>, since <code>origin</code> is the name of the <code>Progress_bar</code> above the Arm. Click "Insert".
 
-* You can delete all lines that start with <code>ROTATED</code>.
-
 Now insert the following components sequentially. Give each component a unique name. The relative z-positions are given by the sketch above.
 
-* "Insert -> Source -> Source_simple". Use the parameters <code>radius=0.02</code>, <code>dist=3</code>, <code>focus_xy=0.01</code>, <code>focus_yh=0.01</code>, <code>lambda0=6</code>, <code>dlambda=0.05</code> and <code>flux=1E8</code>. After you have inserted the component, you must delete all other parameters! (Delete these: <code>yheight</code>, <code>xwidth</code>, <code>E0</code>,<code>dE</code>,<code>gauss</code>,<code>target_index</code>.) And you must also delete the excess comma between the last parameter and the exit parentheses. Remember to check the right distance in the z direction to the previous component, and delete the line starting with <code>ROTATED</code>.
+* "Insert -> Source -> Source_simple". Use the parameters <code>radius=0.02</code>, <code>dist=3</code>, <code>focus_xy=0.01</code>, <code>focus_yh=0.01</code>, <code>lambda0=6</code>, <code>dlambda=0.05</code> and <code>flux=1E8</code>. And you must also delete the excess comma between the last parameter and the exit parentheses. Remember to check the right distance in the z direction to the previous component.
 
 * "Insert -> Optics -> Slit" twice, make them of  <code>radius=0.005</code> and delete the rest of the parameters (including the excess comma), as above. Select a different name for each slit. Position the slits correctly in the z direction according to the sketch.
 
