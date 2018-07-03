@@ -1,10 +1,10 @@
 In this tutorial, you will write a simplified SANS instrument. When you have completed this tutorial, you will have learned the basics of mcstas.
 
-* Requirements: mcstas 2.2a.
+* Requirements: mcstas 2.4.1
 
 #### Getting started
 
-* cd to your workind directory and run "mcgui-py" in a terminal (or the mcstas command line environment on Windows)
+* cd to your wanted working directory and run "mcgui" in a terminal (or the mcstas command line environment on Windows)
 * Select the menu "File -> New Instrument..." to create a new instrument (or click Edit/New if you are using mcgui rather than mcgui-py). You might name your instrument something like: <code>tutorial_SANS</code>. The <code>.instr</code> ending required for all mcstas instrument files will be added automatically. 
 * Open the instrument editor.
 * If the instrument is blank, you should copy-paste the following instrument template into the instrument editor: [[template_instrument_basic]].
