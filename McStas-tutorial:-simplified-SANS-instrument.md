@@ -5,7 +5,7 @@ In this tutorial, you will write a simplified SANS instrument. When you have com
 #### Getting started
 
 * cd to your wanted working directory and run "mcgui" in a terminal (or the mcstas command line environment on Windows)
-* Select the menu "File -> New Instrument..." to create a new instrument (or click Edit/New if you are using mcgui rather than mcgui-py). You might name your instrument something like: <code>tutorial_SANS</code>. The <code>.instr</code> ending required for all mcstas instrument files will be added automatically. 
+* Select the menu "File -> New Instrument..." to create a new instrument (or click Edit/New if you are using mcgui.pl  rather than mcgui). You might name your instrument something like: <code>tutorial_SANS</code>. The <code>.instr</code> ending required for all mcstas instrument files will be added automatically. 
 * Open the instrument editor.
 * If the instrument is blank, you should copy-paste the following instrument template into the instrument editor: [[template_instrument_basic]].
 * Header top: Replace (instrument name) with your instrument name.
@@ -25,7 +25,7 @@ Each component has a unique "name" in addition to its "type", and the words in t
 
 * Put the cursor in the middle of the instrument body (a couple of lines below the Progress_bar). 
 
-* Go to the menu "Insert -> Optics" and select "Arm". Name the Arm "<code>arm_source</code>". (And enter a zero in each of the spaces in AT(  ,  ,  ) if you are using mcgui rather than mcgui-py.) Position should be <code>RELATIVE origin</code> rather than <code>RELATIVE PREVIOUS</code>, since <code>origin</code> is the name of the <code>Progress_bar</code> above the Arm. Click "Insert".
+* Go to the menu "Insert -> Optics" and select "Arm". Name the Arm "<code>arm_source</code>". (And enter a zero in each of the spaces in AT(  ,  ,  ) if you are using mcgui.pl rather than mcgui.) Position should be <code>RELATIVE origin</code> rather than <code>RELATIVE PREVIOUS</code>, since <code>origin</code> is the name of the <code>Progress_bar</code> above the Arm. Click "Insert".
 
 Now insert the following components sequentially. Give each component a unique name. The relative z-positions are given by the sketch above.
 
@@ -47,7 +47,7 @@ Now insert the following components sequentially. Give each component a unique n
 
 * "Insert -> Contrib -> SANSQMonitor". Use <code>RFilename="RDetector"</code>, <code>qFilename="QDetector"</code>, <code>NumberOfBins=100</code>, <code>RadiusDetector=0.6</code> and <code>DistanceFromSample=5.8</code>.
 
-* Press ctr-s to save. 
+* Press ctr-s to save. (meta-s on mac)
 
 Keep reading to learn a few mcstas tricks and tips which may help you debug your instrument. If results do not appear, it is probably due to small yet typical mistakes in the code.
 
@@ -63,7 +63,7 @@ Components are usually laid out RELATIVE to one another. This means that if a co
 
 Take a look at your sample definition. If you put the word <code>SPLIT</code> before the word <code>COMPONENT</code>, this will significantly improve statistics for your simulations below.
 
-Debugging mcstas instruments takes place by pressing "Run" and then seeing what happens in the "Simulation" tab in the main mcgui-py window. If you see strange messages with errors and linenumbers, something is amiss. Use this information to look at your instrument and try to spot errors and correct them. It's usually things along the lines of a misplaced comma, the use of non-unique component names, or illegal positioning of components relative to one another (see below).
+Debugging mcstas instruments takes place by pressing "Run" and then seeing what happens in the "Simulation" tab in the main mcgui window. If you see strange messages with errors and linenumbers, something is amiss. Use this information to look at your instrument and try to spot errors and correct them. It's usually things along the lines of a misplaced comma, the use of non-unique component names, or illegal positioning of components relative to one another (see below).
 
 **Headache removers:**
 
@@ -80,7 +80,7 @@ Debugging mcstas instruments takes place by pressing "Run" and then seeing what 
 
 If you get errors simulating, or if nothing happens when you click Plot, then refer to the tested example above.
 
-* In the mcgui-py main window, click "Run...". A dialog box will open. Set the number of neutrons to 10000000 (10^8). Click "Start".
+* In the mcgui main window, click "Run...". A dialog box will open. Set the number of neutrons to 10000000 (10^8). Click "Start".
 
 * After some time you will see that the simulation has completed. 
 
