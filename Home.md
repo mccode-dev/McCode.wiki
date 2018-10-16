@@ -9,6 +9,7 @@
 * [[Building McStas/McXtrace]]
 * [[Builds and platforms overview]]
 * [[Release procedure/notes]]
+* [[UI test checklist]]
 * [[How to use Eclipse with PyDev]]
 
 ## For users & comp developers
