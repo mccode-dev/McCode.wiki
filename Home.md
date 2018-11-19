@@ -2,6 +2,7 @@
 
 ## General information
 * [[How McStas/McXtrace works overview]]
+* [[Known issues and FAQ's]]
 * [[Access to the code tree]]
 
 ## Developer guides
