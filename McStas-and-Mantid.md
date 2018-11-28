@@ -318,13 +318,17 @@ NeXus can be obtained from the Homebrew page. Installation is done from the comm
 ```{r, engine='bash', count_lines}
 $ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
-3. Add “science” to search path
+3. Ensure homebrew is fully updated
 ```{r, engine='bash', count_lines}
-$ brew tap homebrew/science
+$ brew update &&  brew update
 ```
-4. Install NeXus data format
+5. Install hdf5
 ```{r, engine='bash', count_lines}
-$ brew install nexusformat
+$ brew install hdf5
+```
+6. Build and install nexusformat via the Legacy “science” tap
+```{r, engine='bash', count_lines}
+$ brew install brewsci/science/nexusformat --build-from-source
 ```
 
 #### Ubuntu 16.04 LTS
