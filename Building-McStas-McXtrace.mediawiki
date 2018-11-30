@@ -1,58 +1,16 @@
 <h2>Building McStas McXtrace</h2>
 
 * Use the instructions in the page https://github.com/McStasMcXtrace/McCode to check out an SVN or git working copy.
-* Install needed dependencies from the file BUILD_DEPS.TXT
+* Use the getdeps_ scripts for a good guess at needed build dependencies, but also have a look at the file BUILD_DEPS.TXT
 * Use one of the top-level build scripts to start a build, such as
 
 <pre>
-./build_macos_Yosemite_mcstas <version> [meta]
+./build_macos_mcstas <version> [extra]
 </pre>
 
-<pre><version></pre> should be a lower-case versioning label, such as 2.2beta
+<pre><version></pre> should be a lower-case versioning label, such as 2.6beta
 
-[meta] is an optional flag for the  Mac OS and Windows oriented build scripts to assemble an install bundle with the generated packages for mcstas, components, tools, documentation etc.
+[extra] is an optional flag for the the different build scripts, used in slightly different ways depending on platform, but generally associated with generation of 'meta-packages'
 
 Output from the build scripts will always go to the dist/ folder
 
-<h3>mcgui-py dependencies on Mac OS-X</h3>
-
-<pre>
-1) download + install Anaconda Python (using the "install for me only" option)
-
-2) download & expand QScintilla2 via riverbankcomputing.com 
-
-3) ensure usage of system g++ compiler
-
-(start a NEW TERMINAL: TERM01)
-export PATH=/usr/bin:$PATH
-
-4) make & install QScintialla
-
-which qmake (should be the anaconda one)
-cd Downloads/QScintilla-gpl-2.9/Qt4Qt5/
-qmake -spec macx-g++ qscintilla.pro
-make
-make install
-
-5) link QT libs
-
-sudo ln -s /Users/McCode/anaconda/lib/libQt* /usr/lib
-
-6) make % install PyQt bindings for QScintilla
-
-(start a NEW TERMINAL: TERM02)
-which python (must be the anaconda one)
-cd 
-cd Downloads/QScintilla-gpl-2.9/Python/
-python configure.py
-
-(go back to TERM01)
-cd 
-cd Downloads/QScintilla-gpl-2.9/Python/
-make
-make install
-
-7) TEST that mcgui works (currently:)
-(go to TERM02)
-python <source-root>/tools/Python/mcgui/main.py)
-</pre>
