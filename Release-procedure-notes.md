@@ -1,8 +1,8 @@
 - Tests: 
     - "mcrun.pl --test" should look ok
     - compile test (the above does not fail for instruments which do not have a test)
-    - verify tools: use mcgui, mcgui-py with mcrun, mcrun-py and mcplot, mcplot-alltheothers to run a few instruments
-    - mcdoc should output a nice table for most/every component and instrument
+    - verify tools: use mcgui, mcgui.pl with mcrun, mcrun.pl and mcplot, mcplot-alltheothers to run a few instruments
+    - mcdoc / mcdoc.pl should output a nice table for most/every component and instrument
 
 - Documentation: 
     - release notes: edit CHANGES_McStas
@@ -11,9 +11,9 @@
 
 - Build: 
     1. build the manual
-    2. on debian, build for: debs (64), src_bin (32/64), windows (32)
+    2. on debian, build for: debs (64), src_bin (32/64), windows (64)
     3. on CentOS, build for: RPMs (64)
-    4. linux meta packages: 
+    4. linux meta packages (Perhaps this is in fact automated via the '''meta'' flag???): 
         - in meta-pkgs/deb, update version numbers in the control.* files, 
         - run build_deb_metas
         - commit resulting .deb files
@@ -25,13 +25,13 @@
 - Distribute:
     - Transfer all packages to download.mccode.org - location is /srv/web/mccode.org/download. 
     - Create separate folders pr. platform, with platform-relevant README instructions
-    - Copy rpm packages to their 32/64 bit relevant location under /srv/web/mccode.org/packages/rpm
-    - Copy deb packages to their 32/64 bit relevant location under /srv/web/mccode.org/packages/debian
+    - Copy rpm packages to their relevant location under /srv/web/mccode.org/packages/rpm
+    - Copy deb packages to their relevant location under /srv/web/mccode.org/packages/debian
     - Run the script /srv/web/mccode.org/packages/update_all
 
 - Website:
     - Repo is /srv/cvs/web at mcc-01.risoe.dk
-    - Write news-flash item at top of contents/main.html page, seperator is the html < hr > tag
+    - Write news-flash item at top of contents/main.html page, seperator is the html &lt;hr&gt; tag
     - Update contents of contents/download/current to match the current version
     - Push contents/CHANGES_McStas from last version to contents/developments/
     - Update contents of contents/CHANGES_McStas, contents/download/CHANGES contents/download/CHANGES_McStas
