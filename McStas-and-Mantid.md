@@ -101,7 +101,7 @@ McStas also supports event monitors defined by [OFF](https://en.wikipedia.org/wi
 Generating McStas event data for Mantid can be achieved from the McStas GUI `mcgui`. Below we show how to setup the simulation on Windows 7, OSX 10.12, and Ubuntu 16.04. For [McStas](http://mcstas.org/download) we use version 2.4.1. For [Mantid](http://download.mantidproject.org) use version 3.4 or later.
 
 
-**Windows users** need to download the latest version of [mccode-r.c](https://raw.githubusercontent.com/McStasMcXtrace/McCode/master/common/lib/share/mccode-r.c) in order to generate IDF data in the mccode.h5 file which Mantid can read. Copy the downloaded file to the directory where your McStas instrument file is located. 
+ 
 
 
 1. Open the McStas configuration file. In `mcgui` go to: File -> Configuration
@@ -173,7 +173,7 @@ A new folder is written to disk `1E8` with two files: `mccode.h5` and `templateS
 ## McStas CLI
 Generating McStas event data for Mantid can also be controlled from the terminal, using this command line interface (CLI). _Below we show how to setup the simulation for OSX 10.12 and Ubuntu 14.04. The procedure for Windows is similar._ For McStas we use version 2.4.1. 
 
-**Windows users** need to download the latest version of [mccode-r.c](https://raw.githubusercontent.com/McStasMcXtrace/McCode/master/common/lib/share/mccode-r.c) in order to generate IDF data in the mccode.h5 file which Mantid can read. Copy the file to the directory where your McStas instrument file is located.
+
 
 
 ### Mac OS X and Ubuntu
