@@ -232,7 +232,7 @@ gcc.exe -o templateSANS_Mantid.exe templateSANS_Mantid.c -g -O2 -lm -DUSE_MPI -D
 c:\Users\jsmith mpiexec -np 2 templateSANS_Mantid.exe --format=NeXus -d 01_MPI 
 ```
 
-7. Run the executable for Windows - method 1
+7. Run the executable for Windows - method 2
 ```{r, engine='bash', count_lines}
 c:\Users\jsmith mcrun templateSANS_Mantid.exe --mpi=2  --format=NeXus -d 02_MPI 
 ```
