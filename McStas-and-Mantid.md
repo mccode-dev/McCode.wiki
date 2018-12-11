@@ -212,11 +212,15 @@ C:\Users\jsmith mcstas templateSANS_Mantid.instr --trace
 C:\Users\jsmith mcdisplay-pl templateSANS_Mantid.instr --format=Mantid -n0
 ```
 
-3. Generate the executable for Mac OS X
+3. Generate the executable for Windows
 ```{r, engine='bash', count_lines}
 c:\Users\jsmith gcc.exe -o templateSANS_Mantid.exe templateSANS_Mantid.c -lm -DUSE_NEXUS -llibNeXus-0 -L "C:\Program Files\NeXus Data Format\lib\nexus" -I "C:\Program Files\NeXus Data Format\include\nexus"
 ```
 
+4. Generate the MPI executable for Windows
+```{r, engine='bash', count_lines}
+gcc.exe -o templateSANS_Mantid.exe templateSANS_Mantid.c -g -O2 -lm -DUSE_MPI -DUSE_NEXUS -llibNeXus-0 -L "C:\Program Files\NeXus Data Format\lib\nexus" -I "C:\Program Files\NeXus Data Format\include\nexus" -lmsmpi -I"C:\Program Files (x86)\Microsoft SDKs\MPI\Include" -L"C:\Program Files (x86)\Microsoft SDKs\MPI\Lib\x64"
+```
 
 ## MantidPlot view of McStas event data
 Below we show how the simulated data from templateSANS_Mantid.instr can be viewed in Mantid by just using the Mantid GUI. Use Mantid version 3.4 or later. 
