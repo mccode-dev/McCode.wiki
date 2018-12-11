@@ -217,9 +217,24 @@ C:\Users\jsmith mcdisplay-pl templateSANS_Mantid.instr --format=Mantid -n0
 c:\Users\jsmith gcc.exe -o templateSANS_Mantid.exe templateSANS_Mantid.c -lm -DUSE_NEXUS -llibNeXus-0 -L "C:\Program Files\NeXus Data Format\lib\nexus" -I "C:\Program Files\NeXus Data Format\include\nexus"
 ```
 
-4. Generate the MPI executable for Windows
+4. Run the executable for Windows
+```{r, engine='bash', count_lines}
+c:\Users\jsmith templateSANS_Mantid.exe --format=NeXus -d 01 
+```
+
+5. Generate the MPI executable for Windows
 ```{r, engine='bash', count_lines}
 gcc.exe -o templateSANS_Mantid.exe templateSANS_Mantid.c -g -O2 -lm -DUSE_MPI -DUSE_NEXUS -llibNeXus-0 -L "C:\Program Files\NeXus Data Format\lib\nexus" -I "C:\Program Files\NeXus Data Format\include\nexus" -lmsmpi -I"C:\Program Files (x86)\Microsoft SDKs\MPI\Include" -L"C:\Program Files (x86)\Microsoft SDKs\MPI\Lib\x64"
+```
+
+6. Run the executable for Windows - method 1
+```{r, engine='bash', count_lines}
+c:\Users\jsmith mpiexec -np 2 templateSANS_Mantid.exe --format=NeXus -d 01_MPI 
+```
+
+7. Run the executable for Windows - method 1
+```{r, engine='bash', count_lines}
+c:\Users\jsmith mcrun templateSANS_Mantid.exe --mpi=2  --format=NeXus -d 02_MPI 
 ```
 
 ## MantidPlot view of McStas event data
