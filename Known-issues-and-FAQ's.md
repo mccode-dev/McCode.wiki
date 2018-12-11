@@ -3,7 +3,7 @@
 ## Windows
 * If you are behind a proxy server, chances are that you are unable to download the Python and/or Perl dependencies. The solution is to 
 * open a cmd.exe and set the below variable:
-<pre>HTTP_PROXY=http://your_proxy_ip:port</pre> and then start the McStas installer from within that cmd.exe shell
+<pre>set HTTP_PROXY=http://your_proxy_ip:port</pre> and then start the McStas installer from within that cmd.exe shell
 ## macOS
 * When using mcdoc from the command line e.g. <pre>mcdoc Source</pre> the generated links can not be followed. See https://github.com/McStasMcXtrace/McCode/issues/670 for a workaround
 * On Mojave (10.14) and High Sierra (10.13) some users have reported compilation errors mentioning <pre>math.h not found</pre> See https://github.com/McStasMcXtrace/McCode/issues/676 how to resolve this
