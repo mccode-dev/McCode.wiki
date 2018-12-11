@@ -12,4 +12,18 @@
 
 * '''[extra]''' is an optional flag for the the different build scripts, used in slightly different ways depending on platform, but generally associated with generation of 'meta-packages'
 
+
 Output from the build scripts will always go to the dist/ folder
+
+
+<h2>Behind a proxy</h2>
+Building McStas McXtrace when behind a proxy server requires an extra build step of specifying the proxy settings.
+
+<h4>Windows</h4>
+<pre>set HTTP_PROXY=http://your_proxy_ip:port</pre>
+
+<h4>Mac OSX</h4>
+<pre>set HTTP_PROXY=http://your_proxy_ip:port</pre>
+
+<h4>Linux</h4>
+<pre>set HTTP_PROXY=http://your_proxy_ip:port</pre>
