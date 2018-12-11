@@ -45,6 +45,15 @@ Step 1 will generate an xml file for Mantid with a description of the instrument
 
 The McStas graphical user interface (GUI) is named `mcgui`. Below we show how to configure `mcgui` such that McStas event data for Mantid can easily be performed from the McStas GUI. Step 2 and 3 depend on your computers operating system (OS), as we show below. 
 
+<figure>
+<img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/McStas_2_Mantid.png" height="450">
+<br>
+<figcaption><b>Figure 0:</b> McStas Mantid workflow.</figcaption>
+</figure>
+
+<hr />
+
+
 ## Setup the McStas instrument to create a Mantid instrument
 For McStas to autogenerate a Mantid IDF the McStas instrument file must obey:
 
