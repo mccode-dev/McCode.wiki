@@ -201,6 +201,22 @@ $ gcc -o templateSANS_Mantid.out templateSANS_Mantid.c -lm -DUSE_NEXUS -lNeXus
 $ ./templateSANS_Mantid.out --format=NeXus -d 1E8
 ```
 
+### Windows
+1. Compile McStas instrument file
+```{r, engine='bash', count_lines}
+C:\Users\jsmith mcstas templateSANS_Mantid.instr --trace 
+```
+
+2. Generate the IDF for Mantid
+```{r, engine='bash', count_lines}
+C:\Users\jsmith mcdisplay-pl templateSANS_Mantid.instr --format=Mantid -n0
+```
+
+3. Generate the executable for Mac OS X
+```{r, engine='bash', count_lines}
+c:\Users\jsmith gcc.exe -o templateSANS_Mantid.exe templateSANS_Mantid.c -lm -DUSE_NEXUS -llibNeXus-0 -L "C:\Program Files\NeXus Data Format\lib\nexus" -I "C:\Program Files\NeXus Data Format\include\nexus"
+```
+
 
 ## MantidPlot view of McStas event data
 Below we show how the simulated data from templateSANS_Mantid.instr can be viewed in Mantid by just using the Mantid GUI. Use Mantid version 3.4 or later. 
