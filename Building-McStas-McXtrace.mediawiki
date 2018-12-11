@@ -21,9 +21,6 @@ Building McStas McXtrace when behind a proxy server requires an extra build step
 
 <h4>Windows</h4>
 <pre>set HTTP_PROXY=http://your_proxy_ip:port</pre>
-* Use one of the top-level build scripts to start a build, such as
-<pre>
-
 
 <h4>Mac OSX</h4>
 <pre>export HTTP_PROXY=http://your_proxy_ip:port</pre>
