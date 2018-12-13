@@ -1,5 +1,5 @@
 # Platform issues
-**WARNING: This page is a work in progress** (20181205)
+![](McCode/doc/images/work_in_progress.jpg)**WARNING: This page is a work in progress**McCode/doc/images/work_in_progress.jpg 
 ## Proxy - Windows
 * If you are behind a proxy server, chances are that you are unable to download the Python and/or Perl dependencies. The solution is to 
 * open a cmd.exe and set the below variable:
