@@ -1,6 +1,6 @@
 # Platform issues
 ![](https://github.com/McStasMcXtrace/McCode/raw/master/doc/images/work_in_progress.jpg)
-## Proxy - Windows
+## Windows
 * If you are behind a proxy server, chances are that you are unable to download the Python and/or Perl dependencies. The solution is to 
 * open a cmd.exe and set the below variable:
 <pre>set HTTP_PROXY=http://your_proxy_ip:port</pre> and then start the McStas installer from within that cmd.exe shell
