@@ -5,12 +5,8 @@
 * open a cmd.exe and set the below variable:
 <pre>set HTTP_PROXY=http://your_proxy_ip:port</pre> and then start the McStas installer from within that cmd.exe shell
 
-## Proxy - macOS
-* open a terminal and set the below variable:
-<pre>export HTTP_PROXY=http://your_proxy_ip:port</pre> and then start the McStas installer from within that terminal
-
 ## macOS
-* When using mcdoc from the command line e.g. <pre>mcdoc Source</pre> the generated links can not be followed. See https://github.com/McStasMcXtrace/McCode/issues/670 for a workaround
+* When having Safari as browser and using mcdoc from the command line e.g. <pre>mcdoc Source</pre> the generated links can not be followed. See https://github.com/McStasMcXtrace/McCode/issues/670 for a workaround
 * On Mojave (10.14) and High Sierra (10.13) some users have reported compilation errors mentioning <pre>math.h not found</pre> See https://github.com/McStasMcXtrace/McCode/issues/676 how to resolve this
 * If you are unable to run <pre>mcrun.pl --test</pre> on your mac, chances are you did not install our Perl dependencies. Please use the script https://github.com/McStasMcXtrace/McCode/blob/master/support/MacOSX/Check-dependencies/Check-PL-dependencies.command (also came with your downloaded package)
 * To make a newly installed McStas on macOS the **Unix system default**, please either
