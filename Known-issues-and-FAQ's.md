@@ -1,7 +1,7 @@
 # Platform issues
 ![](https://github.com/McStasMcXtrace/McCode/raw/master/doc/images/work_in_progress.jpg)
 
-Please also check our [list of open bugs for v. 2.5](https://github.com/McStasMcXtrace/McCode/issues?q=is%3Aissue+is%3Aopen+label%3A%22McStas+2.5%22)
+Please also check our [list of open bugs for v. 2.5](https://github.com/McStasMcXtrace/McCode/issues?q=is%3Aissue+is%3Aopen+label%3A%22McStas+2.5%22+label%3A%22bug%22)
 
 ## Windows
 * If you are behind a proxy server, chances are that you are unable to download the Python and/or Perl dependencies. The solution is to 
