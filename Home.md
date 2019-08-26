@@ -12,6 +12,7 @@
 * [[Release procedure/notes]]
 * [[UI test checklist]]
 * [[How to use Eclipse with PyDev]]
+* [[Debugging the c-code]]
 
 ## For users & comp developers
 * [[McStas tutorial: simplified SANS instrument]]
