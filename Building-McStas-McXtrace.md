@@ -8,9 +8,9 @@
 ./build_macos_mcstas &lt;version&gt; [extra]
 </pre>
 
-* '''&lt;version&gt;''' should be a lower-case versioning label, such as 2.6beta
+* ```<version>``` should be a lower-case versioning label, such as 2.6beta
 
-* '''[extra]''' is an optional flag for the the different build scripts, used in slightly different ways depending on platform, but generally associated with generation of 'meta-packages'
+* ```[extra]``` is an optional flag for the the different build scripts, used in slightly different ways depending on platform, but generally associated with generation of 'meta-packages'
 
 
 Output from the build scripts will always go to the dist/ folder
