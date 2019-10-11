@@ -5,7 +5,7 @@
 * Use one of the top-level build scripts to start a build, such as
 
 <pre>
-./build_macos_mcstas <version> [extra]
+./build_macos_mcstas &lt;version&gt; [extra]
 </pre>
 
 * '''&lt;version&gt;''' should be a lower-case versioning label, such as 2.6beta
