@@ -5,9 +5,9 @@
     - mcdoc / mcdoc.pl should output a nice table for most/every component and instrument
 
 - Documentation: 
-    - release notes: edit CHANGES_McStas
-    - update version number in doc/manuals/mcstas/preamble_common.tex
-    - draft email message for neutron, nobugs, mcstas-users 
+    - release notes: edit CHANGES_McStas/CHANGES_McXtrace
+    - update version number in doc/manuals/m[cx]stas/preamble_common.tex
+    - draft email message for neutron, nobugs, mcstas-users, etc. 
 
 - Build: 
     1. build the manual
