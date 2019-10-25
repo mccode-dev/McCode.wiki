@@ -11,13 +11,14 @@
 
 - Build: 
     1. build the manual. This should be done in the doc/manuals/mcstas directory, the results copied to docpkg, and committed there. 
-    2. on debian, build for: debs (64), windows (64)
-       * ```build_debs_mcstas VERSION meta```
-       * ```build_windows_mcstas VERSION meta```
-       the 2nd argument triggers build of meta-packages as well  
+    2. on debian, build for: debs (64), windows (64) - the 2nd argument triggers build of meta-packages.
+       * `build_debs_mcstas VERSION meta`
+       * `build_windows_mcstas VERSION meta`
     3. on CentOS, build for: RPMs (64)
-       * ```build_rpms_mcstas``` VERSION yes
+       * `build_rpms_mcstas VERSION yes` - the 2nd argument triggers build of meta-packages.
     5. on macOS, build for 64bit systems that should work for most newer releases.
+       * `build_macos_mcstas VERSION` A 2nd argument here has a different function. The is bundle is built _in-place_ in `/Applications` and subsequently "tarballed". The extra arg prevents tar from removing the source files. I.e. useful for debugging. 
+
 
 - Distribute:
     - Transfer all packages to download.mccode.org - location is /srv/web/mccode.org/download. 
