@@ -10,12 +10,15 @@
     - draft email message for neutron, nobugs, mcstas-users, etc. 
 
 - Build: 
-    1. build the manual
-    2. on debian, build for: debs (64), src_bin (32/64), windows (64)
+    1. build the manual. This should be done in the doc/manuals/mcstas directory, the results copied to docpkg, and committed there. 
+    2. on debian, build for: debs (64), windows (64)
+       * ```build_debs_mcstas VERSION meta```
+       * ```build_windows_mcstas VERSION meta```
+       the 2nd argument triggers build of meta-packages as well  
     3. on CentOS, build for: RPMs (64)
+       * ```build_
     4. linux meta packages (Perhaps this is in fact automated via the '''meta'' flag???): 
-        - in meta-pkgs/deb, update version numbers in the control.* files, 
-        - run build_deb_metas
+        - run build_debs_mcstas VERSION yes
         - commit resulting .deb files
         - in meta-pkgs/rpm, create new versions of .spec files with update version numbers
         - run build_rpm_metas
