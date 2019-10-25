@@ -16,14 +16,8 @@
        * ```build_windows_mcstas VERSION meta```
        the 2nd argument triggers build of meta-packages as well  
     3. on CentOS, build for: RPMs (64)
-       * ```build_
-    4. linux meta packages (Perhaps this is in fact automated via the '''meta'' flag???): 
-        - run build_debs_mcstas VERSION yes
-        - commit resulting .deb files
-        - in meta-pkgs/rpm, create new versions of .spec files with update version numbers
-        - run build_rpm_metas
-        - copy resulting .rpm files (typically in your local (home directory) rpmbuild folder) to RPMS 
-     5. on macOS, build for 64bit systems that should work for most newer releases.
+       * ```build_rpms_mcstas``` VERSION yes
+    5. on macOS, build for 64bit systems that should work for most newer releases.
 
 - Distribute:
     - Transfer all packages to download.mccode.org - location is /srv/web/mccode.org/download. 
