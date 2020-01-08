@@ -375,7 +375,7 @@ $ brew install hdf5
 $ brew install brewsci/science/nexusformat --build-from-source
 ```
 
-#### Ubuntu 16.04 LTS
+#### Ubuntu 18.04 LTS
 NeXus can be installed from the command line. (NeXus for other Linux distributions are installed in a similar manner.)  
 
 1. Search for NeXus
@@ -384,7 +384,7 @@ $ apt-cache search libnexus
 ```
 2. Install NeXus
 ```{r, engine='bash', count_lines}
-$ sudo apt-get install libnexus0v5
+$ sudo apt-get install libnexus0v5 libnexus0-dev
 ```
 
 Optionally you may download the NeXus source code (https://github.com/nexusformat/code) and compile the library locally.
