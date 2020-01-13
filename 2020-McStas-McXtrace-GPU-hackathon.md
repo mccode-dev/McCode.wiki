@@ -42,4 +42,15 @@ cd McCode
 To run your newly built McStas, execute
 ```
 $HOME/McStas/mcstas/3.0-dev/environment
+
+The new shell started here is now set up for running this version of mcstas:
+
+McStas version 3.0-dev (Jan. 13, 2020)
+Copyright (C) DTU Physics and Risoe National Laboratory, 1997-2020
+Additions (C) Institut Laue Langevin, 2003-2020
+All rights reserved
+
+To end using this version of mcstas, exit this shell.
+
+mpi/3.0.0-gcc-6.4.0 is already loaded.
 ```
