@@ -10,6 +10,8 @@
 
 # [[GPUhack building McStas]]
 
+# [[GPUhack example compilation and run]]
+
 # Current porting status etc.:
 * Consult http://new-nightly.mccode.org/ for daily tests etc.
 * Main project board at https://github.com/McStasMcXtrace/McCode/projects/11
