@@ -38,3 +38,8 @@ cd McCode
 ./build_loc_3.0_tree 
 ```
 (Will check out mcstas-3.0 branch automatically)
+
+To run your newly built McStas, execute
+```
+$HOME/McStas/mcstas/3.0-dev/environment
+```
