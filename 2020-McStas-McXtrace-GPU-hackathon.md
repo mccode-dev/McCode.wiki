@@ -7,7 +7,7 @@
 # [[GPUhack useful software to install to local machine]]
 # [[GPUhack infrastructure]]
 # [[GPUhack dev-ops]]
-# [[GPUhack building McStas]]
+# [[GPUhack building and installing McStas]]
 # [[GPUhack example compilation]]
 # [[GPUhack example run]]
 # [[GPUhack measure wall clock]]
