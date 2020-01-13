@@ -10,7 +10,9 @@
 
 # [[GPUhack building McStas]]
 
-# [[GPUhack example compilation and run]]
+# [[GPUhack example compilation]]
+# [[GPUhack example run]]
+# [[GPUhack measure wallclock]]
 
 # Current porting status etc.:
 * Consult http://new-nightly.mccode.org/ for daily tests etc.
