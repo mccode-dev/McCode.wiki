@@ -4,7 +4,7 @@
 
 ![Map of DTU Lyngby Campus](http://www.mcstas.org/map-lyngby-campus.png)
 
-[GPUhack infrastructure]
+![GPUhack infrastructure]
 
 # Current porting status etc.:
 * Consult http://new-nightly.mccode.org/ for daily tests etc.
