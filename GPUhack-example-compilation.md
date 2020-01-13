@@ -35,7 +35,8 @@ Meaning of the various switches:
 * -DNOSIGNAL: Suppress use of "signals", believe this is indeed implicit if USE_PGI
 * -DRNG_ALG=2: Use the new KISS rng
 
-Output is (currently - 20200113)
+
+## Output is (currently - 20200113)
 ```
 PGC-W-0221-Redefinition of symbol MC_RAND_MAX (BNL_H8.c: 495)
 PGC-W-0118-Function Table_File_List_store does not contain a return statement (BNL_H8.c: 5986)
