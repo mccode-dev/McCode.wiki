@@ -75,4 +75,4 @@ Importing [===============================================================100%]
 Saved report file to "/zhome/68/5/1000184454/test/report1.qdrep"
 ```
 
-Looking at the report data is easiest by installing [NVIDIA's NSIGHT SYSTEMS](https://www.developer.nvidia.com/nsight-systems) to your own machine and scp back the file... (Peter has downloaded the current version for the different OS'es.
+Looking at the report data is easiest by installing [NVIDIA's NSIGHT SYSTEMS](https://www.developer.nvidia.com/nsight-systems) to your own machine and scp back the file... (Peter has downloaded the current version for the different OS'es.)
