@@ -5,7 +5,7 @@
 ![Map of DTU Lyngby Campus](http://www.mcstas.org/map-lyngby-campus.png) (or download PDF from http://www.mcstas.org/map-lyngby-campus.pdf)
 
 # [[GPUhack useful software to install to local machine]]
-# [[GPUhack infrastructure]]
+# [[GPUhack hardware and infrastructure]]
 # [[GPUhack dev-ops]]
 # [[GPUhack building and installing McStas]]
 # [[GPUhack example compilation]]
