@@ -14,7 +14,7 @@ We have access to several GPU-infrastructures:
 
 # Recipe for setting up dev env at login2:
 ```
-git clone https://github.com/McStasMcXtrace/McCode.git```
+git clone https://github.com/McStasMcXtrace/McCode.git
 ln -s ~pkwi/pgi/ pgi
 ln -s ~pkwi/nsight-systems/ nsight-systems
 mkdir McStas
