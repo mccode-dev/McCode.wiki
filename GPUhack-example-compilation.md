@@ -1,9 +1,26 @@
 # Compile an instrument for GPU execution
+
+## Generate the code
 ```
 hpclogin2(username) $ cp $MCSTAS/examples/BNL_H8.instr
 hpclogin2(username) $ mcstas BNL_H8.instr
 Warning: 'V_sample' is an obsolete component (not maintained).
 CFLAGS=
+```
+
+## (Optionally use mcsplit.py to separate libs and generated code)
+```
+hpclogin2(username) $ ls
+BNL_H8.c  BNL_H8.instr	
+hpclogin2(username) $ mcsplit.py BNL_H8.c
+hpclogin2(username) $ ls
+BNL_H8.c  BNL_H8.instr	_BNL_H8.c  _mccode-r.c	_mccode-r.h  _mccode_main.c  _mcstas-r.c  _mcstas-r.h
+
+--> _BNL_H8.c works "the same" as BNL_H8.c, by inclusion of the other .c/.h snippets
+```
+
+
+```
 hpclogin2(username) $ pgcc -ta=tesla:cc70,managed,deepcopy -Minfo=accel -DUSE_PGI -DNOSIGNALS -DRNG_ALG=2 BNL_H8.c -o BNL_H8.out
 ```
 
