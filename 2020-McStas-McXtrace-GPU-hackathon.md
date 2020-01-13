@@ -5,14 +5,12 @@
 ![Map of DTU Lyngby Campus](http://www.mcstas.org/map-lyngby-campus.png)
 
 # [[GPUhack infrastructure]]
-
 # [[GPUhack dev-ops]]
-
 # [[GPUhack building McStas]]
-
 # [[GPUhack example compilation]]
 # [[GPUhack example run]]
 # [[GPUhack measure wall clock]]
+# [[GPUhack get profile data]]
 
 # Current porting status etc.:
 * Consult http://new-nightly.mccode.org/ for daily tests etc.
