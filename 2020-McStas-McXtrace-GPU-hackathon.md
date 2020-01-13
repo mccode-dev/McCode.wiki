@@ -29,5 +29,12 @@ export PATH=$HOME/McStas/mcstas/miniconda3/bin:$PATH
 module load mpi/3.0.0-gcc-6.4.0
 export PATH=$HOME/pgi/linux86-64/19.4/bin/:$PATH
 export PATH=$HOME/nsight-systems/bin:$PATH
-
 ```
+(log out and log back in or source .bashrc for the remaining setup.)
+
+Build a McStas 3.0-dev from your local checkout
+```
+cd McCode
+./build_loc_3.0_tree 
+```
+(Will check out mcstas-3.0 branch automatically)
