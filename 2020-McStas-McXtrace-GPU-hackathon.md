@@ -1,6 +1,6 @@
 # Practical information:
 * Takes place January 27th-31st 2020 at DTU in Kongens Lyngby, Denmark
-* Location: Building 310 module 062, DTU. See below map for further details.
+* Location: Building 310 module 062, DTU. See [https://www.dtu.dk/english/-/media/DTU-endk/About-DTU/CAMPUSES/LYNGBY-campus/map-lyngby-campus.ashx?la=da&hash=08C1251BA99A366343AA0FDE724DE6C8F9936E84](the official DTU map) for further details.
 
 # Computing infrastructure:
 We have access to several GPU-infrastructures:
@@ -9,3 +9,4 @@ We have access to several GPU-infrastructures:
 * a Local DELL laptop (Quadro T2000)
 
 # Current porting status etc.:
+* 
