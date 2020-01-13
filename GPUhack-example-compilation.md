@@ -16,10 +16,11 @@ hpclogin2(username) $ mcsplit.py BNL_H8.c
 hpclogin2(username) $ ls
 BNL_H8.c  BNL_H8.instr	_BNL_H8.c  _mccode-r.c	_mccode-r.h  _mccode_main.c  _mcstas-r.c  _mcstas-r.h
 
---> _BNL_H8.c works "the same" as BNL_H8.c, by inclusion of the other .c/.h snippets
+--> _BNL_H8.c works "the same" as BNL_H8.c, 
+-->  ...by inclusion of the other .c/.h snippets
 ```
 
-
+## Compile using pgcc, targeting GPU
 ```
 hpclogin2(username) $ pgcc -ta=tesla:cc70,managed,deepcopy -Minfo=accel -DUSE_PGI -DNOSIGNALS -DRNG_ALG=2 BNL_H8.c -o BNL_H8.out
 ```
