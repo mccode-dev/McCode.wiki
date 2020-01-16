@@ -3,7 +3,10 @@ We have access to several GPU-infrastructures:
 * GPU-queues at the [DTU HPC infrastructure](https://www.hpc.dtu.dk/?page_id=2129) (V100 cards and more). 
 * Interactive logins via 
 1) ssh login2.hpc.dtu.dk 
-2) voltash (2 x 16Gb V100) or sxm2sh (4 x 32Gb V100). 
+2) To access the 2 x 16Gb V100 nodes 
+```voltash```
+3) To access the 4 x 32Gb V100 nodes 
+```sxm2sh```
 * As the interactive nodes are shared, please use nvidia-smi to check for vacant cards use and e.g. below export command to use the 3rd card.
 ```
 export CUDA_VISIBLE_DEVICES=3
