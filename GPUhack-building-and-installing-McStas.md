@@ -1,4 +1,4 @@
-Build a McStas 3.0-dev from your local checkout
+Build a McStas 3.0-dev from your local checkout (could also be done similarly on your own machine)
 ```
 hpclogin2(username) $ cd McCode
 hpclogin2(username) $ ./build_loc_3.0_tree 
