@@ -1,6 +1,14 @@
 # Computing infrastructure:
 We have access to several GPU-infrastructures:
-* GPU-queues at the [DTU HPC infrastructure](https://www.hpc.dtu.dk/?page_id=2129) (V100 cards and more). Interactive logins via 1) ssh login2.hpc.dtu.dk 2) voltash or sxm2sh. Further guidance available [https://www.hpc.dtu.dk/?page_id=2759](here.)
+* GPU-queues at the [DTU HPC infrastructure](https://www.hpc.dtu.dk/?page_id=2129) (V100 cards and more). 
+* Interactive logins via 
+1) ssh login2.hpc.dtu.dk 
+2) voltash (2 x 16Gb V100) or sxm2sh (4 x 32Gb V100). 
+* As the interactive nodes are shared, please use nvidia-smi to check for vacant cards use and e.g. below export command to use the 3rd card.
+```
+export CUDA_VISIBLE_DEVICES=3
+```
+further guidance available [https://www.hpc.dtu.dk/?page_id=2759](here.)
 * Local fysik.dtu.dk resource "hypatia" (8 x GeForce GTX 1080s)
 * a Local DELL laptop (Quadro T2000)
 
