@@ -13,6 +13,7 @@
 * [[UI test checklist]]
 * [[How to use Eclipse with PyDev]]
 * [[Debugging the c-code]]
+* [[Variables and Scopes]]
 
 ## For users & comp developers
 * [[McStas tutorial: simplified SANS instrument]]
