@@ -432,7 +432,7 @@ finally:
 PGC/x86-64 Linux 19.4-0: compilation completed with warnings
 ```
 
-[[GPUhack example run]]
+## Next topic: [[GPUhack example run]]
 
 ## (Optional compile using mpicc, targeting CPU)
 Please compile and run such binaries via e.g. the generic interactive nodes, accessible via 
