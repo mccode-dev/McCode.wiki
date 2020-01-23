@@ -436,5 +436,5 @@ PGC/x86-64 Linux 19.4-0: compilation completed with warnings
 
 ## (Optional compile using mpicc, targeting CPU)
 ```
-hpclogin2(username) $ mpicc -DUSE_MPI -lmpi -DRNG_ALG=2 BNL_H8.c -o BNL_H8_mpi.out
+hpclogin2(username) $ mpicc -DUSE_MPI -lmpi -lm -DRNG_ALG=2 BNL_H8.c -o BNL_H8_mpi.out
 ```
