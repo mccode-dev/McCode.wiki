@@ -22,7 +22,7 @@ BNL_H8.c  BNL_H8.instr	_BNL_H8.c  _mccode-r.c	_mccode-r.h  _mccode_main.c  _mcst
 
 ## Compile using pgcc, targeting GPU
 ```
-hpclogin2(username) $ pgcc -ta=tesla,managed,deepcopy -Minfo=accel -DUSE_PGI -DNOSIGNALS -DRNG_ALG=2 BNL_H8.c -o BNL_H8.out
+hpclogin2(username) $ pgcc -ta=tesla,managed,deepcopy -Minfo=accel -DUSE_PGI -DNOSIGNALS -DRNG_ALG=2 BNL_H8.c -o BNL_H8_gpu.out
 ```
 
 Meaning of the various switches:
@@ -433,3 +433,8 @@ PGC/x86-64 Linux 19.4-0: compilation completed with warnings
 ```
 
 [[GPUhack example run]]
+
+## (Optional compile using mpicc, targeting CPU)
+```
+hpclogin2(username) $ mpicc -DUSE_MPI -lmpi -DRNG_ALG=2 BNL_H8.c -o BNL_H8_mpi.out
+```
