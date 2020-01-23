@@ -74,7 +74,7 @@ Finally [BNL_H8: my_dir3]. Time: 431400 [h]
 Importing [===============================================================100%]
 Saved report file to "/zhome/68/5/1000184454/test/report1.qdrep"
 ```
-* Graphic sample: ![](http://gpuhack.mccode.org/BNL_H8_profile/Profile.png)
+* Graphic sample: [![](http://gpuhack.mccode.org/BNL_H8_profile/Profile.png)](http://gpuhack.mccode.org/BNL_H8_profile/Profile.png)
 
 * Sample file [available here](http://gpuhack.mccode.org/BNL_H8_profile/report1.qdrep)
 * Looking at the report data is easiest by installing [NVIDIA's NSIGHT SYSTEMS](https://www.developer.nvidia.com/nsight-systems) to your own machine and scp back the file... (Peter has [downloaded the current version for the different OS'es](http://gpuhack.mccode.org/NSYS/).)
