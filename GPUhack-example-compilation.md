@@ -2,7 +2,7 @@
 
 ## Generate the code
 ```
-hpclogin2(username) $ cp $MCSTAS/examples/BNL_H8.instr
+hpclogin2(username) $ cp $MCSTAS/examples/BNL_H8.instr .
 hpclogin2(username) $ mcstas BNL_H8.instr
 Warning: 'V_sample' is an obsolete component (not maintained).
 CFLAGS=
