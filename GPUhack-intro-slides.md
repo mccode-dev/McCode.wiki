@@ -2,8 +2,8 @@
 [http://gpuhack.mccode.org/GPU-port-how.pdf](http://gpuhack.mccode.org/GPU-port-how.pdf)
 
 ## Links to the example instr files from the PDF:
-[http://gpuhack.mccode.org/example_v25.instr](http://gpuhack.mccode.org/example_v25.instr)
-[http://gpuhack.mccode.org/example_v30.instr](http://gpuhack.mccode.org/example_v30.instr)
+* [http://gpuhack.mccode.org/example_v25.instr](http://gpuhack.mccode.org/example_v25.instr)
+* [http://gpuhack.mccode.org/example_v30.instr](http://gpuhack.mccode.org/example_v30.instr)
 
 ## Suggested "rules of engagement"
 * Anyone works on what they feel like working on. Preferably define an issue and place it on the [GPUhack board](https://github.com/McStasMcXtrace/McCode/projects/11)
