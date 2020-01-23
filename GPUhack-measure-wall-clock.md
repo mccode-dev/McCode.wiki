@@ -26,4 +26,4 @@ user	0m0.552s
 sys	0m0.587s
 ```
 
-[[GPUhack get profile data]]
+## Next topic: [[GPUhack get profile data]]
