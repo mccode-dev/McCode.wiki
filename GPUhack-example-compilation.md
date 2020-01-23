@@ -435,7 +435,10 @@ PGC/x86-64 Linux 19.4-0: compilation completed with warnings
 [[GPUhack example run]]
 
 ## (Optional compile using mpicc, targeting CPU)
+Please compile and run such binaries via e.g. the generic interactive nodes, accessible via 
 ```
+linuxsh
+``````
 hpclogin2(username) $ mpicc -DUSE_MPI -lmpi -lm -DRNG_ALG=2 BNL_H8.c -o BNL_H8_mpi.out
 ```
 Please run such binaries via e.g. the generic interactive nodes, accessible via 
