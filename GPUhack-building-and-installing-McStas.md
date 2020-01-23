@@ -33,3 +33,5 @@ mcsplit.py  mcstas  mcstas_errmsg  postinst  ssw2mcpl
 ```
 
 A newly-developed test script is this located in McCode/tools/Python/mctest/ - this is what builds http://new-nightly.mccode.org
+
+## Next topic: [[GPUhack example compilation]]
