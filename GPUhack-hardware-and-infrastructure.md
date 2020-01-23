@@ -12,3 +12,5 @@ export CUDA_VISIBLE_DEVICES=3``` to use the 4th card.
 * a Local DELL laptop (Quadro T2000)
 
 Login information to the above will be handed out on the first day
+
+## Next topic: [[GPUhack dev ops]]
