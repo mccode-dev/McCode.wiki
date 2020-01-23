@@ -26,4 +26,4 @@ Detector: He3H_I=1.0102e-09 He3H_ERR=2.04559e-11 He3H_N=2679 "He3.psd"
 Finally [BNL_H8: my_dir]. Time: 431400 [h] 
 ```
 
-[[GPUhack measure wall clock]]
+## Next topic: [[GPUhack measure wall clock]]
