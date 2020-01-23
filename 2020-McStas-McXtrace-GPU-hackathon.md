@@ -5,6 +5,7 @@
 ![PNG image with annotated location](http://www.mcstas.org/map-lyngby-campus-annotated.png)
 * PDF http://www.mcstas.org/map-lyngby-campus.pdf - look for building 310
 
+### [[GPUhack intro-slides]]
 ### [[GPUhack useful software to install to local machine]]
 ### [[GPUhack hardware and infrastructure]]
 ### [[GPUhack dev-ops]]
