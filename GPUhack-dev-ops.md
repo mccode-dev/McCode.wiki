@@ -15,3 +15,5 @@ export PATH=$HOME/pgi/linux86-64/19.4/bin/:$PATH
 export PATH=$HOME/nsight-systems/bin:$PATH
 ```
 (log out and log back in or source .bashrc for the remaining setup.)
+
+## Next topic: [[GPUhack building and installing McStas]]
