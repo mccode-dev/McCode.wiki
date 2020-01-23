@@ -5,6 +5,9 @@
 * [http://gpuhack.mccode.org/example_v25.instr](http://gpuhack.mccode.org/example_v25.instr)
 * [http://gpuhack.mccode.org/example_v30.instr](http://gpuhack.mccode.org/example_v30.instr)
 
+## Overview of variables and scopes
+Check out [[Variables and Scopes]]
+
 ## Suggested "rules of engagement"
 * Anyone works on what they feel like working on. Preferably define an issue and place it on the [GPUhack board](https://github.com/McStasMcXtrace/McCode/projects/11)
 * Daily "scrums" at 10:00 and 15:00?
