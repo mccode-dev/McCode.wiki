@@ -23,7 +23,7 @@
     * Windows: At this point **unsupported** since the ```managed``` memory mode is not available for this platform. (Very simple instruments without monitors **may work**, at this point untested)
     * macOS: **Only CPU-thread parallelisation** is supported, since NVIDIA Cards at this point are unsupported on recent macOS versions. Parallelises similarly to MPI, but slightly slower.
     * Linux: Full acceleration support.
-    * Install the compiler and put it on your system ```PATH```. Install Nvidia drivers for your card.
+    * Install the compiler and put it on your system ```PATH```. Install and configure Nvidia drivers for your card.
 4. Tool support
     * On Linux and macOS mcrun is preconfigured so that ```mcrun -c --openacc``` compiles with:
     * Linux:  ```pgcc -ta:tesla,managed,deepcopy -DOPENACC```
