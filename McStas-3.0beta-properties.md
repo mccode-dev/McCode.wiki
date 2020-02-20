@@ -1,10 +1,10 @@
-1. New code-generation scheme based on functions instead of #defines, which brings
+****1. New code-generation scheme based on functions instead of #defines, which brings
     * Much improved compilation-times, the code is better suited for modern compilers
     * The neutron ```_particle``` is now represented by a struct
     * The component types and instances are also represented by structs
     * In the generic ```TRACE``` function of a given component type, the ```_comp``` var is short-hand for "whatever the component instance is"
     * New instrument section of ```USERVARS %{ double example_flag; %}``` which enriches the ```_particle``` struct
-    * In component ```DECLARE``` blocks, assignments ** can no longer be done **. Variables in this scope are automatically so-called "```OUTPUT PARAMETERS```" (we may deprecate that keyword completely for the official  McStas 3.0 release
+    * In component ```DECLARE``` blocks, assignments **can no longer be done**. Variables in this scope are automatically so-called "```OUTPUT PARAMETERS```" (we may deprecate that keyword completely for the official  McStas 3.0 release
     * Components no longer support ```DEFINITION PARAMETERS```, instead the ```SETTING PARAMETERS``` must be used, which now includes a ```vector``` and ```string``` type supplementing the (default) ```double/MCNUM``` and ```int``` types.
     * New macros have been added for 
         * ```INSTRUMENT_GETPAR```
