@@ -10,7 +10,7 @@
         * ```INSTRUMENT_GETPAR```
         * ```MC_GETPAR3```
         * FIXME: document these fully
-    * Further, the new cogen implements support for point 2 below.
+    * Further, the new cogen implements support for Nvidia GPU's, for details see point 2 below.
     * Status on CPU (20200220) is that [134 out of 176 instruments](http://new-nightly.mccode.org/2020-02-20/stats.txt) from the mcstas-3.0 branch compile for CPU - and most run as expected.
 2. Limited support for OpenACC acceleration on NVIDIA GPU's
     * ```#pragma``` driven, inserted by the code-generation, but also implemented in (many, not all) libs and comps
