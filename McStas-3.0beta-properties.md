@@ -1,4 +1,4 @@
-****1. New code-generation scheme based on functions instead of #defines, which brings
+1. New code-generation scheme based on functions instead of #defines, which brings
     * Much improved compilation-times, the code is better suited for modern compilers
     * The neutron ```_particle``` is now represented by a struct
     * The component types and instances are also represented by structs
