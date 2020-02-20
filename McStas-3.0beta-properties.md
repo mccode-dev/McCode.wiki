@@ -16,3 +16,5 @@
     * ```#pragma``` driven, inserted by the code-generation, but also implemented in (many, not all) libs and comps
     * Status on GPU (20200220) is that [91 out of 176 instruments](http://new-nightly.mccode.org/2020-02-20/stats.txt) from the mcstas-3.0 branch compile for GPU. These 91 instruments include in total 73 out of 213 components. Out of the functional instruments, around 45 produce meaningful data at this point.
     * Speedups measured using top-notch [NVIDIA V100 datacenter cards](https://www.nvidia.com/en-us/data-center/v100/) are in the range of 10-600 with respect to a single-core CPU, see below figure which was generated for an "ideally" parallel instrument.
+
+![](http://tmp.mcstas.org/V100-speedups.png)
