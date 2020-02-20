@@ -20,8 +20,8 @@
 3. Platform support / compiler configuration
     * Required compiler: [PGI 19.4 or newer. Community edition works fine](https://www.pgroup.com/products/community.htm)
     * Required GPU hardware: [NVIDIA Tesla card](https://en.wikipedia.org/wiki/Nvidia_Tesla) + configured driver
-    * Windows: At this point *unsupported* since the ```managed``` memory mode is not available for this platform. (very simple instruments without monitors may work, at this point unsupported)
-    * macOS: Only CPU-thread parallelisation is supported, since NVIDIA Cards at this point are unsupported on recent macOS versions. Parallelises similarly to MPI, but slightly slower.
+    * Windows: At this point **unsupported** since the ```managed``` memory mode is not available for this platform. (Very simple instruments without monitors **may work**, at this point untested)
+    * macOS: **Only CPU-thread parallelisation** is supported, since NVIDIA Cards at this point are unsupported on recent macOS versions. Parallelises similarly to MPI, but slightly slower.
     * Linux: Full acceleration support.
     * Install the compiler and put it on your system ```PATH```. Install Nvidia drivers for your card.
 4. Tool support
