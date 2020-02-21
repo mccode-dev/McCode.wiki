@@ -1,3 +1,5 @@
+This page gives a status of the McStas 3.0beta **technology preview** to be released end of February 2020:
+
 1. **New code-generation scheme** based on functions instead of #defines, which brings
     * Much improved compilation-times, the code is better suited for modern compilers
     * The neutron ```_particle``` is now represented by a struct
@@ -32,3 +34,6 @@
     * macOS:  ```pgcc -ta:multicore -DOPENACC``` 
     * For both of the above, adding ```-Minfo:accel``` will output verbose information on parallelisation
     * In mcgui, the mcrun --openacc configuration can be selected via the preferences
+5. **Known limitations**
+    * As mentioned above, not all components/instruments are ported to the GPU technology yet
+    * We have not fully decided if our newly implemented random number algorithm is sufficiently robust/stable.
