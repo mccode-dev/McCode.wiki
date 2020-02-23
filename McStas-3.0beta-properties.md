@@ -34,6 +34,8 @@ This page gives a status of the McStas 3.0beta **technology preview** to be rele
     * macOS:  ```pgcc -ta:multicore -DOPENACC``` 
     * For both of the above, adding ```-Minfo:accel``` will output verbose information on parallelisation
     * In mcgui, the mcrun --openacc configuration can be selected via the preferences
-5. **Known limitations**
+5. **Interoperability with McStas 2.6**
+    * Rudimentary support for MCPL event interchange has been added through a set of MCPL_input_GPU and MCPL_output_GPU components. 
+6. **Known limitations**
     * As mentioned above, not all components/instruments are ported to the GPU technology yet
     * We have not fully decided if our newly implemented random number algorithm is sufficiently robust/stable.
