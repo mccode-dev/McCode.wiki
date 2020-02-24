@@ -40,3 +40,4 @@ This page gives a status of the McStas 3.0beta **technology preview** to be rele
     * As mentioned above, not all components/instruments are ported to the GPU technology yet
     * We have not fully decided if our newly implemented random number algorithm is sufficiently robust/stable.
     * Monitor_nD user vars can not currently access the neutron ```USERVARS```, but a solution is in the pipe.
+    * Not all features of all components correspond to those from McStas 2.6, partly because not all modifications have been ported from the 2.6 tree to the 3.0 tree.
