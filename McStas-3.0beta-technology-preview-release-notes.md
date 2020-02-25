@@ -17,13 +17,13 @@ This page gives a status of the McStas 3.0beta **technology preview** to be rele
         * FIXME: document these fully
     * Further, the new cogen implements support for [Nvidia GPU's](https://www.nvidia.com), for details see point 2 below.
     * Status on CPU (20200220) is that [134 out of 176 instruments](http://new-nightly.mccode.org/2020-02-20/stats.txt) from the mcstas-3.0 branch compile for CPU - and most run as expected.
-2. **Limited, experimental support for OpenACC acceleration on NVIDIA GPU's**
+2. **Limited, experimental support for [OpenACC](https://www.openacc.org) acceleration on NVIDIA GPU's**
     * ```#pragma``` driven, inserted by the code-generation, but also implemented in (many, not all) libs and comps
     * Status on GPU (20200220) is that [91 out of 176 instruments](http://new-nightly.mccode.org/2020-02-20/stats.txt) from the mcstas-3.0 branch compile for GPU. These 91 instruments include in total 73 out of 213 components. Out of the functional instruments, around 45 produce meaningful data at this point.
     * Speedups measured using top-notch [NVIDIA V100 datacenter cards](https://www.nvidia.com/en-us/data-center/v100/) are in the range of 10-600 with respect to a single-core CPU, see below figure which was generated for an "ideally" parallel instrument. Consult e.g. the [graphical output page for the February 20th test run](http://new-nightly.mccode.org/2020-02-20/2020-02-20_output.html).
 ![](http://tmp.mcstas.org/V100-speedups.png)
 3. **Platform support / compiler configuration**
-    * Required compiler for GPU/[OpenACC](https://www.openacc.org): [PGI 19.4 or newer. Community edition works fine](https://www.pgroup.com/products/community.htm)
+    * Required compiler for GPU/OpenACC: [PGI 19.4 or newer. Community edition works fine](https://www.pgroup.com/products/community.htm)
     * Required GPU hardware: [NVIDIA Tesla card](https://en.wikipedia.org/wiki/Nvidia_Tesla) + configured driver
     * Windows: At this point **unsupported** for GPU/OpenACC since the ```managed``` memory mode is not available for this platform. (Very simple instruments without monitors **may work**, at this point untested). The multi-threading should work with ```pgcc -ta:multicore -DOPENACC```.
     * macOS: **Only CPU-thread parallelisation** is supported, since NVIDIA Cards at this point are unsupported on recent macOS versions. Parallelises similarly to MPI, but slightly slower.
