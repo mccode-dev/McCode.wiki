@@ -41,4 +41,6 @@ This page gives a status of the McStas 3.0beta **technology preview** to be rele
     * We have not fully decided if our newly implemented random number algorithm is sufficiently robust/stable.
     * Monitor_nD user vars can not currently access the neutron ```USERVARS```, but a solution is in the pipe.
     * Not all features of all components correspond to those from McStas 2.6, partly because not all modifications have been ported from the 2.6 tree to the 3.0 tree.
-    * Especially the sample components may create GPU-side segmentation faults etc. with big datasets / large statistic, this is a targeted area of development before the actual release of 3.0. :-)
+    * Especially the sample components may 
+        * Create GPU-side segmentation faults etc. with big datasets / large statistic, this is a targeted area of development before the actual release of 3.0. :-)
+        * Give simulation results that are systematically 'off' with respect to CPU results.
