@@ -4,7 +4,7 @@
 * [[How McStas/McXtrace works overview]]
 * [[Known issues and FAQ's]]
 * [[Access to the code tree]]
-* [[McStas 3.0beta properties]]
+* [[McStas 3.0beta technology preview release-notes]]
 
 ## Developer guides
 * [[Developer literature]]
