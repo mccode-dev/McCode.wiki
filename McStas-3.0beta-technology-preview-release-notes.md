@@ -13,8 +13,7 @@ This page gives a status of the McStas 3.0beta **technology preview** to be rele
 - As this is NOT a production release, we will only offer installation packages in
    the form of "manually installable" packages, see http://download.mcstas.org/mcstas-3.0beta/
 - Installing mcstas-3.0beta on Unix-oriented systems may replace your "system default McStas". If this was not intended, please run e.g.
-    1. ```mcstas-2.6-environment```
-    2. and within that shell ```sudo -s postinst set_mccode_default``` to get v2.6 back as default.
+    * ```sudo /usr/share/mcstas/2.6/bin/postinst set_mccode_default``` to get v2.6 back as default.
 
 1. **New code-generation scheme** based on functions instead of #defines, which brings
     * Much improved compilation-times, the code is better suited for modern compilers
