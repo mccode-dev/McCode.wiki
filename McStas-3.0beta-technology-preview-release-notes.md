@@ -1,4 +1,4 @@
-![McStas and McXtrace logos](http://www.mccode.org/joint-logo.png)
+![McStas and McXtrace logos](http://www.mccode.org/joint-logo.png)<img src="https://upload.wikimedia.org/wikipedia/en/6/6d/Nvidia_image_logo.svg" width=100>
 
 This page gives a status of the McStas 3.0beta **technology preview** to be released end of February 2020. The beta is very much result of a [concerted effort done end of January 2020](2020-McStas-McXtrace-GPU-hackathon) by the [whole McStas-McXtrace team](McStas-McXtrace-team) and observers from [RAMP](https://ramp-mcr.readthedocs.io/en/latest/).
 
