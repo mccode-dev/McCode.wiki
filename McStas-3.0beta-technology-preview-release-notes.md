@@ -1,4 +1,4 @@
-This page gives a status of the McStas 3.0beta **technology preview** to be released end of February 2020. The beta is very much result of a [concerted effort done end of January 2020](2020-McStas-McXtrace-GPU-hackathon) by the whole McStas-McXtrace team and observers from [RAMP](https://ramp-mcr.readthedocs.io/en/latest/).
+This page gives a status of the McStas 3.0beta **technology preview** to be released end of February 2020. The beta is very much result of a [concerted effort done end of January 2020](2020-McStas-McXtrace-GPU-hackathon) by the [whole McStas-McXtrace team](McStas-McXtrace-team] and observers from [RAMP](https://ramp-mcr.readthedocs.io/en/latest/).
 
 1. **New code-generation scheme** based on functions instead of #defines, which brings
     * Much improved compilation-times, the code is better suited for modern compilers
