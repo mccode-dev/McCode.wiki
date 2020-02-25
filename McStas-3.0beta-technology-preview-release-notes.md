@@ -3,6 +3,16 @@
 
 This page gives a status of the McStas 3.0beta **technology preview** to be released end of February 2020. The beta is very much result of a [concerted effort done end of January 2020](2020-McStas-McXtrace-GPU-hackathon) by the [whole McStas-McXtrace team](McStas-McXtrace-team) and observers from [RAMP](https://ramp-mcr.readthedocs.io/en/latest/).
 
+Thanks:
+- Thanks to all members of the joint McStas-McXtrace team, you guys ROCK!
+- Thanks to Guido Juckeland (HZDR,DE) and Sebastian Alfthan (CSC,FI) who were
+  behind the GPU Hackathons we participated in
+- Thanks to our NVIDIA mentors Vishal Metha, Christian Hundt and Alexey Romanenko
+
+Installation:
+- As this is NOT a production release, we will only offer installation packages in
+   the form of "manually installable" packages, see http://download.mcstas.org/mcstas-3.0beta/
+
 1. **New code-generation scheme** based on functions instead of #defines, which brings
     * Much improved compilation-times, the code is better suited for modern compilers
     * In most cases a speed-up of order 20% 
