@@ -17,8 +17,9 @@ This page gives a status of the McStas 3.0beta **technology preview** to be rele
 
 
 **Bugfixes etc:**
-- Unfortunately, a last-minute change to the PowderN component before mcstas-3.0beta was built introduced an error in which makes it produces 0 scattered intensity. Further bugfixes to this component are expected since the component produces scattering but has certain edge-case issues on GPU, especially at high ncount rates.
 - As we move along with the development, you man find patched versions of components in the ```Updates folder``` found next to the distribution binaries at http://download.mcstas.org/mcstas-3.0beta/
+- Unfortunately, a last-minute change to the PowderN component before mcstas-3.0beta was built introduced an error in which makes it produces 0 scattered intensity. Please find an improved version in http://download.mcstas.org/mcstas-3.0beta/Updates . Further bugfixes to this component are expected since the component produces scattering but has certain edge-case issues on GPU, especially at high ncount rates.
+
 
 1. **New code-generation scheme** based on functions instead of #defines, which brings
     * Much improved compilation-times, the code is better suited for modern compilers
