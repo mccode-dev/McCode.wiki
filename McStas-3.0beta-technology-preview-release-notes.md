@@ -15,6 +15,11 @@ This page gives a status of the McStas 3.0beta **technology preview** to be rele
 - Installing mcstas-3.0beta on Unix-oriented systems may replace your "system default McStas". If this was not intended, please run e.g.
     * ```sudo /usr/share/mcstas/2.6/bin/postinst set_mccode_default``` to get v2.6 back as default.
 
+
+**Bugfixes etc:**
+- Unfortunately, a last-minute change to the PowderN component before mcstas-3.0beta was built introduced an error in which makes it produces 0 scattered intensity. Further bugfixes to this component are expected since the component produces scattering but has certain edge-case issues on GPU, especially at high ncount rates.
+- As we move along with the development, you man find patched versions of components in the ```Updates folder``` found next to the distribution binaries at http://download.mcstas.org/mcstas-3.0beta/
+
 1. **New code-generation scheme** based on functions instead of #defines, which brings
     * Much improved compilation-times, the code is better suited for modern compilers
     * In most cases a speed-up of order 20% on CPU
