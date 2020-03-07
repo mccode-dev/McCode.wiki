@@ -66,3 +66,4 @@ This page gives a status of the McStas 3.0beta **technology preview** to be rele
     * Especially the sample components may 
         * Create GPU-side segmentation faults etc. with big datasets / large statistic, this is a targeted area of development before the actual release of 3.0. :-)
         * Give simulation results that are systematically 'off' with respect to CPU results.
+    * mcdisplay-oriented ```--trace``` mode is NOT supported on GPU as this requires use of the file-descriptor ```stdout``` which is not accessible on the GPU. Recompile and run on CPU in this case.
