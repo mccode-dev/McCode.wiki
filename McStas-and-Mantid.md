@@ -387,6 +387,21 @@ $ apt-cache search libnexus
 $ sudo apt-get install libnexus0v5 libnexus0-dev
 ```
 
+#### Ubuntu 20.04 LTS
+NeXus can be installed from the command line. (NeXus for other Linux distributions are installed in a similar manner.)  
+
+1. Search for NeXus
+```{r, engine='bash', count_lines}
+$ apt-cache search libnexus
+```
+2. Install NeXus
+```{r, engine='bash', count_lines}
+$ apt-get install libnexus1 libnexus-dev
+```
+3. Use mcrun --format=NeXus and compile with 
+```
+CFLAGS=-g -O2 -lm -DUSE_NEXUS -l NeXus -I/usr/include/nexus
+```
 Optionally you may download the NeXus source code (https://github.com/nexusformat/code) and compile the library locally.
 
 
