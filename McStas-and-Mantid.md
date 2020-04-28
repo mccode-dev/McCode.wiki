@@ -398,9 +398,9 @@ $ apt-cache search libnexus
 ```{r, engine='bash', count_lines}
 $ apt-get install libnexus1 libnexus-dev
 ```
-3. Use mcrun --format=NeXus and compile with 
+3. To generate Mantid-oriented output from McStas, use mcrun --format=NeXus and compile with 
 ```
-CFLAGS=-g -O2 -lm -DUSE_NEXUS -l NeXus -I/usr/include/nexus
+CFLAGS="-g -O2 -lm -DUSE_NEXUS -l NeXus -I/usr/include/nexus"
 ```
 Optionally you may download the NeXus source code (https://github.com/nexusformat/code) and compile the library locally.
 
