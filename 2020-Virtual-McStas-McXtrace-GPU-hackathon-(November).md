@@ -1,9 +1,5 @@
 # Practical information:
-* Takes place January 27th-31st 2020 at DTU in Kongens Lyngby, Denmark
-* Location: Building 310 module 062, DTU. See below map for further details.
-
-![PNG image with annotated location](http://www.mcstas.org/map-lyngby-campus-annotated.png)
-* PDF http://www.mcstas.org/map-lyngby-campus.pdf - look for building 310
+* Takes place November 16th-20th 2020 
 
 * ### [[GPUhack intro]]
 * ### [[GPUhack useful software to install to local machine]]
