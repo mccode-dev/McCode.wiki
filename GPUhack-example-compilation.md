@@ -22,18 +22,15 @@ BNL_H8.c  BNL_H8.instr	_BNL_H8.c  _mccode-r.c	_mccode-r.h  _mccode_main.c  _mcst
 
 ## Compile using pgcc, targeting GPU
 ```
-hpclogin2(username) $ pgcc -ta=tesla,managed,deepcopy -Minfo=accel -DUSE_PGI -DNOSIGNALS -DRNG_ALG=2 BNL_H8.c -o BNL_H8_gpu.out
+hpclogin2(username) $ pgcc -ta=tesla,managed -Minfo=accel -DOPENACC BNL_H8.c -o BNL_H8_gpu.out
 ```
 
 Meaning of the various switches:
 * -ta=tesla - make the target architecture "tesla" i.e. graphic card. multicore also available for CPU use
 * cc70: "Compute capability 7.0" - needs not be set explicitly
 * managed: Make memory "CUDA managed memory" - we should try to eliminate this requirement
-* deepcopy: Attempt to copy structures with content - not currently sure this has any effect
 * -Minfo=accel: Give extra information on acceleration achieved
-* -DUSE_PGI: Use the special McStas defines to enable support for PGI compiler / GPU
-* -DNOSIGNAL: Suppress use of "signals", believe this is indeed implicit if USE_PGI
-* -DRNG_ALG=2: Use the new KISS rng
+* -DOPENACC: Use the special McStas defines to enable support for PGI compiler / GPU
 
 
 ## Output is (currently - 20200113)
