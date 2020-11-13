@@ -1,5 +1,12 @@
 # Compile an instrument for GPU execution
 
+Note bene: 
+Since the below instructions were written, compilation is also achievable via
+```
+mcrun -c --openacc
+```
+- but the rest of the page is relevant for debugging purposes.
+
 ## Generate the code
 ```
 hpclogin2(username) $ cp $MCSTAS/examples/BNL_H8.instr .
