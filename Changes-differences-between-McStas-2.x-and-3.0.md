@@ -4,6 +4,8 @@ The purpose of this page to is to serve as user documentation for users making t
 Most changes are to the back-end code-generator and will not be visible to users apart from obvious benefits like being able to use the power of GPUs for simulations.
 
 ## Installation
+Our install docs are now available on the McCode GitHub page at https://github.com/McStasMcXtrace/McCode/tree/master/INSTALL-McStas
+
 To install a full McStas 3.0 suite please install packages suffixed with ng (for next generation), e.g. mcstas-suite-python-ng. This to allow firendly coexistence with the 2.7 releases. and not force an automatic update on users.This is important since some changes in 3.0 break backwards compatibility - in particular for user who have written components themselves.
 
 GPU acceleration is provided on the basis of the OpenACC programming paradigm. Thus, to take advantage of this feature users are required to install the NVIDIA c-compiler (available at https://developer.nvidia.com/hpc-sdk). It also implies that, at present, GPU-acceleration is only available on Linux systems.
@@ -35,18 +37,18 @@ DECLARE %{
 ```
 is _not_.
 
-- USERVARS. This is a new concept to address some issues arising from the new massively parallel threading model required for GPU acceleration. A USERVAR is a variable that is attached to the particle being traced through the instrument, and hence is allowed to change its value along the particle trace. This is in direct opposition to DECLARE variables which cannot. As an important example use is user variables in combination with Monitor_nD-instances. Variables (not predefined) to be monitored by Monitor_nD _must_ be declared as USERVARS. Please also see below for the syntax.
+Variables declared in DECLARE should not be used as lvalues inside the TRACE section of either INSTRUMENT or COMPONENTs, i.e. assignments to such variables should be restricted to INITIALIZE and SAVE sections. If an assignment _is_ nevertheless present in TRACE the code will likely crash or yield unpredictable results when used in conjunction with GOU-acceleration.
+
+- USERVARS. This is a new concept to address some issues arising from the new massively parallel threading model required for GPU acceleration. A USERVAR is a variable that is attached to the particle being traced through the instrument, and hence is allowed to change its value along the particle trace. This is in direct opposition to DECLARE variables which should not. As an important example use is user variables in combination with Monitor_nD-instances. Variables (not predefined) to be monitored by Monitor_nD _must_ be declared as USERVARS. Please also see below for the syntax.
 
 - DEFINITION PARAMETERS are no longer allowed. All component parameters must now be SETTING PARAMETERS. This allows the new code-generator to greatly cut the size of the code generated (in some extreme cases a factor of 5) greatly. To facilitate (most of) the uses of DEFINITION parametere we have enriched the grammar to include also `vector` and `string` types as SETTING PARMATERS. Like so:
 ```
 SETTING PARAMETERS(  a=0.1, MCNUM b=1,.2 double c=3.4, int d=5, string e="hello", vector f={6,7.8} )
 ```
 
+- A few new macros have been added:
+ - `INSTRUMENT_GETPAR("thing")` which will extract the values of the instrument parameter. Note that the parameter name should be given as a string, i.e. quoted.
 - 
- 
-
-- 
-
  
 
 
