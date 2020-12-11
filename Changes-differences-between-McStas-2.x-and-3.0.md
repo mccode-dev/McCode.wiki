@@ -17,7 +17,7 @@ Caveat emptor: Although a lot of care and effort has gone into proofing McStas 3
 
 ## Changes to the McStas grammar and syntax
 - OUTPUT PARAMETERS have been superceded by the new understanding of DECLAREd variables (see below), and are now uneccessary. Hence any OUTPUT PARAMETERS(...)  line is now ignored, and has been removed from library components.
-- DECLARE variables have a slightly more strict synytax than what is allowed by the c-standard. Each decalration has to be on its own line. Here's what we mean:
+- DECLARE variables have a slightly more strict syntax than what is allowed by the c-standard. Each decalration has to be on its own line. Here's what we mean:
 ```
 DECLARE %{
   double myvar1;
@@ -36,6 +36,14 @@ DECLARE %{
 is _not_.
 
 - USERVARS. This is a new concept to address some issues arising from the new massively parallel threading model required for GPU acceleration. A USERVAR is a variable that is attached to the particle being traced through the instrument, and hence is allowed to change its value along the particle trace. This is in direct opposition to DECLARE variables which cannot. As an important example use is user variables in combination with Monitor_nD-instances. Variables (not predefined) to be monitored by Monitor_nD _must_ be declared as USERVARS. Please also see below for the syntax.
+
+- DEFINITION PARAMETERS are no longer allowed. All component parameters must now be SETTING PARAMETERS. This allows the new code-generator to greatly cut the size of the code generated (in some extreme cases a factor of 5) greatly. To facilitate (most of) the uses of DEFINITION parametere we have enriched the grammar to include also `vector` and `string` types as SETTING PARMATERS. Like so:
+```
+SETTING PARAMETERS(  a=0.1, MCNUM b=1,.2 double c=3.4, int d=5, string e="hello", vector f={6,7.8} )
+```
+
+- 
+ 
 
 - 
 
