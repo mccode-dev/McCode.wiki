@@ -46,10 +46,26 @@ Variables declared in DECLARE should not be used as lvalues inside the TRACE sec
 SETTING PARAMETERS(  a=0.1, MCNUM b=1,.2 double c=3.4, int d=5, string e="hello", vector f={6,7.8} )
 ```
 
-- A few new macros have been added:
- - `INSTRUMENT_GETPAR("thing")` which will extract the values of the instrument parameter. Note that the parameter name should be given as a string, i.e. quoted.
-- 
- 
+- A few new macros  and functions have been added:
+-- `INSTRUMENT_GETPAR("thing")` which will extract the values of the instrument parameter. Note that the parameter name should be given as a string, i.e. quoted.
+-- `COMP_GETPAR("")` Akin to the MC_GETPAR macro available for Mcstas 1.x/2.x
+-- `MC_GETPAR3()
+-- 'particle_get_var(_particle p, const char name, int *return)` Function to extract the value of a particle state parameter (such as `x`, ´vx´, or ´p´) or USERVARS at the time of the function call. Note that the parameter name should be supplied as a string.   
+
+- NOACC and CPU COMPONENT keywords, signalling that a component is not thread safe and will not run on GPUs. NOACC is used inside COMPONENT code, whereas CPU COMPONENT is used in .instr-files. For instance, a non-GPU component might have the following header
+```
+DEFINE COMPONENT foo
+SETTING PARAMETERS( a=0, b=1, string c="d")
+NOACC
+```
+If an instrument which includes this component is compiled with OpenACC, this will trigger running McStas in FUNNELed mode (see below). The simulation up to the point of `foo` will be run GPU-side, after which foo will be traced for all remaining rays using CPU-side calculations. Should any components remain to be run, rays will be transferred back to the GPU-device(s) again and computed there until the end (or until another NOACC component is encountered.
+
+The same effect can be targeted from the .instr-file by prepending the component instance with CPU:
+```
+CPU COMPONENT psd0 = PSD_monitor( ... )
+AT(0,0,0) RELATIVE PREVIOUS
+```
+While PSD_monitor is ready for use on GPUs, in this case it will be forced to run CPU-side.
 
 
 Changes in McStas 3.0, December 15th, 2020
