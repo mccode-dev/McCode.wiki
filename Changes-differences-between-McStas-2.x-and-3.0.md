@@ -8,12 +8,38 @@ To install a full McStas 3.0 suite please install packages suffixed with ng (for
 
 GPU acceleration is provided on the basis of the OpenACC programming paradigm. Thus, to take advantage of this feature users are required to install the NVIDIA c-compiler (available at https://developer.nvidia.com/hpc-sdk). It also implies that, at present, GPU-acceleration is only available on Linux systems.
 
+Caveat emptor: Although a lot of care and effort has gone into proofing McStas 3.0, the changes to the code-generator are profound, and it is not unlikely that you will experience issues. As always, should you experience issue reach out to your friendly development team, and we  will try to help you as best we can. 
+
 ## New concepts in McStas 3.0
-###Funneled mode
 
-## Changes to the McStas grammar
-OUTPUT PARAMETERS  
 
+### Funneled mode
+
+## Changes to the McStas grammar and syntax
+- OUTPUT PARAMETERS have been superceded by the new understanding of DECLAREd variables (see below), and are now uneccessary. Hence any OUTPUT PARAMETERS(...)  line is now ignored, and has been removed from library components.
+- DECLARE variables have a slightly more strict synytax than what is allowed by the c-standard. Each decalration has to be on its own line. Here's what we mean:
+```
+DECLARE %{
+  double myvar1;
+  double myvar2;
+  int myint1;
+  int myint2;
+%}
+```
+is allowed, whereas 
+```
+DECLARE %{
+  double myvar1,myvar2;
+  int myint1,myint2;
+%}
+```
+is _not_.
+
+- USERVARS. This is a new concept to address some issues arising from the new massively parallel threading model required for GPU acceleration. A USERVAR is a variable that is attached to the particle being traced through the instrument, and hence is allowed to change its value along the particle trace. This is in direct opposition to DECLARE variables which cannot. As an important example use is user variables in combination with Monitor_nD-instances. Variables (not predefined) to be monitored by Monitor_nD _must_ be declared as USERVARS. Please also see below for the syntax.
+
+- 
+
+ 
 
 
 Changes in McStas 3.0, December 15th, 2020
