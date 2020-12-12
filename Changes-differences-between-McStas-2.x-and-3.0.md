@@ -1,4 +1,4 @@
-# Changes and differences between McStas 2.0 and 3.0
+# Changes and differences between the McStas 2.x series and 3.0
 The purpose of this page to is to serve as user documentation for users making the switch from McStas 2.x series to the 3.0 series.
 
 Most changes are to the back-end code-generator and will not be visible to users apart from obvious benefits like being able to use the power of GPUs for simulations.
@@ -6,7 +6,7 @@ Most changes are to the back-end code-generator and will not be visible to users
 ## Installation
 Our install docs are now available on the McCode GitHub page at https://github.com/McStasMcXtrace/McCode/tree/master/INSTALL-McStas
 
-To install a full McStas 3.0 suite please install packages suffixed with ng (for next generation), e.g. mcstas-suite-python-ng. This to allow firendly coexistence with the 2.7 releases. and not force an automatic update on users.This is important since some changes in 3.0 break backwards compatibility - in particular for user who have written components themselves.
+To install a full McStas 3.0 suite please install the "mcstas-suite-*-ng" packages suffixed with ng (for next generation), e.g. mcstas-suite-python-ng. This to allow firendly coexistence with the 2.x releases. and not force an automatic update on users.This is important since some changes in 3.0 break backwards compatibility - in particular for user who have written components themselves.
 
 GPU acceleration is provided on the basis of the OpenACC programming paradigm. Thus, to take advantage of this feature users are required to install the NVIDIA c-compiler (available at https://developer.nvidia.com/hpc-sdk). It also implies that, at present, GPU-acceleration is only available on Linux systems.
 
