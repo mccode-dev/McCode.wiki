@@ -67,6 +67,7 @@ AT(0,0,0) RELATIVE PREVIOUS
 ```
 While PSD_monitor is ready for use on GPUs, in this case it will be forced to run CPU-side.
 
+# Raw ChangeLOG as included in the McStas distribution
 
 Changes in McStas 3.0, December 15th, 2020
 
