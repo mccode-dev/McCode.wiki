@@ -4,7 +4,7 @@
 * [[How McStas/McXtrace works overview]]
 * [[Known issues and FAQ's]]
 * [[Access to the code tree]]
-* [[MChanges and differences between McStas 2.x and 3.0]]
+* [[Changes and differences between McStas 2.x and 3.0]]
 
 ## Developer guides
 * [[Developer literature]]
