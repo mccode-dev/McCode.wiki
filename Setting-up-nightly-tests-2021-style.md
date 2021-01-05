@@ -23,7 +23,7 @@
 * Finally, a set of ```browse.html``` files should be generated, matching each cell in the table, see ```McCode/test-utils/do_html.sh```
 
 
-# To run this for McXtrace
+# To run for McXtrace
 The procedure for setting up nightlies for McXtrace is somewhat more involved at present.
 * Build a 1.5 release tree (actually the python tools should be sufficient)
 * Copy in mctest.py as well as mccodelib/utils.py from either McStas or McXtrace 3.0 branch
