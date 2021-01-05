@@ -21,3 +21,12 @@
 * See e.g.```McCode/test-utils/do_plots.sh``` that launches a number of Matlab sessions via an IBM LSF cluster system
 * For each "configuration", a set of graphics should be generated via the script ```McCode/generate_testplots/generate_testplots.m```, an example run can be seen in ```McCode/test-batches/plots_cpu_MPI_KISS.scpt``` (content of both the "target" and "reference" column is generated for each such a call of generate_testplots
 * Finally, a set of ```browse.html``` files should be generated, matching each cell in the table, see ```McCode/test-utils/do_html.sh```
+
+
+# To run this for McXtrace
+The procedure for setting up nightlies for McXtrace is somewhat more involved at present.
+* Build a 1.5 release tree (actually the python tools should be sufficient)
+* Copy in mctest.py as well as mccodelib/utils.py from either McStas or McXtrace 3.0 branch
+* Edit and copy in mccodelib/mccode_config.py - This contains some default hardwires for McStas 2.6.1 which is used by mctest.py. Edit to point to your 1.5 tree
+* Build the tree you want to test (e.g. 1.6).
+* Edit a mccode_config_LABEL.py file in the 1.5 tree to your liking, then run mctest.py from there pointing it to the LABELLed config. This now catches that environment.
