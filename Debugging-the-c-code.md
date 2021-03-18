@@ -4,7 +4,7 @@ McCode uses #line pragmas in the generated code, in the attempt to jump between 
 A first advisable step is therefore to
 
 ```
-grep -v ^\# Instrument.c > Instrument_stripped.c
+grep -v ^\#line Instrument.c > Instrument_stripped.c
 ```
 
 ## Debugging tips
