@@ -19,7 +19,7 @@
 ## For users & comp developers
 * [[McStas tutorial: simplified SANS instrument]]
 * [[Writing Components]]
-* [[Single crystal - and generating its input]]
+* [[Generating input-files for Single_crystal and PowderN]]
 * [[Generate Vitess modules via mcstas2vitess]]
 
 ## Interlinks with other software
