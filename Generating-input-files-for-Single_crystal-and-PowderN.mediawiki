@@ -1,14 +1,14 @@
-The main diffraction-oriented samples of the McStas package are called Single_crystal and PowderN.
+The main diffraction-oriented samples of the McStas- and McXtrace-packages are called Single_crystal and PowderN.
 
-Both components take input files in the form of reflection lists defining the crystallographic information, these can often be generated from a [https://en.wikipedia.org/wiki/Crystallographic_Information_File CIF file] using the "cif2hkl" command line utility included with your McStas installation.
+Both components take input files in the form of reflection lists defining the crystallographic information, these can often be generated from a [https://en.wikipedia.org/wiki/Crystallographic_Information_File CIF file] using the "cif2hkl" command line utility included with your McStas or McXtrace installation. The below example commands are run with --mode NUC for nuclear scattering / neutrons, please use --mode XRA for X-ray scattering. 
 
-To generate a file with a PowderN-compatible reflection list, use e.g.
+To generate a file with a PowderN-compatible reflection list for McStas, use e.g.
 ```
 cif2hkl --powder --mode NUC MnO_Fm-3m.cif -o MnO_Fm-3m.hkl
 ```
 (The "--powder" or "-p" parameter will put one line per a set of equivalent reflections, i.e. only positive (h k l) indexes. This file type of file is therefore NOT compatible with Single_crystal.)
 
-To generate a file with a Single_crystal and PowderN-compatible reflection list, use e.g.
+To generate a file with a Single_crystal and PowderN-compatible reflection list for McStas, use e.g.
 ```
 cif2hkl --xtal --mode NUC MnO_Fm-3m.cif -o MnO_Fm-3m.hkl
 ```
