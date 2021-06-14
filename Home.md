@@ -5,6 +5,7 @@
 * [[Known issues and FAQ's]]
 * [[Access to the code tree]]
 * [[Changes and differences between McStas 2.x and 3.0]]
+* [[A guide to modifying a McStas 2 instrument to McStas 3]]
 
 ## Developer guides
 * [[Developer literature]]
