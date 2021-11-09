@@ -15,7 +15,7 @@
   DECLARE %{
     double a;
     double b;  
-%}
+  %}
 ```
   * If there are any functions in DECLARE these must be moved to SHARE.
   * If such functions are used in TRACE they, they will need a ```#pragma acc routine```  - if they are to be GPU-compatible
