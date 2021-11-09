@@ -1,8 +1,8 @@
 1. All DEFINITION parameters must be removed.
->   a) normal numeric ones are no issue, can be transferred to SETTING parameters without issues
+  a) normal double/int/numeric ones are no issue, they can be transferred to SETTING parameters without issues
   b) So can strings of the “string” type
   c) Pointers/lists should be handled with the new vector type
-- The DECLARE section needs adjustments so that
+2. The DECLARE section needs adjustments so that
   a) It only contains declarations without initialisation (init part goes in INITIALIZE)
   b) variables in the DECLARE section must be present with type on line by line, i.e. 
 ```
