@@ -36,4 +36,4 @@ INITIALIZE %{
 %}
 ```
 
-3) If compilation still fails, feel free to write @willend or mcstas-users@mcstas.org an email including instruments and comps :)
+3) If compilation still fails, feel free to write us an issue (https://github.com/McStasMcXtrace/McCode/issues) or send mcstas-users@mcstas.org an email including instruments and comps :)
