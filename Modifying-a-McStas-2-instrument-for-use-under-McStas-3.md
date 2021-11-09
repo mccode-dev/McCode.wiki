@@ -14,7 +14,7 @@ USERVARS %{
   int flag;
 %}
 ```
-  -  DECLARE-based functions used in TRACE / EXTEND / WHEN will need a ```#pragma acc routine```  - if they are to be GPU-compatible
+  -  DECLARE-based functions used in TRACE / EXTEND / WHEN will need a ```#pragma acc routine```  - if they are to be GPU-compatible.
      Any such function that uses e.g. rand01() inside must have a footprint that includes _class_particle* _particle for forwarding RNG information
 
   - If instrument input-parameters are used in e.g. WHEN or EXTEND these must be called using INSTRUMENT_GETPAR(variablename) 
