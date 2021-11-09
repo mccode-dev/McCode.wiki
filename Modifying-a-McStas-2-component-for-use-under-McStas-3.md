@@ -1,5 +1,5 @@
-- All DEFINITION parameters must be removed:
-  a) normal numeric ones are no issue, can be transferred to SETTING parameters without issues
+1. All DEFINITION parameters must be removed.
+>   a) normal numeric ones are no issue, can be transferred to SETTING parameters without issues
   b) So can strings of the “string” type
   c) Pointers/lists should be handled with the new vector type
 - The DECLARE section needs adjustments so that
