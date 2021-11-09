@@ -1,4 +1,4 @@
-1) If there are any “local” components used in the instrument, these also need adaptation. See [...]
+1) If there are any “local” components used in the instrument, these also need adaptation. See [[Modifying a McStas 2 component for use under McStas 3]]
 
 
 2) In the instrument the work is typically less hard
