@@ -4,8 +4,9 @@
 * [[How McStas/McXtrace works overview]]
 * [[Known issues and FAQ's]]
 * [[Access to the code tree]]
-* [[Changes and differences between McStas 2.x and 3.x]]
-* [[Unsupported features and limitations with McStas 3.x]]
+
+## Migrating from McStas 2.x to 3.x
+* [[Overview of differences in McStas 2.x and 3.x]]
 * [[Modifying a McStas 2 instrument for use under McStas 3]]
 * [[Modifying a McStas 2 component for use under McStas 3]]
 
