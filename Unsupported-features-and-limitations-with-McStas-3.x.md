@@ -1,7 +1,7 @@
 ## Main list of components that work differently
 * Monitor_nD user1-3 user variables have changed type from a flexible define to a string type. Use together with instrument-level ```USERVARS```.
 * Components that use cpu-side runtime code are ```NOACC```, meaning that they will trigger ```FUNNEL``` mode and make your simulation a combined CPU-GPU computation. 
-  *
+ * blah
 
 ## Features that work differently / are not available
 * In the special ```FUNNEL``` mode that allows instruments that do both CPU and GPU calculations, the ```SPLIT``` keyword is disabled. For this reason, a few instruments present on our [nightly test](https://new-nightly.mcstas.org/latest/overview.html) in the right-most ```FUNNEL``` column give different output (status "red"). If using ```SPLIT``` in ```FUNNEL``` mode, you will receive the following type of warning at compile- and runtime:
