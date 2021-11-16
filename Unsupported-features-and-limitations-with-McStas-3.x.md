@@ -59,3 +59,6 @@ segfault can be made to run by lowering e.g. ```numgangs```, but any such error 
 * The nested mirror geometry Guide_four_side* components 
 * Single_crystal_inelastic
 * Magnetic_Single_crystal
+
+## See also
+[[Main changes and differences between McStas 2.x and 3.x - described at 3.0 release time (Jan 2021)]]
