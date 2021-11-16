@@ -31,7 +31,7 @@ WARNING:
 * On GPU the maximum number of particles that can be executed within a CUDA kernel is ```MAX_INT``` / 2e9, meaning that if you select a higher ncount you will get multiple, serial executions on GPU. We have not yet implemented a good, fully-GPU solution for running event-list simulations in such very long simulations, so in such cases your output lists will be capped at 2e9 maximum. As a workaround we have included special ```NOACC``` versions of MCPL_output and Monitor_nD that will trigger ```FUNNEL``` mode and multiple saves from a CPU-section of your simulation. 
 
 # Controlling parallelism of your McStas 3 simulation on GPU
-A set of new input parameters are enabled in any McStas 3.1 GPU instrument, allowing to investigate and control GPU parallelism at runtime:
+A set of new input parameters are enabled in any McStas 3.1 GPU instrument, allowing to investigate and control GPU parallelism at runtime (please consult the [OpenACC website](https://www.openacc.org) or other OpenACC resources for details):
 * ```--gpu_innerloop``` (maximum/default 2e9) controls the number of particle threads executed within a CUDA kernel, both in standard and ```FUNNEL``` mode
 * ```--numgangs``` (maximum/default 7813) controls the number of OpenACC gangs active in the parallelism
 * ```--vecsize``` (maximum/default 128) controls the OpenACC vector size
