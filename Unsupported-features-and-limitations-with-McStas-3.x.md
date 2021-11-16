@@ -12,7 +12,7 @@
 * SasView_model
 * Union_master (is expected to become GPU-capable within 1-2 releases after McStas 3.1)
 
-## Features that work differently or are not available in McStas 3
+## FUNNEL mode
 * In a classic McStas simulation, each particle is calculated from start to end of the instrument in one go. In the new ```FUNNEL``` mode, your instrument is divided in sections that are finalised for a batch of particles (of size ```--gpu_innerloop``` - default 2e9) before the next section is calculated. The divisions occur at:
 * Any component that is marked ```CPU COMPONENT``` in the instrument-file or components with the ```NOACC``` keyword in the header
 * At any ```SPLIT``` occurrence in the instrument. In ```FUNNEL``` a ```SPLIT``` will be performed according to the ratio between ```ABSORBED``` and still available neutrons within the ```gpu_innerlooop``` buffer
@@ -29,6 +29,8 @@ WARNING:
 
 ```
 * On GPU the maximum number of particles that can be executed within a CUDA kernel is ```MAX_INT``` / 2e9, meaning that if you select a higher ncount you will get multiple, serial executions on GPU. We have not yet implemented a good, fully-GPU solution for running event-list simulations in such very long simulations, so in such cases your output lists will be capped at 2e9 maximum. As a workaround we have included special ```NOACC``` versions of MCPL_output and Monitor_nD that will trigger ```FUNNEL``` mode and multiple saves from a CPU-section of your simulation. 
+
+# Features that are not available in McStas 3
 * For now, the "scatter logger" and "shielding logger" post-processing approaches are not yet available in McStas 3. Use McStas 2 entirely or ```MCPL``` to interface McStas 2 and McStas 3 simulations.
 
 ## Example instruments that are not (yet) included
