@@ -1,10 +1,35 @@
 ## Components that work differently
 
 ## Features that work differently / are not available
-* In the special ```FUNNEL``` mode that allows instruments that do both CPU and GPU calculations, the ```SPLIT``` keyword is disabled. For this reason, a few instruments present on our [nightly test](http://new-nightly.mcstas.org/latest/overview.html) in the right-most ```FUNNEL``` column give different output (status "red")
-* 
+* In the special ```FUNNEL``` mode that allows instruments that do both CPU and GPU calculations, the ```SPLIT``` keyword is disabled. For this reason, a few instruments present on our [nightly test](https://new-nightly.mcstas.org/latest/overview.html) in the right-most ```FUNNEL``` column give different output (status "red"). If using ```SPLIT``` in ```FUNNEL``` mode, you will receive the following type of warning at compile- and runtime:
+```
+NOTE: CPU COMPONENT grammar activated:
+ 1) "FUNNEL" raytrace algorithm enabled.
+ 2) Any SPLIT's are dynamically allocated based on available buffer size. 
 
+WARNING:
+ --> JUMP found at COMPONENT 9, CG_2_out
+ --> JUMPS are not supported in FUNNEL mode and are ignored
+ --> Your instrument may give different output with FUNNEL
+
+```
+* For now, the "scatter logger" and "shielding logger" post-processing approaches are not yet available in McStas 3. Use McStas 2 entirely or ```MCPL``` to interface McStas 2 and McStas 3 simulations.
 
 ## Example instruments that are not (yet) included
+* ESS_BIFROST_shielding and PSI_Focus_shielding use "shielding logger" which is not yet available in McStas 3
+* MCPL_merge reads/writes MCPL data in TRACE which is not available on GPU
+* Test_Magnetic_Userdefined uses a user-supplied field-function via a function pointer, a feature not available on GPU
+* Test_Monitor_Sqw uses a symbolic expression to measure ```S(Q,w)```, which is not available in McStas 3. Please instead use Test_Sqw_monitor instead, where a solution using McStas 3 ```USERVARS``` is implemented.
+* Test_Scatter_log_* all use "scatter logger" which is not yet available in McStas 3
+* Test_Single_crystal_inelastic is not included since the related component is not yet ported to McStas 3
+* Test_shellguides is not included since the related components are not yet ported to McStas 3
+* Test_single_magnetic_crystal is not included since the related component is not yet ported to McStas 3
+* Union_NCrystal_example* is for now not available. The expectation is that this will come later for ```FUNNEL``` mode
+* Union_test_abs_logger* is for now not available. The expectation is that this will come later.
+* Union_test_mesh is for now not included as the partial GPU-port of Union does not yet support mesh geometries.
 
 ## Components that are not (yet) included
+* Shielding-logger and scatter-logger components
+* The nested mirror geometry Guide_four_side* components 
+* Single_crystal_inelastic
+* Magnetic_Single_crystal
