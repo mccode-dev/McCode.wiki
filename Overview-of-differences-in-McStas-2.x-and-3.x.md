@@ -61,6 +61,6 @@ segfault can be made to run by lowering e.g. ```numgangs```, but any such error 
 * Magnetic_Single_crystal
 
 ## See also
-* [[Modifying a McStas 2 instrument for use under McStas 3]]
-* [[Modifying a McStas 2 component for use under McStas 3]]
+* Guide: [[Modifying a McStas 2 instrument for use under McStas 3]]
+* Guide: [[Modifying a McStas 2 component for use under McStas 3]]
 * [[Main changes and differences between McStas 2.x and 3.x - described at 3.0 release time (Jan 2021)]]
