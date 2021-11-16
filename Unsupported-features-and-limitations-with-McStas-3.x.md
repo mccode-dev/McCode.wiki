@@ -30,6 +30,14 @@ WARNING:
 ```
 * On GPU the maximum number of particles that can be executed within a CUDA kernel is ```MAX_INT``` / 2e9, meaning that if you select a higher ncount you will get multiple, serial executions on GPU. We have not yet implemented a good, fully-GPU solution for running event-list simulations in such very long simulations, so in such cases your output lists will be capped at 2e9 maximum. As a workaround we have included special ```NOACC``` versions of MCPL_output and Monitor_nD that will trigger ```FUNNEL``` mode and multiple saves from a CPU-section of your simulation. 
 
+# Controlling parallelism of your McStas 3 simulation on GPU
+A set of new input parameters are enabled in any McStas 3.1 GPU instrument, allowing to investigate and control GPU parallelism at runtime:
+* ```--gpu_innerloop``` (maximum/default 2e9) controls the number of particle threads executed within a CUDA kernel, both in standard and ```FUNNEL``` mode
+* ```--numgangs``` (maximum/default 7813) controls the number of OpenACC gangs active in the parallelism
+* ```--vecsize``` (maximum/default 128) controls the OpenACC vector size
+At this point our recommendation is to leave these setting at their defaults. Sometimes a simulation ending in an ```error 700``` / GPU
+segfault can be made to run by lowering e.g. ```numgangs```, but any such error is the indication of thread/memory collisions and presents a problem to be fixed. Thus, at such ```error 700``` indicates that there is a problem to fix in a component. :)
+
 # Features that are not available in McStas 3
 * For now, the "scatter logger" and "shielding logger" post-processing approaches are not yet available in McStas 3. Use McStas 2 entirely or ```MCPL``` to interface McStas 2 and McStas 3 simulations.
 
