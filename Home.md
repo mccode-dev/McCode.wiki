@@ -7,8 +7,8 @@
 
 ## Migrating from McStas 2.x to 3.x
 * [[Overview of differences in McStas 2.x and 3.x]]
-* [[Modifying a McStas 2 instrument for use under McStas 3]]
-* [[Modifying a McStas 2 component for use under McStas 3]]
+* [[HOWTO: Modifying a McStas 2 instrument for use under McStas 3]]
+* [[HOWTO: Modifying a McStas 2 component for use under McStas 3]]
 
 ## Developer guides
 * [[Developer literature]]
