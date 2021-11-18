@@ -1,4 +1,5 @@
 | Keyword / feature  | Description |
 | ------------- | ------------- |
-| OpenACC GPU kernel  | Binary performing calculations on GPU  |
-| Content Cell  | Content Cell  |
+| OpenACC GPU kernel  | Section of code performing calculations on GPU. |
+| non-```FUNNEL``` mode (default) | All TRACE code from all components is assembled in a single GPU kernel.  |
+| ```FUNNNEL``` mode | | 
