@@ -1,4 +1,4 @@
-| First Header  | Second Header |
+| Keyword / feature  | Description |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
+| OpenACC GPU kernel  | Binary performing calculations on GPU  |
 | Content Cell  | Content Cell  |
