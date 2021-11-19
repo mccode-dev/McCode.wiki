@@ -24,7 +24,7 @@
 | ```sx,sy,sz``` | particle polarisation variables |
 | ```t``` | particle time variable |
 | ```p``` | particle weight/intensity variable |
-| ```RANDSTATE``` | RNG state carried independently pr. particle |
+| ```randstate``` | RNG state carried independently pr. particle |
 | ```_uid``` | Particle "thread number" |
 
 | Instrument-scope  | Description |
