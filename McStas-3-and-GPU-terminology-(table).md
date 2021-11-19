@@ -12,3 +12,7 @@
 | ```JUMP``` | A in instrument-grammar keyword that let's particle _teleport_ from one component to another (beware, a GOTO.) Not supported in ```FUNNEL``` mode |
 | ```USERVARS``` | A new McStas 3.x section of the instrumentfile. Allows to define flags / particle dependent variables, embedded in the particle state. These can be used with the ```user1 .. user3``` options of Monitor_nD and read by other components by means of the particle_getvar() function. |
 | Thread-safe ```TRACE``` | As particles are calculated in a highly parallel fashion on GPU, quantities that depend on the particle state can not be ```DECLARE``` / component variables that are in a common scope. You should instead declare these quantities as local variables within the component ```TRACE```. A symptom of a non-thread-safe component is that GPU and CPU results differ or that GPU results are not constant if repeated with the same seed. |
+| ```ncount``` | |
+| ```gpu_innerloop``` | |
+| ```numgangs``` | |
+| ```vecsize``` | |
