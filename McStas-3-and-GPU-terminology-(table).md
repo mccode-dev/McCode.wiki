@@ -6,7 +6,6 @@
 | Compute section | Section performing calculations, either on CPU or in a GPU kernel |
 
 
-
 | Calculation modes, parallelism | Description |
 | ------------- | ------------- |
 | non-```FUNNEL``` mode (default) | All TRACE code from all components is assembled in a single Compute section / GPU kernel. Each neutron thread is calculated from start to end of the instrument. On CPU this happens in series, on GPU in parallel. |
@@ -16,8 +15,18 @@
 | ```numgangs``` | |
 | ```vecsize``` | |
 
+| Particle-scope | Description |
+| ------------- | ------------- |
+| particle struct | Contains particle state variables and ```USERVARS``` as defined in the instrument (e.g. particle-dependent flags). |
+| ```x,y,z``` | particle position variables |
+| ```vx,vy,vz``` | particle velocity variables |
+| ```sx,sy,sz``` | particle polarisation variables |
+| ```t``` | particle time variable |
+| ```p``` | particle weight/intensity variable |
+| ```RANDSTATE``` | RNG state carried independently pr. particle |
+| ```_uid``` | Particle "thread number" |
 
-| Instrument-grammar  | Description |
+| Instrument-scope  | Description |
 | ------------- | ------------- |
 | ```USERVARS``` | A new McStas 3.x section of the instrumentfile. Allows to define flags / particle dependent variables, embedded in the particle state. These can be used with the ```user1 .. user3``` options of Monitor_nD and read by other components by means of the particle_getvar() function. |
 | ```CPU COMPONENT``` | Keyword for the instrument-grammar, indicating that computations for this component should happen on GPU. Useful for components that work both on GPU and CPU, but where CPU computation is preferred. Automatically selects that the instrument will be running in the ```FUNNEL``` mode. |
@@ -25,7 +34,11 @@
 | ```SPLIT``` | Keyword for the instrument-grammar indicating that neutrons making it here should be "repeated", preserving total intensity. In non-```FUNNEL``` mode a grammar ```SPLIT 10``` means that per incoming particle, 10 identical particles of weight 1/10 will be computed from this point onwards. In ```FUNNEL``` mode the repetition is not an input, but within the buffer size ```gpu_innerloop```, any ```ABSORB```'ed particles are replaced by still active ones. Intensity is preserved. |
 | ```JUMP``` | A in instrument-grammar keyword that let's particle _teleport_ from one component to another (beware, a GOTO.) Not supported in ```FUNNEL``` mode |
 
-| Component  | Description |
+| Component-scope | Description |
 | ------------- | ------------- |
+| Component-struct | Data that represents a component instance. Two Guide elements of the same type will have independent structs. |
+| ```DECLARE``` | In components, the declare section must contain single variable declarations, each on an independent line and without an assignment. |
+| ```SHARE``` | Used to define functions and data-types to be used within the component. Functions that are to be used in ```TRACE``` on GPU should receive a ```#pragma acc routine``` |
+| ```INITIALIZE``` | Forms a functions that fills runtime-parameters in the component struct. |
+| ```TRACE``` | Section in the component that performs calculations on an incoming particle, defining an outgoing particle. |
 | Thread-safe ```TRACE``` | As particles are calculated in a highly parallel fashion on GPU, quantities that depend on the particle state can not be ```DECLARE``` / component variables that are in a common scope. You should instead declare these quantities as local variables within the component ```TRACE```. A symptom of a non-thread-safe component is that GPU and CPU results differ or that GPU results are not constant if repeated with the same seed. |
-
