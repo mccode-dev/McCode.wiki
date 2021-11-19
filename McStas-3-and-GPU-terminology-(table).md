@@ -2,8 +2,9 @@
 
 | Concept | Description |
 | ------------- | ------------- |
-| GPU kernel  | Section of code performing calculations on GPU. |
-| Compute section | Section performing calculations, either on CPU or in a GPU kernel |
+| Compute section | Section of component code in the instrument performing calculations, either on CPU or in a GPU kernel |
+| GPU kernel  | A GPU Compute Section. Section of component code in the instrument performing calculations on GPU. |
+
 
 
 | Calculation modes, parallelism | Description |
