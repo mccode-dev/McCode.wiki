@@ -43,3 +43,4 @@
 | ```INITIALIZE``` | Forms a functions that fills runtime-parameters in the component struct. |
 | ```TRACE``` | Section in the component that performs calculations on an incoming particle, defining an outgoing particle. |
 | Thread-safe ```TRACE``` | As particles are calculated in a highly parallel fashion on GPU, quantities that depend on the particle state can not be ```DECLARE``` / component variables that are in a common scope. You should instead declare these quantities as local variables within the component ```TRACE```. A symptom of a non-thread-safe component is that GPU and CPU results differ or that GPU results are not constant if repeated with the same seed. |
+| ```#pragma acc atomic [capture/write/update/]``` | Used to define that the following line of code must be performed by one GPU thread at the time only. Use this to e.g. save data in Monitor histogram arrays and other multi-particle dependent data. |
