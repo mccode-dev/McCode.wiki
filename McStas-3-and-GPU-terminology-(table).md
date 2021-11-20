@@ -7,7 +7,7 @@
 | GPU kernel  | A GPU Compute Section. Section of component code in the instrument performing calculations on GPU. |
 
 
-### Parallelisation schemes
+### Parallelisation schemes and parallelisation control
 | Calculation modes, parallelism | Description |
 | ------------- | ------------- |
 | non-```FUNNEL``` mode (default) | All TRACE code from all components is assembled in a single Compute section / GPU kernel. Each neutron thread is calculated from start to end of the instrument. On CPU this happens in series, on GPU in parallel. |
