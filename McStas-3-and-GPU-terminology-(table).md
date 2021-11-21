@@ -3,8 +3,8 @@
 ### General concepts
 | Concept | Description |
 | ------------- | ------------- |
-| Compute section | Section of component code in the instrument performing calculations, either on CPU or in a GPU kernel |
-| GPU kernel  | A GPU Compute Section. Section of component code in the instrument performing calculations on GPU. |
+| Compute section | Section (containing one or more component codes) in the instrument performing calculations, either on CPU or in a GPU kernel |
+| GPU kernel  | A GPU Compute Section. Section (containing one or more component codes) in the instrument performing calculations on GPU. In non-```FUNNEL``` mode all components will be put in one GPU kernel, in ```FUNNEL``` mode multiple GPU kernels will run in succession. |
 
 
 ### Parallelisation schemes and parallelisation control
