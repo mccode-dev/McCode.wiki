@@ -1,3 +1,4 @@
+(For an explanation of individual keywords mentioned below, please consult [[McStas 3 and GPU terminology (table)]])
 ## Main list of components that work differently
 * Monitor_nD user1-3 user variables have changed type from a flexible define to a string type. Use together with instrument-level ```USERVARS```.
 * On GPU, Monitor_nD only saves event-mode data to disk at the end of the simulation in ```FINALIZE```, interfacing with GPU via event-arrays of maximum size 2e9 particles, see also remarks in next section.
