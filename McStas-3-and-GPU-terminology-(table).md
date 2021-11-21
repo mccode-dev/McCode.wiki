@@ -12,10 +12,10 @@
 | ------------- | ------------- |
 | non-```FUNNEL``` mode (default) | All TRACE code from all components is assembled in a single Compute section / GPU kernel. Each neutron thread is calculated from start to end of the instrument. On CPU this happens in series, on GPU in parallel. |
 | ```FUNNEL``` mode | Calculations are performed for a bunch of neutrons (size ```gpu_innerloop```) within in multiple Compute sections / GPU kernels. Component code is put together in such sections until either a  ```SPLIT``` occurs in the instrument or where passing from GPU to CPU or vice versa is needed, see ```CPU COMPONENT``` and ```NOACC``` | 
-| ```ncount``` | |
-| ```gpu_innerloop``` | |
-| ```numgangs``` | |
-| ```vecsize``` | |
+| ```--ncount``` | Setting for the total number of particle histories to simulate through your instrument. |
+| ```--gpu_innerloop``` | (Default: ~2e9, corresponding to ```MAX_INT``` on NVIDIA GPU's). When ```ncount``` is higher than 2e9, more than one calculation using you GPU kernels will be performed. |
+| ```--numgangs``` | (Default: 7813) Used to define the number of _gangs_ used for parallelisation in your kernel(s), see [explanation from the OpenACC course.](https://www.openacc.org/sites/default/files/inline-files/OpenACC_Course_Oct2018/OpenACC%20Course%202018%20Week%203.pdf)  |
+| ```--vecsize``` | (Default: 128) Used to define the number of _vectors_ used for parallelisation in your kernel(s), see [explanation from the OpenACC course.](https://www.openacc.org/sites/default/files/inline-files/OpenACC_Course_Oct2018/OpenACC%20Course%202018%20Week%203.pdf)  |
 
 
 ### The particle struct and particle scope
