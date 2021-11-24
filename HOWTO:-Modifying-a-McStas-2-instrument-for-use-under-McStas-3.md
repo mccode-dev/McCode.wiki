@@ -1,7 +1,11 @@
-1) If there are any “local” components used in the instrument, these also need adaptation. See [[HOWTO: Modifying a McStas 2 component for use under McStas 3]]
+## 1) Local components
+If there are any “local” components used in the instrument, these also need adaptation. See [[HOWTO: Modifying a McStas 2 component for use under McStas 3]]
+
+## 2) Examples
+For examples of converted instruments please compare <a href="https://mcstas.org/download/components/3.1/#examples">the mcstas 3.1 example suite</a> with that of <a href="https://mcstas.org/download/components/2.7.1/#examples">mcstas 2.7.1</a>
 
 
-2) In the instrument 
+## 3) Essential modifications of your instrument 
 - Any “flag” oriented DECLARE variable, i.e. things ala  
 ```
 EXTEND %{
@@ -36,4 +40,5 @@ INITIALIZE %{
 %}
 ```
 
-3) If compilation still fails, feel free to write us an issue (https://github.com/McStasMcXtrace/McCode/issues) or send mcstas-users@mcstas.org an email including instruments and comps :)
+## 4) What to do if problems persists
+If compilation still fails, feel free to write us an issue (https://github.com/McStasMcXtrace/McCode/issues) or send mcstas-users@mcstas.org an email including instruments and comps :)
