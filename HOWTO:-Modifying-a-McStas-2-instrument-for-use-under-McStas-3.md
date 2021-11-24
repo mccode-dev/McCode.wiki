@@ -1,5 +1,5 @@
 ## 1) Local components
-If there are any “local” components used in the instrument, these also need adaptation. See [[HOWTO: Modifying a McStas 2 component for use under McStas 3]]
+If there are any “local” or home-grown components used in the instrument, these also need adaptation. See [[HOWTO: Modifying a McStas 2 component for use under McStas 3]]
 
 ## 2) Examples
 For examples of converted instruments please compare <a href="https://mcstas.org/download/components/3.1/#examples">the mcstas 3.1 example suite</a> with that of <a href="https://mcstas.org/download/components/2.7.1/#examples">mcstas 2.7.1</a>
