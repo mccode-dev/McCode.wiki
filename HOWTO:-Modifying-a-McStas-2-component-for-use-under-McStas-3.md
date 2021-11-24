@@ -1,5 +1,5 @@
 ### 1) Examples of conversion
-For examples of converted components please compare <a href="https://mcstas.org/download/components/3.1/">the mcstas 3.1 components</a> with their counterparts from <a href="https://mcstas.org/download/components/2.7.1/#examples">mcstas 2.7.1</a>
+For examples of converted components please compare <a href="https://mcstas.org/download/components/3.1/">the mcstas 3.1 components</a> with their counterparts from <a href="https://mcstas.org/download/components/2.7.1/">mcstas 2.7.1</a>
 
 ### 2) No more ```DEFINITION``` parameters
 All ```DEFINITION``` parameters must be removed.
