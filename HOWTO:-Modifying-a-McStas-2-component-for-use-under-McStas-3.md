@@ -27,7 +27,7 @@ The ```DECLARE``` section needs adjustments so that
 ### 3. Handle calls to external libs, if any
 If the component is to be used on GPU and uses external libraries in ```TRACE```, one must either
   * Find a way to do the library-work in ```INTIALIZE``` and/or ```FINALLY```
-  * Mark the component NOACC in the header - which means that it will execute on CPU only
+  * Mark the component ```NOACC``` in the header - which means that it will execute on CPU only
 
 ### 4. Thread-protect TRACE
 … and then there may be further work in ```TRACE``` to ensure that ```DECLARE```-parameters are not used to store particle-derived information... A good way to ensure this is that results on CPU and GPU should be identical if run with the same seed.
