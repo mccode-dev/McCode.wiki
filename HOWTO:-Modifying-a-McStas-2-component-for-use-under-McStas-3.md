@@ -4,8 +4,8 @@ All ```DEFINITION``` parameters must be removed.
   * Similarly, strings are a new supported type in ```SETTING``` parameters and can be transferred without issues
   * Pointers/lists should be handled with the new vector type. (```vector V={a,b,c,d)```)
 
-### 2. Declare section
-The DECLARE section needs adjustments so that
+### 2. ```DECLARE``` section
+The ```DECLARE``` section needs adjustments so that
   * It only contains declarations without initialisation (init part goes in ```INITIALIZE```)
   * variables in the ```DECLARE``` section must be present with type on line by line, i.e. 
 ```
