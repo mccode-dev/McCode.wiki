@@ -33,3 +33,4 @@ If the component is to be used on GPU and uses external libraries in TRACE, one 
 … and then there may be further work in TRACE to ensure that DECLARE-parameters are not used to store particle-derived information... A good way to ensure this is that results on CPU and GPU should be identical if run with the same seed.
 
 ### 5. What to do if problems persist
+If you still have issues converting your component, feel free to write us an issue (https://github.com/McStasMcXtrace/McCode/issues) or send mcstas-users@mcstas.org an email including the component in question plus a relevant test-instrument :)
