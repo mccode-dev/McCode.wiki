@@ -23,3 +23,5 @@ Using a version of the script/program found in support/scripts - layer_SiO2.pro 
 4. Specify a set of materials: `mats=['Cr','Zr','Ir']`
 5. Set q limits ans steps: `qq=[0.001,200,1.001]`
 6. Run the scripting layer: `qcompute_gen, 'output_data', mats, zdepths, qq,'I am a comment to appear in the header'`
+
+This will generate an output file with the specified name which contains the relevant reflectivities. Replace the qq-array with two energy, glancing angle triplets if you prefer to have reflectivity on an absolute scale including absorption. 
