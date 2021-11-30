@@ -14,3 +14,12 @@ In this case the header of the file should contain the following lines.
  ...
 </code>
 
+
+## Generating files with IMD and IDL.
+Using a version of the script/program found in support/scripts - layer_SiO2.pro we may generate a mirror reflectivity file by means of the following recipe (on Linux), assuming you have access to IDL and IMD.
+1. Start IDL: `idl`
+2. From witin the IDL command prompt, compile but don't actually run imd by `.compile imd`. You can also do `.r imd` but then you have quit the GUI first.
+3. Generate a set of layer depths: `zdepths=[100,200,300]`
+4. Specify a set of materials: `mats=['Cr','Zr','Ir']`
+5. Set q limits ans steps: `qq=[0.001,200,1.001]`
+6. Run the scripting layer: `qcompute_gen, 'output_data', mats, zdepths, qq,'I am a comment to appear in the header'`
