@@ -36,8 +36,8 @@ In this case the energy and theta values are implicit. The columns correspond to
 Using a version of the script/program found in support/scripts - layer_SiO2.pro we may generate a mirror reflectivity file by means of the following recipe (on Linux), assuming you have access to IDL and IMD.
 
 1. Start IDL: `idl`
-2. From within the IDL command prompt, run imd by `.r imd`. This opens two windows: the main IMD window and an IMD-launcher window. Close those two and you should see a message: 'Type "imd" to start IMD again'. IMDs computational routines are now available from the console as well.
-3. Load the set of scripts supplied with McXtrace `.r mlayer_refelctivity`. This library contains two main routines: qcompute and ethcompute that can be called from outside. It also has a small set of examples: `SiC_Ir_SiO2`, `SiC_Ir_SiO2_console`, and `SiC_Ir_SiO2_et, which you may be helpful when you develop your own scripts.
+2. From within the IDL command prompt, run imd by `.r imd`. This opens two windows: the main IMD window and an IMD-launcher window. Close those two and you should see a message: 'Type "imd" to start IMD again'. IMDs computational routines are now available from the console.
+3. Load the set of scripts supplied with McXtrace `.r mlayer_reflectivity`. This library contains two main routines: qcompute and ethcompute that can be called from outside. It also has a small set of examples: `SiC_Ir_SiO2`, `SiC_Ir_SiO2_console`, and `SiC_Ir_SiO2_et, which you may be helpful when you develop your own scripts.
 3. Generate a set of layer depths: `Example: zdepths=[100,200,300]`
 4. Specify a set of materials: Example: `mats=['Cr','Zr','Ir']`
 5. Set q limits and number of sampled points in the format [q_min,Nq,q_max] : Example: `qq=[0.001,200,1.001]`
@@ -49,4 +49,4 @@ If an energy,theta parameterization is what you want, replace step 6 with someth
 `ethcompute, OUTFILE='output_data', mats, zdepths, Energy, g_angle, comment='I am a comment to appear in the header'`,  
 where Energy and g_angle are triplets similar to qq above. 
 
-If you only have access to the 7 minute demo version of IDL, you may call `qcompute` and `ethcompute` without setting OUTFILE and copy-the console output to a file manually, but be aware that you may introduce additional linebreaks in the Energy,theta case if you have a large number of sample steps in theta.
+You may call `qcompute` and `ethcompute` without setting OUTFILE and copy-the console output to a file manually, but be aware that you may introduce additional linebreaks in the Energy,theta case if you have a large number of sample steps in theta.
