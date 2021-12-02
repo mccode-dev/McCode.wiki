@@ -33,7 +33,7 @@ The top of the file should the look like:
 In this case the energy and theta values are implicit. The columns correspond to theta in degrees, and rows to energy in keV.
 
 ## Generating files with IMD and IDL.
-Using a version of the script/program found in support/scripts - layer_SiO2.pro we may generate a mirror reflectivity file by means of the following recipe (on Linux), assuming you have access to IDL and IMD.
+Using a version of the script/program found in support/scripts - layer_SiO2.pro we may generate a mirror reflectivity file by means of the following recipe (on Linux), assuming you have access to IDL and IMD. Please note that it is not enough to have the demo version of IDL-present since it disables file-IO which is needed for reading optical constants.
 
 1. Start IDL: `idl`
 2. From within the IDL command prompt, run imd by `.r imd`. This opens two windows: the main IMD window and an IMD-launcher window. Close those two and you should see a message: 'Type "imd" to start IMD again'. IMDs computational routines are now available from the console.
