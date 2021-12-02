@@ -36,13 +36,14 @@ In this case the energy and theta values are implicit. The columns correspond to
 Using a version of the script/program found in support/scripts - layer_SiO2.pro we may generate a mirror reflectivity file by means of the following recipe (on Linux), assuming you have access to IDL and IMD.
 
 1. Start IDL: `idl`
-2. From within the IDL command prompt, compile but don't actually run imd by `.compile imd`. You can also do: `.r imd`
-   but then you have quit the GUI before continuing.
+2. From within the IDL command prompt, run imd by `.r imd`. This opens two windows: the main IMD window and an IMD-launcher window. Close those two and you should see a message: 'Type "imd" to start IMD again'. IMDs computational routines are now available from the console as well.
+3. Load the set of scripts supplied with McXtrace `.r mlayer_refelctivity`. This library contains two main routines: qcompute and ethcompute that can be called from outside. It also has a small set of examples: `SiC_Ir_SiO2`, `SiC_Ir_SiO2_console`, and `SiC_Ir_SiO2_et, which you may be helpful when you develop your own scripts.
 3. Generate a set of layer depths: `Example: zdepths=[100,200,300]`
 4. Specify a set of materials: Example: `mats=['Cr','Zr','Ir']`
 5. Set q limits and number of sampled points in the format [q_min,Nq,q_max] : Example: `qq=[0.001,200,1.001]`
 6. Run the scripting layer:  
 Example: `qcompute, OUTFILE='output_data', mats, zdepths, qq,comment='I am a comment to appear in the header'`
+This will generate an output file called output_data that you may use directly in McXtrace.
 
 If an energy,theta parameterization is what you want, replace step 6 with something akin to:  
 `ethcompute, OUTFILE='output_data', mats, zdepths, Energy, g_angle, comment='I am a comment to appear in the header'`,  
