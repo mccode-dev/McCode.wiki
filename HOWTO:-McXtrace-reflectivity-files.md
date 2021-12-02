@@ -42,10 +42,10 @@ Using a version of the script/program found in support/scripts - layer_SiO2.pro 
 4. Specify a set of materials: Example: `mats=['Cr','Zr','Ir']`
 5. Set q limits and number of sampled points in the format [q_min,Nq,q_max] : Example: `qq=[0.001,200,1.001]`
 6. Run the scripting layer:  
-Example: `qcompute_gen, 'output_data', mats, zdepths, qq,'I am a comment to appear in the header'`
+Example: `qcompute, OUTFILE='output_data', mats, zdepths, qq,comment='I am a comment to appear in the header'`
 
 If an energy,theta parameterization is what you want, replace step 6 with something akin to:  
-`ethcompute_gen, 'output_data', mats, zdepths, Energy, g_angle, 'I am a comment to appear in the header'`,  
+`ethcompute, OUTFILE='output_data', mats, zdepths, Energy, g_angle, comment='I am a comment to appear in the header'`,  
 where Energy and g_angle are triplets similar to qq above. 
 
-If You only have access to the 7 minute demo version of IDL, you may call `qcompute_gen_stdout` and `ethcompute_gen_stdout` instead and copy-the console output to a file manually, but be aware that you may introduce additional linebreaks in the Energy,theta case if you have a large number of sample steps in theta.
+If you only have access to the 7 minute demo version of IDL, you may call `qcompute` and `ethcompute` without setting OUTFILE and copy-the console output to a file manually, but be aware that you may introduce additional linebreaks in the Energy,theta case if you have a large number of sample steps in theta.
