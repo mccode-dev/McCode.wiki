@@ -26,6 +26,7 @@
 * [[Writing Components]]
 * [[Generating input-files for Single_crystal and PowderN]]
 * [[Generate Vitess modules via mcstas2vitess]]
+* [[HOWTO: McXtrace reflectivity files]]
 
 ## Interlinks with other software
 * [[McStas and Mantid]]
