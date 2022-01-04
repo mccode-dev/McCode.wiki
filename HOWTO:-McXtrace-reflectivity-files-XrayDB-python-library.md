@@ -36,12 +36,15 @@ python -m pip install -U matplotlib
 
 ![XrayDB_IMD_compare_plots](https://i.imgur.com/TmaI8PB.gif)
 
+To get the plot_diff.py script [see here](https://pastebin.com/5SXAWbeJ).
+ 
 We can also calculate the maximum difference, the mean difference and the Frobenius norm of the matrix `M=A-B` where A and B are the reflectivity matrices of XrayDB and IMD (the values in the generated files). Run: `python diff_compare.py Pd_substrate.dat Pd.dat`
 ```
 max difference:  0.5841119206880385
 mean difference:  0.0033012136404630935
 Frobenius norm:  7.042547987636111
 ```
+To get the diff_compare.py script [see here](https://pastebin.com/WuUksfzQ).
 
 Even though the maximum difference is significant, the mean difference seems to be negligible. The Frobenius norm is not intuitively easy to understand.
 
