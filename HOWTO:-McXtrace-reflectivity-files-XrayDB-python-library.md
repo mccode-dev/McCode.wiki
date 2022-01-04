@@ -48,9 +48,4 @@ To get the diff_compare.py script [see here](https://pastebin.com/WuUksfzQ).
 
 Even though the maximum difference is significant, the mean difference seems to be negligible. The Frobenius norm is not intuitively easy to understand.
 
-PS:  There are other arguments that can be put in the XrayDB function we call that can be interesting to use [see the doc](https://xraypy.github.io/XrayDB/python.html?highlight=mirror_reflectivity#xraydb.mirror_reflectivity) for further details. 
-
-
-Where should I add the two other python scripts (plot_diff.py and diff_compare.py) that are used to compare?
-
-Mirror_toroid.comp needs to be modified. Will send the file before to make sure the changes are approved. Then will edit this page again to take these three last sentences off.
+PS:  There are other arguments that can be put in the XrayDB function we call that can be interesting to use [see the doc](https://xraypy.github.io/XrayDB/python.html?highlight=mirror_reflectivity#xraydb.mirror_reflectivity) for further details.
