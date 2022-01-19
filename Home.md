@@ -13,7 +13,7 @@
 * [[Known issues and FAQ's]]
 * [[Access to the code tree]]
 
-## Migrating from McStas 2.x to 3.x
+## Migrating from McStas 2.x to 3.x (and McXtrace 1.x to 3.x)
 * [[Overview of differences in McStas 2.x and 3.x]]
 * [[McStas 3 and GPU terminology (table)]]
 * [[HOWTO: Modifying a McStas 2 instrument for use under McStas 3]]
