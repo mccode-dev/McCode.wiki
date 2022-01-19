@@ -1,6 +1,7 @@
 # Welcome to the McCode wiki!
 
 ## General information
+* [Official McStas website](https://mcstas.org)
 * [[How McStas/McXtrace works overview]]
 * [[Known issues and FAQ's]]
 * [[Access to the code tree]]
