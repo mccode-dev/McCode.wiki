@@ -1,10 +1,14 @@
 # Welcome to the McCode wiki!
 
-## General information
+## McStas website and mailinglist
 * [Official McStas website](https://mcstas.org)
 * [McStas user mailinglist](https://mailman2.mcstas.org/mailman/listinfo/mcstas-users)
+
+## McXtrace website and mailinglist
 * [Official McXtrace website](https://mcstas.org)
 * [McXtrace user mailinglist](https://mailman2.mcxtrace.org/mailman/listinfo/mcxtrace-users)
+
+## General information
 * [[How McStas/McXtrace works overview]]
 * [[Known issues and FAQ's]]
 * [[Access to the code tree]]
