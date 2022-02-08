@@ -62,7 +62,7 @@ segfault can be made to run by lowering e.g. ```numgangs```, but any such error 
 * Magnetic_Single_crystal
 
 ## See also
-* [[McStas 3 and GPU terminology (table)]]
+* [[McStas/McXtrace 3 and GPU terminology (table)]]
 * [[HOWTO: Modifying a McStas 2 instrument for use under McStas 3]]
 * [[HOWTO: Modifying a McStas 2 component for use under McStas 3]]
 * [[Main changes and differences between McStas 2.x and 3.x - described at 3.0 release time (Jan 2021)]]
