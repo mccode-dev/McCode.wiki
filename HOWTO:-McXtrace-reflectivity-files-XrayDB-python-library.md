@@ -49,13 +49,3 @@ To get the diff_compare.py script [see here](https://pastebin.com/WuUksfzQ).
 Even though the maximum difference is significant, the mean difference seems to be negligible. The Frobenius norm is not intuitively easy to understand.
 
 PS:  There are other arguments that can be put in the XrayDB function we call that can be interesting to use, [see the doc](https://xraypy.github.io/XrayDB/python.html?highlight=mirror_reflectivity#xraydb.mirror_reflectivity) for further details.
-
-## Getting Xray Form factors to compute e.g. absorption
-There is script that accesses the NIST data base (https://physics.nist.gov/PhysRefData/FFast/html/form.html). It requires `wget` and `w3m` which you can install on Debian-class systems with `apt install wget w3m`.
-
-Then get the script at http://mcxtrace.org/download/components/3.0/data/get_xray_db_data and use it with syntax:
-- get_xray_db_data ATOMNO [output file]
-
-where ATOMNO is the atomic number Z.
-
-The generated files look like the [`Mo.txt`](http://mcxtrace.org/download/components/3.0/data/Mo.txt). They are used to compute the absorption of materials.
