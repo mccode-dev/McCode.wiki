@@ -18,10 +18,10 @@ The top of the file should look like:
 In this case the energy and theta values are implicit. The columns correspond to theta in degrees, and rows to energy in keV.
 
 ## Generating files with the XrayDB python library.
-Using a version of the script/program found in support/scripts - reflec_xraydb.py we may generate a mirror reflectivity file by means of the following recipe.
+Using a version of the script/program found in support/scripts - [reflec_xraydb.py](http://mcxtrace.org/download/components/3.0/data/reflec_xraydb.py) we may generate a mirror reflectivity file by means of the following recipe. This script is also available in the data directory (see http://mcxtrace.org/download/components/3.0/data/reflec_xraydb.py).
 
 1. Install the library, the simplest way is to use pip: `pip install xraydb` 
-The numpy library also needs to be installed: `pip install numpy`
+The numpy library also needs to be installed: `pip install numpy`. On recent Debian systems, one may try: apt install python3-xraydb
 2. Run the script: Example: `python reflec_xraydb.py 5600 46000 0.0001 2 Pd 12.023`
 The first two arguments here (5600 46000) are the energies in eV, the third and fourth arguments (0.0001 2) are the angles in degrees, the fifth argument (Pd) is the name of the material and the sixth argument (12.023) is the density in `g.cm^-3`
 
@@ -49,3 +49,13 @@ To get the diff_compare.py script [see here](https://pastebin.com/WuUksfzQ).
 Even though the maximum difference is significant, the mean difference seems to be negligible. The Frobenius norm is not intuitively easy to understand.
 
 PS:  There are other arguments that can be put in the XrayDB function we call that can be interesting to use, [see the doc](https://xraypy.github.io/XrayDB/python.html?highlight=mirror_reflectivity#xraydb.mirror_reflectivity) for further details.
+
+## Getting Xray Form factors to compute e.g. absorption
+There is script that accesses the NIST data base (https://physics.nist.gov/PhysRefData/FFast/html/form.html). It requires `wget` and `w3m` which you can install on Debian-class systems with `apt install wget w3m`.
+
+Then get the script at http://mcxtrace.org/download/components/3.0/data/get_xray_db_data and use it with syntax:
+- get_xray_db_data ATOMNO [output file]
+
+where ATOMNO is the atomic number Z.
+
+The generated files look like the [`Mo.txt`](http://mcxtrace.org/download/components/3.0/data/Mo.txt). They are used to compute the absorption of materials.
