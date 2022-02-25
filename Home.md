@@ -36,6 +36,7 @@
 * [[Generate Vitess modules via mcstas2vitess]]
 * [[HOWTO: McXtrace reflectivity files]]
 * [[HOWTO: McXtrace reflectivity files XrayDB python library]]
+* [[HOWTO: McXtrace absorption files (materials)]]
 
 ## Interlinks with other software
 * [[McStas and Mantid]]
