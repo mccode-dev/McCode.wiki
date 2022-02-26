@@ -18,6 +18,7 @@
 * [[McStas/McXtrace 3 and GPU terminology (table)]]
 * [[HOWTO: Modifying a McStas 2 instrument for use under McStas 3]]
 * [[HOWTO: Modifying a McStas 2 component for use under McStas 3]]
+* [[GPU Debugging tips]]
 
 ## Developer guides
 * [[Developer literature]]
