@@ -427,6 +427,10 @@ E.g. on a Mac:
 ```{r, engine='bash', count_lines}
 $ mcstas ISIS_SANS2d_Mantid.instr --trace
 $ mcdisplay.pl ISIS_SANS2d_Mantid.instr --format=Mantid -n0
+
+$ mpicc.gcc-clang -o ISIS_SANS2d_Mantid.out ISIS_SANS2d_Mantid.c -lm -DUSE_MPI -DUSE_NEXUS -lNeXus -L/Users/your_name/nexus/code/Build_01/src -I/Users/your_name/nexus/code/Build_01/include
+
+$ time mpirun -np 2 ./ISIS_SANS2d_Mantid.out --format=NeXus -d 1E7_SANS2D --ncount=1E7
 ```
 
 
