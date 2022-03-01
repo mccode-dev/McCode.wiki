@@ -402,7 +402,32 @@ $ apt-get install libnexus1 libnexus-dev
 ```
 CFLAGS="-g -O2 -lm -DUSE_NEXUS -l NeXus -I/usr/include/nexus"
 ```
+
+#### From source code
 Optionally you may download the NeXus source code (https://github.com/nexusformat/code) and compile the library locally.
+
+1. Clone nexus code
+```{r, engine='bash', count_lines}
+$ git clone https://github.com/nexusformat/code.git
+```
+
+2. Build nexus code 
+```{r, engine='bash', count_lines}
+$ cd code/
+$ mkdir Build_01
+$ cd Build_01/
+$ cmake ..
+$ make 
+```
+
+3. Use compiler flags -L and -I
+
+E.g. on a Mac:
+
+```{r, engine='bash', count_lines}
+$ mcstas ISIS_SANS2d_Mantid.instr --trace
+$ mcdisplay.pl ISIS_SANS2d_Mantid.instr --format=Mantid -n0
+```
 
 
 
