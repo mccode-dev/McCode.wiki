@@ -45,7 +45,7 @@
 * [[MCPL-related issue on Ubuntu 17.04]] (McStas and MCNP/Geant4/SIMRES/...)
 
 ## Documentation on the McCode tools
-* [[User documentation for the 2017- Python tool set]]
+* [[User documentation for the Python tool set]]
 * [[mcrun variants - table overview]]
 * [[mcplot variants - table overview]]
 * [[mcdisplay variants - table overview]]
