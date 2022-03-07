@@ -56,3 +56,4 @@ Options:
     --no-output-files   Do not write any data files
     -i, --info          Detailed instrument information
 </pre>
+
