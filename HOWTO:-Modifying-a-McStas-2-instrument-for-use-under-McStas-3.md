@@ -6,13 +6,19 @@ For examples of converted instruments please compare <a href="https://mcstas.org
 
 
 ### 3) Essential modifications of your instrument 
-- Any “flag” oriented DECLARE variable, i.e. things ala  
+- Any “flag” oriented DECLARE variable, i.e. things declared in 
+```
+DECLARE %{
+  int flag;
+%}
+```
+and later used in e.g. 
 ```
 EXTEND %{
   flag = SCATTERED;
 %}
 ```
-must be moved to be declared as a USERVAR, i.e. moved from DECLARE to USERVARS:
+must be moved from DECLARE to become a USERVAR, i.e. moved from DECLARE to USERVARS:
 ```
 USERVARS %{
   int flag;
