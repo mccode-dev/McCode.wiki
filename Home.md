@@ -29,7 +29,7 @@
 * [[How to use Eclipse with PyDev]]
 * [[Debugging the c-code]]
 * [[Variables and Scopes]]
-* [[Signing binaries Windows/macOS binaries]]
+* [[Signing Windows/macOS binaries]]
 
 ## For users & comp developers
 * [[McStas tutorial: simplified SANS instrument]]
