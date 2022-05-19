@@ -30,6 +30,7 @@
 * [[Debugging the c-code]]
 * [[Variables and Scopes]]
 * [[Signing Windows/macOS binaries]]
+* [[Parsing TRACE output for an "mcdisplay"]]
 
 ## For users & comp developers
 * [[McStas tutorial: simplified SANS instrument]]
