@@ -26,3 +26,5 @@ Is https://new-nightly.mccode.org what we want? Coverage?
 ## 8. Funding resources, in-kind resources
 Relevant, upcoming EU calls. Can we get e.g. the Americans, Swiss, UK and Japanese more involved?
 
+## 9. Extending and perfecting the sample suite
+Union vs. "monolithic" components. Can we find a way to avoid code duplication?
