@@ -28,3 +28,5 @@ Relevant, upcoming EU calls. Can we get e.g. the Americans, Swiss, UK and Japane
 
 ## 9. Extending and perfecting the sample suite
 Union vs. "monolithic" components. Can we find a way to avoid code duplication?
+
+## 10. Key software parts that need a work-over
