@@ -19,8 +19,8 @@ ln -s ~willend/McStas/mcstas/miniconda3/ McXtrace/mcxtrace/miniconda3
 export PATH=$HOME/McStas/mcstas/miniconda3/bin:$PATH
 ```
 * master branch: 
- * mcstas-2.x (`build_loc_2.x_tree`)
- * mcxtrace-1.x (`xbuild_loc_1.x_tree`) 
+  * mcstas-2.x (`build_loc_2.x_tree`)
+  * mcxtrace-1.x (`xbuild_loc_1.x_tree`) 
 * mccode-3 branch: mcstas-3.x (build_loc_3.x_tree) and mcxtrace-3.x (xbuild_loc_3.x_tree)
 * Can afterwards be loaded using e.g. $HOME/McStas/mcstas/3.x-dev/environment
 * Further cluster hints will be given at event
