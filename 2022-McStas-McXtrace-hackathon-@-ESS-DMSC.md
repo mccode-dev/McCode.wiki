@@ -1,6 +1,12 @@
 # Practical information:
 * Takes places November 7th-11th 2022
 * McXtrace team members arrive late monday afternoon, most ESS McStas members not present friday
+* Scheduled coffee breaks at 10, 14:30 daily
+* Dinner on Thursday
+* Morning SCRUMs, afternoon retrospectives
+* Board at https://github.com/orgs/McStasMcXtrace/projects/2
+
+# Build instructions etc.
 * Use login.esss.dk, then quarkcompile for builds
 ```
 git clone https://github.com/McStasMcXtrace/McCode.git
