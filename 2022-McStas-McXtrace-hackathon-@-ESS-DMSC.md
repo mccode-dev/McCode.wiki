@@ -25,4 +25,4 @@ export PATH=$HOME/McStas/mcstas/miniconda3/bin:$PATH
 
 # Compute
 * A100 GPU's plus CPU-nodes at ESS
-* If need be, supplemented by DTU infrastructure for those with VPN capability
+* If need be, supplemented by DTU infrastructure for those with VPN capability (refer to 2022 notes)
