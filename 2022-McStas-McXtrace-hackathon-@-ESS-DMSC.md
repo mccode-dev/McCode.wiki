@@ -24,7 +24,7 @@ export PATH=$HOME/McStas/mcstas/miniconda3/bin:$PATH
 * mccode-3 branch: 
   * mcstas-3.x (`build_loc_3.x_tree`)
   * mcxtrace-3.x (`xbuild_loc_3.x_tree`)
-* Can afterwards be loaded using e.g. $HOME/McStas/mcstas/3.x-dev/environment
+* Can afterwards be loaded using e.g. `$HOME/McStas/mcstas/3.x-dev/environment`
 * Further cluster hints will be given at event
 
 # Compute
