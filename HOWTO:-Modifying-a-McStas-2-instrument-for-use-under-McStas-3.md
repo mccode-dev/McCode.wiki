@@ -27,7 +27,7 @@ USERVARS %{
   -  DECLARE-based functions used in TRACE / EXTEND / WHEN will need a ```#pragma acc routine```  - if they are to be GPU-compatible.
      Any such function that uses e.g. rand01() inside must have a footprint that includes _class_particle* _particle for forwarding RNG information
 
-  - If instrument input-parameters are used in e.g. WHEN or EXTEND these must be called using INSTRUMENT_GETPAR(variablename) 
+  - If instrument input-parameters are used in EXTEND blocks these must be called using INSTRUMENT_GETPAR(variablename) 
     (Often these will be present as mcipvariablename in McStas 2)
 
   - If Monitor_nD instances are present that use user1, user2, user3, the names should be defined as strings in the COMPONENT instance, i.e.
