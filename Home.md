@@ -19,6 +19,7 @@
 * [[HOWTO: Modifying a McStas 2 instrument for use under McStas 3]]
 * [[HOWTO: Modifying a McStas 2 component for use under McStas 3]]
 * [[GPU Debugging tips]]
+* [[Using Union in McStas 3.x]]
 
 ## Developer guides
 * [[Developer literature]]
