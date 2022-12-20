@@ -1,4 +1,4 @@
-** Under construction **
+## Under construction
 
 Due to structural changes in the underlying McStas system between the McStas 2.x and 3.x series, all instruments using the Union subsystem need two new components added to work in McStas 3.x:
 
