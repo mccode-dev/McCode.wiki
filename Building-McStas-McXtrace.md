@@ -1,11 +1,11 @@
 <h2>Building McStas McXtrace</h2>
 
-* Check out a working copy of our git repo at https://github.com/McStasMcXtrace/McCode . (If you then check out the [mcstas-2.5-release](https://github.com/McStasMcXtrace/McCode/tree/mcstas-2.5-release) branch and build from that, you will get a build which is functionally the same as the released McStas 2.5)
-* Use the getdeps_ scripts for a good guess at needed build dependencies, but also have a look at the file BUILD_DEPS.TXT
+* Check out a working copy of our git repo at https://github.com/McStasMcXtrace/McCode . (If you then check out the [mcstas-3.2-release](https://github.com/McStasMcXtrace/McCode/tree/mcstas-3.2-release) branch and build from that, you will get a build which is functionally the same as the released McStas 3.2)
+* Use the `dependency-scripts/getdeps_` scripts for a good guess at needed build dependencies, but also have a look at the file BUILD_DEPS.TXT
 * Use one of the top-level build scripts to start a build, such as
 
 <pre>
-./build_macos_mcstas &lt;version&gt; [extra]
+./buildscripts/build_macos_mcstas &lt;version&gt; [extra]
 </pre>
 
 * ```<version>``` should be a lower-case versioning label, such as 2.6beta
