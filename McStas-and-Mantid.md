@@ -1,3 +1,6 @@
+# WARNING: Much information on this page is semi-outdated! Will be updated during the spring of 2023!! 
+
+
 # A note on the McStas Mantid integration
 
 # Table of Contents
