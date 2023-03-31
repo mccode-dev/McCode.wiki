@@ -112,144 +112,26 @@ McStas also supports event monitors defined by [OFF](https://en.wikipedia.org/wi
 
 
 ## McStas GUI
-Generating McStas event data for Mantid can be achieved from the McStas GUI `mcgui`. Below we show how to setup the simulation on Windows 7, OSX 10.12, and Ubuntu 16.04. For [McStas](http://mcstas.org/download) we use version 2.4.1. For [Mantid](http://download.mantidproject.org) use version 3.4 or later.
+Generating McStas event data for Mantid can be easily achieved from the McStas GUI `mcgui` run dialogue. For the easiest route to a functional NeXus file, please use McStas 3.3 or later [McStas](https://mcstas.org/download). For [Mantid](http://download.mantidproject.org) use version 3.4 or later.
 
-
- 
-
-
-1. Open the McStas configuration file. In `mcgui` go to: File -> Configuration
-2. Change the setting as shown in figures below:
-   * In the section `mcrun` select `mcrun --format=NeXus`
-   * In the section `mcplot` select `mcplot-pyqtgraph`
-   * In the section `mcdisplay` select `mcdisplay-pl --format=Mantid` (Windows) or `mcdisplay.pl --format=Mantid` (OSX or Ubuntu)
-   * In the section `C flags` select this line depending on your OS
-     * Windows: `-g -O2 -lm -DUSE_NEXUS -llibNeXus-0 -I "C:/Program Files (x86)/NeXus Data Format/include/nexus" -L "C:/Program Files (x86)/NeXus Data Format/lib/nexus"` 
-     * OS X: `-g -O2 -lm -DUSE_NEXUS -lNeXus -I/usr/local/include/nexus`
-     * Ubuntu: `-g -O2 -lm -DUSE_NEXUS -lNeXus` 
-
-
-<figure>
-<img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Win_config.png" height="495">
-<img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/OSX_config.png" height="495">
-<img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Ubuntu_config.png" height="495">
-<br>
-<figcaption><b>Figure 1:</b> McStas GUI configuration widget. Windows 7 (top left), OS X 10.12 (top right), Ubuntu 16.04 (bottom).</figcaption>
-</figure>
-
-<hr />
-
-
-In Fig. 1 the `mcgui` configuration widgets for Windows, Mac OS X, and Ubuntu are shown. Press `Save` to keep the configuration settings.
- 
-
-You should check your local installation if the above mentioned paths to libraries and header files are equal – otherwise modify accordingly to your laptop settings.
-
-3. Load instrument file:
-   * Download and use the latest version of [templateSANS_Mantid.inst](https://raw.githubusercontent.com/McStasMcXtrace/McCode/master/mcstas-comps/examples/templateSANS_Mantid.instr). Select `Open` and choose the downloaded instrument file.   
-4. Compile the instrument file: Simulation -> Compile Instrument
-5. Generate the IDF: Press `Run` in `mcgui`:
-   * In the section `Simulation/Trace` choose `Trace`
-   * In the section `Particle count` type `1`
-   * Run simulation: Press `Start`
-
-<figure>
-<img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/IDF_gen.png" height="500">
-<br>
-<figcaption><b>Figure 2:</b> McStas GUI for generating the IDF xml file for Mantid.</figcaption>
-</figure>
-
-<hr />
-
-
-A new file is written to disk: templateSANS_Mantid.instr.xml
-
-6. Run the McStas simulation: Press `Run` in `mcgui`:
-   * In the section `Simulation/Trace:` choose `Simulation`
-   * In the section `Particle count:` type `1E8`
-   * In the section `Output subdir(optional):` type `1E8`
-   * Run simulation: Press `Start`
-
-
-<figure>
-<img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Run_NeXus.png" height="450">
-<img src="https://github.com/McStasMcXtrace/McCode/blob/master/doc/Wiki/McStas_Mantid/Run_NeXus_output.png" height="450">
-<br>
-<figcaption><b>Figure 3:</b> McStas GUI run widget (top). McStas GUI simulation started (bottom).</figcaption>
-</figure>
-
-<hr />
-
-
-A new folder is written to disk `1E8` with two files: `mccode.h5` and `templateSANS_Mantid.instr`. Notice: NeXus files cannot be plotted from McStas.
-
+**Graphics missing**
 
 ## McStas CLI
-Generating McStas event data for Mantid can also be controlled from the terminal, using this command line interface (CLI). _Below we show how to setup the simulation for OSX 10.12 and Ubuntu 14.04. The procedure for Windows is similar._ For McStas we use version 2.4.1. 
+Generating McStas event data for Mantid can also be controlled from the terminal, using the command line interface (CLI) mcrun. Below we show how to setup the simulation for macOS 11-13 and Ubuntu 22.04. The procedure for Windows is similar. For McStas we use version 3.3. 
 
-
-
-
-### Mac OS X and Ubuntu
-1. Compile McStas instrument file
+### Unix/Linux/mac commandline 
+1. Compile McStas instrument file with NeXus support and generate an IDF:
 ```{r, engine='bash', count_lines}
-$ mcstas templateSANS_Mantid.instr --trace 
+$ mcrun -c --format=NeXus --IDF templateSANS_Mantid.instr lambda=6
 ```
+You may add ```--mpi=N``` in the above to parallelise via MPI.
 
-2. Generate the IDF for Mantid
+### Windows commandline
+1. Compile McStas instrument file with NeXus support and generate an IDF:
 ```{r, engine='bash', count_lines}
-$ mcdisplay.pl templateSANS_Mantid.instr --format=Mantid -n0
+C:\Users\jsmith mcrun -c --format=NeXus --IDF templateSANS_Mantid.instr lambda=6
 ```
-
-3. Generate the executable for Mac OS X
-```{r, engine='bash', count_lines}
-$ gcc -o templateSANS_Mantid.out templateSANS_Mantid.c -lm -DUSE_NEXUS -lNeXus -I/usr/local/include/nexus/
-```
-And for Ubuntu
-```{r, engine='bash', count_lines}
-$ gcc -o templateSANS_Mantid.out templateSANS_Mantid.c -lm -DUSE_NEXUS -lNeXus
-```
-
-4. Run the executable and use the default parameters 
-```{r, engine='bash', count_lines}
-$ ./templateSANS_Mantid.out --format=NeXus -d 1E8
-```
-
-### Windows
-1. Compile McStas instrument file
-```{r, engine='bash', count_lines}
-C:\Users\jsmith mcstas templateSANS_Mantid.instr --trace 
-```
-
-2. Generate the IDF for Mantid
-```{r, engine='bash', count_lines}
-C:\Users\jsmith mcdisplay-pl templateSANS_Mantid.instr --format=Mantid -n0
-```
-
-3. Generate the executable for Windows
-```{r, engine='bash', count_lines}
-c:\Users\jsmith gcc.exe -o templateSANS_Mantid.exe templateSANS_Mantid.c -lm -DUSE_NEXUS -llibNeXus-0 -L "C:\Program Files\NeXus Data Format\lib\nexus" -I "C:\Program Files\NeXus Data Format\include\nexus"
-```
-
-4. Run the executable for Windows
-```{r, engine='bash', count_lines}
-c:\Users\jsmith templateSANS_Mantid.exe --format=NeXus -d 01 
-```
-
-5. Generate the MPI executable for Windows
-```{r, engine='bash', count_lines}
-gcc.exe -o templateSANS_Mantid.exe templateSANS_Mantid.c -g -O2 -lm -DUSE_MPI -DUSE_NEXUS -llibNeXus-0 -L "C:\Program Files\NeXus Data Format\lib\nexus" -I "C:\Program Files\NeXus Data Format\include\nexus" -lmsmpi -I"C:\Program Files (x86)\Microsoft SDKs\MPI\Include" -L"C:\Program Files (x86)\Microsoft SDKs\MPI\Lib\x64"
-```
-
-6. Run the executable for Windows - method 1
-```{r, engine='bash', count_lines}
-c:\Users\jsmith mpiexec -np 2 templateSANS_Mantid.exe --format=NeXus -d 01_MPI 
-```
-
-7. Run the executable for Windows - method 2
-```{r, engine='bash', count_lines}
-c:\Users\jsmith mcrun templateSANS_Mantid.exe --mpi=2  --format=NeXus -d 02_MPI 
-```
+You may add ```--mpi=N``` in the above to parallelise via MPI.
 
 ## MantidPlot view of McStas event data
 Below we show how the simulated data from templateSANS_Mantid.instr can be viewed in Mantid by just using the Mantid GUI. Use Mantid version 3.4 or later. 
@@ -354,91 +236,7 @@ Figure 8 below shows the resulting reduced data I(q) for running two simulations
 
 
 ## Install NeXus
-In order for McStas to produce Mantid readable output, NeXus needs to be installed.
-
-#### Windows
-The latest binary NeXus installer for Windows can be found at the [McStas web site](http://downloads.mcstas.org/mcstas-2.4.1/windows/extras/). Download the NeXus file and follow the install instructions. 
-
-#### Mac OS X
-NeXus can be obtained from the Homebrew page. Installation is done from the command line.
-
-1. Open a browser and go to the webpage https://brew.sh. If brew is installed, then jump to item 3.
-2. Follow the install instructions. Type in a terminal:
-```{r, engine='bash', count_lines}
-$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-```
-3. Ensure homebrew is fully updated
-```{r, engine='bash', count_lines}
-$ brew update &&  brew update
-```
-5. Install hdf5
-```{r, engine='bash', count_lines}
-$ brew install hdf5
-```
-6. Build and install nexusformat via the Legacy “science” tap
-```{r, engine='bash', count_lines}
-$ brew install brewsci/science/nexusformat --build-from-source
-```
-
-#### Ubuntu 18.04 LTS
-NeXus can be installed from the command line. (NeXus for other Linux distributions are installed in a similar manner.)  
-
-1. Search for NeXus
-```{r, engine='bash', count_lines}
-$ apt-cache search libnexus
-```
-2. Install NeXus
-```{r, engine='bash', count_lines}
-$ sudo apt-get install libnexus0v5 libnexus0-dev
-```
-
-#### Ubuntu 20.04 LTS
-NeXus can be installed from the command line. (NeXus for other Linux distributions are installed in a similar manner.)  
-
-1. Search for NeXus
-```{r, engine='bash', count_lines}
-$ apt-cache search libnexus
-```
-2. Install NeXus
-```{r, engine='bash', count_lines}
-$ apt-get install libnexus1 libnexus-dev
-```
-3. To generate Mantid-oriented output from McStas, use mcrun --format=NeXus and compile with 
-```
-CFLAGS="-g -O2 -lm -DUSE_NEXUS -l NeXus -I/usr/include/nexus"
-```
-
-#### From source code
-Optionally you may download the NeXus source code (https://github.com/nexusformat/code) and compile the library locally.
-
-1. Clone nexus code
-```{r, engine='bash', count_lines}
-$ git clone https://github.com/nexusformat/code.git
-```
-
-2. Build nexus code 
-```{r, engine='bash', count_lines}
-$ cd code/
-$ mkdir Build_01
-$ cd Build_01/
-$ cmake ..
-$ make 
-```
-
-3. Use compiler flags -L and -I
-
-E.g. on a Mac:
-
-```{r, engine='bash', count_lines}
-$ mcstas ISIS_SANS2d_Mantid.instr --trace
-$ mcdisplay.pl ISIS_SANS2d_Mantid.instr --format=Mantid -n0
-
-$ mpicc.gcc-clang -o ISIS_SANS2d_Mantid.out ISIS_SANS2d_Mantid.c -lm -DUSE_MPI -DUSE_NEXUS -lNeXus -L/Users/your_name/nexus/code/Build_01/src -I/Users/your_name/nexus/code/Build_01/include
-
-$ time mpirun -np 2 ./ISIS_SANS2d_Mantid.out --format=NeXus -d 1E7_SANS2D --ncount=1E7
-```
-
-
+In order for McStas to produce Mantid readable output, NeXus needs to be installed. If you are using McStas 3.3 and later, NeXus should have been automatically installed as a dependency or come bundled in the package.
 
 ##  References
 [1] Nielsen, T.R.;  Markvardsen, A.J. and Willendrup, P. "_McStas and Mantid integration_". Journal of Neutron Research, vol. 18, no. 2-3, pp. 79-92, 2015. http://content.iospress.com/articles/journal-of-neutron-research/jnr026
