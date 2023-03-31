@@ -44,6 +44,8 @@ Generating McStas event data for Mantid is slightly different from running a sta
 2. Compile the McStas c code. Remember to link correctly to NeXus libraries.
 3. Run McStas simulation with the NeXus flag "on" to produce event data for Mantid.
 
+**As of McStas 3.3 the above procedure is much easier, as NeXus libraries are included and mcrun and mcgui may automatically generate NeXus output.**
+
 Step 1 will generate an xml file for Mantid with a description of the instrument geometry known as the Instrument Definition File (IDF). The IDF is used for time-of-flight (TOF) conversions in Mantid. Importantly, the IDF requires a unique Detector ID for each detector pixel, which are used to link neutron events with detector pixels. Step 2 is used to make sure your McStas simulation can produce a NeXus file as output. Step 3 is used to run the McStas simulation and ask for a NeXus file as output of the simulation, as opposed to several ascii files, which is the default setup in McStas.
 
 The McStas graphical user interface (GUI) is named `mcgui`. Below we show how to configure `mcgui` such that McStas event data for Mantid can easily be performed from the McStas GUI. Step 2 and 3 depend on your computers operating system (OS), as we show below. 
