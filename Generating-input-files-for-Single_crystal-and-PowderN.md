@@ -15,7 +15,7 @@ cif2hkl --xtal --mode NUC -o MnO_Fm-3m.hkl MnO_Fm-3m.cif
 (The "--xtal" or "-x" parameter will lists all reflections, including equivalent ones with signed (h k l) indexes, as needed by Single_crystal. Please note that the hkl sorted with respect to increasing length of the scattering vector.)
 
 
-Please note that specifying -o output file will only work if it occurs *before* the input CIF file on the command line!
+Please note that specifying `-o output file` will only work if it occurs *before* the input CIF file on the command line!
 
 The crystallographic input-files distributed with McStas are typically found in either .laz powder-format (e.g. [http://www.mcstas.org/download/components/data/Si.laz Si.laz] as example) or .lau single-crystal-format (e.g. [http://www.mcstas.org/download/components/data/YBaCuO.lau YBaCuO.lau]) that content-wise are close to what one would get from the above cif2hkl example runs, but with different order of the columns in the reflection lists.
 
