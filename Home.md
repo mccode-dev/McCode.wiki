@@ -12,6 +12,7 @@
 * [[How McStas/McXtrace works overview]]
 * [[Known issues and FAQ's]]
 * [[Access to the code tree]]
+* [[McStas sample functionality matrix]]
 
 ## Migrating from McStas 2.x to 3.x (and McXtrace 1.x to 3.x)
 * [[Overview of differences in "classic McStas McXtrace" and the 3.x versions]]
