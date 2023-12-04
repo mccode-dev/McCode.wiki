@@ -8,8 +8,9 @@ URL <https://confluence.esss.lu.se/display/MCSTAS/McStas+sample+model+functiona
 Status of the McStas sample components, relevant for McStas 2.7 and 3.0
 (Released December 2020)
 
-<small>
+
 <table>
+<small>
 <colgroup>
 <col style="width: 2%" />
 <col style="width: 17%" />
@@ -460,5 +461,6 @@ href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Large-s
 <td></td>
 </tr>
 </tbody>
-</table>
 </small>
+</table>
+
