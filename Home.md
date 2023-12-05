@@ -1,5 +1,7 @@
 # Welcome to the McCode wiki!
 
+[![mcstas-basictest](https://github.com/McStasMcXtrace/McCode/actions/workflows/mcstas-basictest.yml/badge.svg)](https://github.com/McStasMcXtrace/McCode/actions/workflows/mcstas-basictest.yml)[![mcxtrace-basictest](https://github.com/McStasMcXtrace/McCode/actions/workflows/mcxtrace-basictest.yml/badge.svg)](https://github.com/McStasMcXtrace/McCode/actions/workflows/mcxtrace-basictest.yml)
+
 ## McStas website and mailinglist
 * [Official McStas website](https://mcstas.org)
 * [McStas user mailinglist](https://mailman2.mcstas.org/mailman/listinfo/mcstas-users)
