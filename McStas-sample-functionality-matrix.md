@@ -5,7 +5,7 @@
 (Original master version was available at the
 URL <https://confluence.esss.lu.se/display/MCSTAS/McStas+sample+model+functionality-matrix> )
 
-Status of the McStas sample components, relevant for McStas 2.7 and 3.0
+Status of McStas sample components relevant for McStas 3.4
 (Released December 2020)
 
 
