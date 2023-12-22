@@ -6,7 +6,7 @@
 URL <https://confluence.esss.lu.se/display/MCSTAS/McStas+sample+model+functionality-matrix> )
 
 Status of McStas sample components relevant for McStas 3.4
-(Released December 2020)
+(Released September 2023)
 
 
 <table>
