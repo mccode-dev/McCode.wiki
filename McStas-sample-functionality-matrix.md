@@ -249,7 +249,7 @@ href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Diffrac
 href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Imaging">imaging</a> </td>
 </tr>
 <tr class="odd">
-<td>21</td>
+<td>19</td>
 <td><p>"Magnetic single crystal"</p>
 <p><em><a href="mailto:udby@nbi.dk">Linda Udby</a> KU, + <a
 href="mailto:erkn@fysik.dtu.dk">Erik Knudsen</a>, DTU</em></p></td>
@@ -260,14 +260,14 @@ href="https://github.com/McStasMcXtrace/McCode/wiki/Single-crystal---and-generat
 href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Diffraction">diffraction</a></td>
 </tr>
 <tr class="even">
-<td>22</td>
+<td>20</td>
 <td>"Specular reflectometry"</td>
 <td>Use a reflectivity-curve with e.g. Mirror.comp</td>
 <td><a
 href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Large-scale+Structures">Reflectometry</a>  </td>
 </tr>
 <tr class="odd">
-<td>19</td>
+<td>21</td>
 <td><p><strong>Below this line not yet</strong></p>
 <p><strong>available in repo</strong></p></td>
 <td><p><strong>Below this line not yet</strong></p>
@@ -276,7 +276,7 @@ href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Large-s
 <p><strong>available in repo</strong></p></td>
 </tr>
 <tr class="even">
-<td>20</td>
+<td>22</td>
 <td><p>"Polycrystal"</p>
 <p><em><a href="mailto:alcer@fysik.dtu.dk">Alberto Cereser</a> + <a
 href="mailto:erkn@fysik.dtu.dk">Erik Knudsen</a>, DTU
