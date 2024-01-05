@@ -20,18 +20,7 @@ Status of McStas sample components relevant for McStas 3.4
 <p><strong>description</strong></p></th>
 <th><p><strong>Main use</strong></p>
 <p><strong>areas</strong></p></th>
-<th><p><strong>Incoherent</strong></p>
-<p><strong>scattering</strong></p></th>
-<th><strong>Absorption</strong></th>
-<th><p><strong>Bragg or other</strong></p>
-<p><strong>elastic scattering</strong></p>
-<p><strong>(type)</strong></p></th>
-<th><p><strong>Inelastic scattering</strong></p>
-<p><strong>(type)</strong></p></th>
-<th><p><strong>Multiple</strong></p>
-<p><strong>scattering</strong></p></th>
-<th><p><strong>Non-trivial</strong></p>
-<p><strong>sample geometry</strong></p></th>
+</th>
 </tr>
 </thead>
 <tbody>
