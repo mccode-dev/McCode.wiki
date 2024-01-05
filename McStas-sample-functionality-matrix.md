@@ -262,8 +262,8 @@ href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Diffrac
 </tr>
 <tr class="even">
 <td>20</td>
-<td>"Specular reflectometry"</td>
-<td>Use a reflectivity-curve with e.g. Mirror.comp</td>
+<td>"Specular reflectometry" (via <a href="https://www.mcstas.org/download/components/optics/Mirror.html">Mirror.comp<a>)</td>
+<td>Use a reflectivity-curve with e.g. <a href="https://www.mcstas.org/download/components/optics/Mirror.html">Mirror.comp<a></td>
 <td><a
 href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Large-scale+Structures">Reflectometry</a>  </td>
 </tr>
