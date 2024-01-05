@@ -252,8 +252,6 @@ href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Imaging
 <p><strong>available in repo</strong></p></td>
 <td><p><strong>Below this line not yet</strong></p>
 <p><strong>available in repo</strong></p></td>
-<td><p><strong>Below this line not yet</strong></p>
-<p><strong>available in repo</strong></p></td>
 </tr>
 <tr class="even">
 <td>20</td>
