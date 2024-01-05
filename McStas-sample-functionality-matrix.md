@@ -63,13 +63,6 @@ href="https://github.com/McStasMcXtrace/McCode/wiki/Single-crystal---and-generat
 href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Diffraction">diffraction</a>,
 <a
 href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Imaging">imaging</a> </td>
-<td></td>
-<td></td>
-<td><p>(Debye-</p>
-<p>Scherrer cones)</p></td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 <tr class="even">
 <td>4</td>
@@ -83,13 +76,6 @@ HZB</em></a></p></td>
 href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Diffraction">diffraction</a>,
 (future: <a
 href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Imaging">imaging</a>)</td>
-<td></td>
-<td></td>
-<td><p>(Debye-</p>
-<p>Scherrer cones)</p></td>
-<td>/</td>
-<td></td>
-<td></td>
 </tr>
 <tr class="odd">
 <td>5</td>
@@ -104,12 +90,6 @@ href="https://github.com/McStasMcXtrace/McCode/wiki/Single-crystal---and-generat
 <p>variation</p></td>
 <td>Single crystal and MX <a
 href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Diffraction">diffraction</a></td>
-<td></td>
-<td></td>
-<td>(Bragg spots)</td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 <tr class="even">
 <td>6</td>
@@ -126,12 +106,6 @@ KU</em></a></p></td>
 <p>models, defined per-component...</p></td>
 <td><a
 href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Large-scale+Structures">SANS</a></td>
-<td></td>
-<td></td>
-<td>" " - SANS</td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 <tr class="odd">
 <td>7</td>
@@ -145,13 +119,6 @@ Frielinghaus, FZJ/JCNS</em></a></p></td>
 <p>set for SANS</p></td>
 <td><a
 href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Large-scale+Structures">SANS</a> </td>
-<td></td>
-<td></td>
-<td>" " - SANS</td>
-<td></td>
-<td><p>up to</p>
-<p>10 orders</p></td>
-<td></td>
 </tr>
 <tr class="even">
 <td>8</td>
@@ -161,13 +128,6 @@ href="https://github.com/McStasMcXtrace/McCode/blob/master/mcstas-comps/samples/
 <td>"Any" model from SASview / SASmodels</td>
 <td><a
 href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Large-scale+Structures">SANS</a> </td>
-<td></td>
-<td></td>
-<td>" " - SANS</td>
-<td></td>
-<td><p>at this</p>
-<p>point</p></td>
-<td></td>
 </tr>
 <tr class="odd">
 <td>9</td>
@@ -179,13 +139,6 @@ STFC</em></a></p></td>
 incoherent background</td>
 <td><a
 href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Large-scale+Structures">Reflectometry</a></td>
-<td></td>
-<td></td>
-<td><p>" " - Reflectivity</p>
-<p>curve</p></td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 <tr class="even">
 <td>10</td>
@@ -197,13 +150,6 @@ href="mailto:lefmann@nbi.dk">Kim Lefmann</a></em></td>
 <p>phonon in FCC lattice</p></td>
 <td><p>Inelastic scattering</p>
 <p>phonons</p></td>
-<td></td>
-<td></td>
-<td></td>
-<td><p>(phonon, at this</p>
-<p>point FCC lattice only)</p></td>
-<td></td>
-<td></td>
 </tr>
 <tr class="odd">
 <td>11</td>
@@ -220,14 +166,6 @@ scattering</a>, <a
 href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Diffraction">diffraction</a>,</p>
 <p>isotropic materials, <a
 href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Imaging">imaging</a> </p></td>
-<td></td>
-<td></td>
-<td><p>(Debye-</p>
-<p>Scherrer cones)</p></td>
-<td><p>isotropic inelastic</p>
-<p>scattering</p></td>
-<td></td>
-<td></td>
 </tr>
 <tr class="even">
 <td>12</td>
@@ -237,13 +175,6 @@ href="http://www.mcstas.org/download/components/samples/Res_sample.html">Res_sam
 <td><p>Resolution-oriented</p>
 <p>sample component</p></td>
 <td>Generic</td>
-<td>" "</td>
-<td></td>
-<td></td>
-<td><p>" " flat, isotropic inelastic</p>
-<p>scattering</p></td>
-<td></td>
-<td></td>
 </tr>
 <tr class="odd">
 <td>13</td>
@@ -254,13 +185,6 @@ href="mailto:lefmann@nbi.dk">Kim Lefmann</a></em></td>
 <td><p>Idem Res_sample, with TOF</p>
 <p>support</p></td>
 <td>Generic</td>
-<td>" "</td>
-<td></td>
-<td></td>
-<td><p>" " flat, isotropic inelastic</p>
-<p>scattering</p></td>
-<td></td>
-<td></td>
 </tr>
 <tr class="even">
 <td>14</td>
@@ -274,12 +198,6 @@ SNS/ORNL</em></p></td>
 <td><a
 href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Spectroscopy">Inelastic
 scattering</a></td>
-<td></td>
-<td></td>
-<td>" "</td>
-<td>" "</td>
-<td></td>
-<td></td>
 </tr>
 <tr class="odd">
 <td>15</td>
@@ -291,12 +209,6 @@ ESS</a></p></td>
 <td>A set of components that allows to build a complex sample/sample
 environment from basic geometries and physics/material properties</td>
 <td>Generic</td>
-<td></td>
-<td></td>
-<td>Single crystalline or Powder crystalline</td>
-<td>( - single acoustic phonon being included 2018)</td>
-<td></td>
-<td>( - if built from cylinders, spheres, boxes, ...)</td>
 </tr>
 <tr class="even">
 <td>16</td>
@@ -310,12 +222,6 @@ and <a
 href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Spectroscopy">inelastic</a></p>
 <p>experiments with</p>
 <p>crystals</p></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td>?¿?</td>
 </tr>
 <tr class="odd">
 <td>17</td>
@@ -325,13 +231,6 @@ href="https://github.com/McStasMcXtrace/McCode/blob/master/mcstas-comps/samples/
 href="mailto:lefmann@nbi.dk">Kim Lefmann</a></em></td>
 <td>FM / AFM magnon in BCC lattice</td>
 <td>Inelastic scattering magnon</td>
-<td></td>
-<td></td>
-<td></td>
-<td><p>(magnon, at this</p>
-<p>point BCC lattice only)</p></td>
-<td></td>
-<td></td>
 </tr>
 <tr class="even">
 <td>18</td>
@@ -344,12 +243,6 @@ scattering</td>
 href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Diffraction">diffraction</a>,
 <a
 href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Imaging">imaging</a> </td>
-<td></td>
-<td></td>
-<td></td>
-<td>(in an isotropic form)</td>
-<td></td>
-<td></td>
 </tr>
 <tr class="odd">
 <td>19</td>
