@@ -1,6 +1,8 @@
 # McStas sample model functionality-matrix
 
-# <img src="https://publicdomainvectors.org/photos/ryanlerch_Workman_Ahead_Roadsign.png" width=100> **!! Dec '23-Jan '24 RECONSTRUCTION in progress!!** <img src="https://publicdomainvectors.org/photos/ryanlerch_Workman_Ahead_Roadsign.png" width=100>
+<img src="https://publicdomainvectors.org/photos/ryanlerch_Workman_Ahead_Roadsign.png" width=100> 
+# **!! Dec '23-Jan '24 RECONSTRUCTION in progress!!** 
+<img src="https://publicdomainvectors.org/photos/ryanlerch_Workman_Ahead_Roadsign.png" width=100>
 
 (Original master version was available at the
 URL <https://confluence.esss.lu.se/display/MCSTAS/McStas+sample+model+functionality-matrix> )
