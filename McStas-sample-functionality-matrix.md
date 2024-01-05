@@ -2,7 +2,7 @@
 
 <img src="https://publicdomainvectors.org/photos/ryanlerch_Workman_Ahead_Roadsign.png" width=100> 
 
-# **!! Dec '23-Jan '24 RECONSTRUCTION in progress!! ** 
+# ** !! Dec '23-Jan '24 RECONSTRUCTION in progress!! ** 
 
 <img src="https://publicdomainvectors.org/photos/ryanlerch_Workman_Ahead_Roadsign.png" width=100>
 
@@ -249,6 +249,24 @@ href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Diffrac
 href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Imaging">imaging</a> </td>
 </tr>
 <tr class="odd">
+<td>21</td>
+<td><p>"Magnetic single crystal"</p>
+<p><em><a href="mailto:udby@nbi.dk">Linda Udby</a> KU, + <a
+href="mailto:erkn@fysik.dtu.dk">Erik Knudsen</a>, DTU</em></p></td>
+<td><p>Bragg spots from lattice ala Single_crystal</p>
+<p>plus magnetic lattice. Tabular input (<a
+href="https://github.com/McStasMcXtrace/McCode/wiki/Single-crystal---and-generating-its-input">lau</a>)</p></td>
+<td>Single crystal magnetic <a
+href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Diffraction">diffraction</a></td>
+</tr>
+<tr class="even">
+<td>22</td>
+<td>"Specular reflectometry"</td>
+<td>Use a reflectivity-curve with e.g. Mirror.comp</td>
+<td><a
+href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Large-scale+Structures">Reflectometry</a>  </td>
+</tr>
+<tr class="odd">
 <td>19</td>
 <td><p><strong>Below this line not yet</strong></p>
 <p><strong>available in repo</strong></p></td>
@@ -269,24 +287,6 @@ Physics</em></p></td>
 href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Diffraction">diffraction</a>
 / <a
 href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Imaging">imaging</a> </td>
-</tr>
-<tr class="odd">
-<td>21</td>
-<td><p>"Magnetic single crystal"</p>
-<p><em><a href="mailto:udby@nbi.dk">Linda Udby</a> KU, + <a
-href="mailto:erkn@fysik.dtu.dk">Erik Knudsen</a>, DTU</em></p></td>
-<td><p>Bragg spots from lattice ala Single_crystal</p>
-<p>plus magnetic lattice. Tabular input (<a
-href="https://github.com/McStasMcXtrace/McCode/wiki/Single-crystal---and-generating-its-input">lau</a>)</p></td>
-<td>Single crystal magnetic <a
-href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Diffraction">diffraction</a></td>
-</tr>
-<tr class="even">
-<td>22</td>
-<td>"Specular reflectometry"</td>
-<td>Use a reflectivity-curve with e.g. Mirror.comp</td>
-<td><a
-href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Large-scale+Structures">Reflectometry</a>  </td>
 </tr>
 </tbody>
 </small>
