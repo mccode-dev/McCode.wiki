@@ -277,12 +277,6 @@ Physics</em></p></td>
 href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Diffraction">diffraction</a>
 / <a
 href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Imaging">imaging</a> </td>
-<td></td>
-<td></td>
-<td>(Bragg spots)</td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 <tr class="odd">
 <td>21</td>
@@ -294,12 +288,6 @@ href="mailto:erkn@fysik.dtu.dk">Erik Knudsen</a>, DTU</em></p></td>
 href="https://github.com/McStasMcXtrace/McCode/wiki/Single-crystal---and-generating-its-input">lau</a>)</p></td>
 <td>Single crystal magnetic <a
 href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Diffraction">diffraction</a></td>
-<td></td>
-<td></td>
-<td>(Bragg spots)</td>
-<td></td>
-<td></td>
-<td>/ ?¿?</td>
 </tr>
 <tr class="even">
 <td>22</td>
@@ -307,13 +295,6 @@ href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Diffrac
 <td>Use a reflectivity-curve with e.g. Mirror.comp</td>
 <td><a
 href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Large-scale+Structures">Reflectometry</a>  </td>
-<td></td>
-<td></td>
-<td><p>" " - Reflectivity</p>
-<p>curve</p></td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 </tbody>
 </small>
