@@ -239,7 +239,7 @@ href="mailto:lefmann@nbi.dk">Kim Lefmann</a></em></td>
 <tr class="even">
 <td>18</td>
 <td><a
-href="https://github.com/mctools/ncrystal/blob/master/ncrystal_mcstas/NCrystal_sample.comp">NCrystal_sample</a><br />
+href="https://www.mcstas.org/download/components/contrib/NCrystal_sample.html">NCrystal_sample</a><br />
 <a href="mailto:xcai@dtu.dk">Xiao Xiao Cai, DTU Nutech/ESS</a></td>
 <td>Single crystal and powder diffraction, with isotropic inelastic
 scattering</td>
