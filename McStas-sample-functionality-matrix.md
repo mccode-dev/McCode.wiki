@@ -11,18 +11,6 @@ Status of McStas sample components relevant for McStas 3.4
 
 <table>
 <small>
-<colgroup>
-<col style="width: 2%" />
-<col style="width: 17%" />
-<col style="width: 12%" />
-<col style="width: 11%" />
-<col style="width: 9%" />
-<col style="width: 9%" />
-<col style="width: 9%" />
-<col style="width: 10%" />
-<col style="width: 8%" />
-<col style="width: 8%" />
-</colgroup>
 <thead>
 <tr class="header">
 <th></th>
