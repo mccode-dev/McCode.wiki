@@ -250,7 +250,8 @@ href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Imaging
 </tr>
 <tr class="odd">
 <td>19</td>
-<td><p>"Magnetic single crystal"</p>
+<td><p><a
+href="http://www.mcstas.org/download/components/samples/Single_magnetic_crystal.html">Single_magnetic_crystal</a></p>
 <p><em><a href="mailto:udby@nbi.dk">Linda Udby</a> KU, + <a
 href="mailto:erkn@fysik.dtu.dk">Erik Knudsen</a>, DTU</em></p></td>
 <td><p>Bragg spots from lattice ala Single_crystal</p>
