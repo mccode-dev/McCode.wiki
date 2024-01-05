@@ -36,12 +36,6 @@ team</em></a></p></td>
 <p>scatterer</p></td>
 <td>Generic, <a
 href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Imaging">imaging</a></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 <tr class="even">
 <td>2</td>
@@ -54,15 +48,6 @@ Lefmann</em></p></td>
 <td><p>Quasi-elastic</p>
 <p>scattering,</p>
 <p>backscattering</p></td>
-<td></td>
-<td></td>
-<td></td>
-<td><p>/</p>
-<p>(Quasielastic</p>
-<p>broadening + tunnel peaks)</p></td>
-<td><p>( analytic</p>
-<p>approach)</p></td>
-<td></td>
 </tr>
 <tr class="odd">
 <td>3</td>
