@@ -19,7 +19,7 @@ Scientists often imagine an idealized vision of their instrument. As a computer 
 
 Each component has a unique "name" in addition to its "type", and the words in the sketch refer to the type. The numbers in parenthesis indicate the relative distances between components.
 
-![Sketch of a simplified SANS instrument](https://github.com/McStasMcXtrace/McCode/blob/master/doc/tutorial_SANS/tut_01.png)
+![Sketch of a simplified SANS instrument](https://github.com/McStasMcXtrace/McCode/blob/main/doc/tutorial_SANS/tut_01.png)
 
 #### Inserting components
 
