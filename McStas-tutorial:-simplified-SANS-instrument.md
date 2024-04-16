@@ -80,7 +80,7 @@ Debugging mcstas instruments takes place by pressing "Run" and then seeing what 
 
 If you get errors simulating, or if nothing happens when you click Plot, then refer to the tested example above.
 
-* In the mcgui main window, click "Run...". A dialog box will open. Set the number of neutrons to 10000000 (10^8). Click "Start".
+* In the mcgui main window, click "Run...". A dialog box will open. Set the number of neutrons to 100000000 (10^8). Click "Start".
 
 * After some time you will see that the simulation has completed. 
 
