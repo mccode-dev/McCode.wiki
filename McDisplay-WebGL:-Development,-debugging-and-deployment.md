@@ -1,4 +1,4 @@
-## Development
+## Development/Debugging
 Open McCode/tools/Python/mcdisplay/webgl in an IDE, VSCode is recommended. 
 
 You can test webgl without going through mcgui(saving time) by doing the following:
