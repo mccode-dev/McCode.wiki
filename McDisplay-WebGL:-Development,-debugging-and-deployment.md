@@ -1,3 +1,5 @@
+The following is about the React + ThreeJS based solution for visualising instruments.
+
 ## Development/Debugging
 Open McCode/tools/Python/mcdisplay/webgl in an IDE, VSCode is recommended. 
 
