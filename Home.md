@@ -35,6 +35,7 @@
 * [[Variables and Scopes]]
 * [[Signing Windows/macOS binaries]]
 * [[Parsing TRACE output for an "mcdisplay"]]
+* [[McDisplay WebGL: Development and deployment]]
 
 ## For users & comp developers
 * [[McStas tutorial: simplified SANS instrument]]
