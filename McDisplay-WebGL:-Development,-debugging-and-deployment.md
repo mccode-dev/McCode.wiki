@@ -4,7 +4,7 @@ The following is about the React + ThreeJS based solution for visualising instru
 Open McCode/tools/Python/mcdisplay/webgl in an IDE, VSCode is recommended. 
 
 You can test webgl without going through mcgui(saving time) by doing the following:
-1. You will need instrument.json and particles.json, get these by using mcgui to run the trace for the instrument and find them in the directory you used. Then copy instrument.json and particles.json into McCode/tools/Python/mcdisplay/webgl. 
+1. You will need instrument.json and particles.json, get these by using mcgui to run the trace for the instrument and find them in the directory you used. Then copy instrument.json and particles.json into McCode/tools/Python/mcdisplay/webgl. Do not commit instrument.json and particles.json.
 2. To run code use the command "npm run dev" in the terminal. This will open a localhost in the browser, use developer tools for debugging.
 
 
