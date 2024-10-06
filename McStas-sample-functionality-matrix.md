@@ -2,7 +2,7 @@
 
 <img src="https://publicdomainvectors.org/photos/ryanlerch_Workman_Ahead_Roadsign.png" width=50> **2024 update in progress** <img src="https://publicdomainvectors.org/photos/ryanlerch_Workman_Ahead_Roadsign.png" width=50>
 
-(Original master version was available at the
+( Original master version was available at the
 URL <https://confluence.esss.lu.se/display/MCSTAS/McStas+sample+model+functionality-matrix> )
 
 Status of McStas sample components relevant for McStas 3.4
