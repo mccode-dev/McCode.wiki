@@ -1,10 +1,10 @@
 # McStas sample model functionality-matrix
 
-<img src="https://publicdomainvectors.org/photos/ryanlerch_Workman_Ahead_Roadsign.png" width=100> 
+<img src="https://publicdomainvectors.org/photos/ryanlerch_Workman_Ahead_Roadsign.png" width=50> 
 
-# !! Spring '24 RECONSTRUCTION in progress !! 
+# !! 2024 update in progress !! 
 
-<img src="https://publicdomainvectors.org/photos/ryanlerch_Workman_Ahead_Roadsign.png" width=100>
+<img src="https://publicdomainvectors.org/photos/ryanlerch_Workman_Ahead_Roadsign.png" width=50>
 
 (Original master version was available at the
 URL <https://confluence.esss.lu.se/display/MCSTAS/McStas+sample+model+functionality-matrix> )
