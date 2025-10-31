@@ -33,8 +33,7 @@ href="https://www.mcstas.org/download/components/samples/Incoherent.html">Incohe
 team</em></a></p></td>
 <td><p>Simple incoherent</p>
 <p>scatterer</p></td>
-<td>Generic, <a
-href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Imaging">imaging</a></td>
+<td>Generic, imaging</td>
 </tr>
 <tr class="even">
 <td>2</td>
@@ -58,10 +57,8 @@ href="mailto:pkwi@fysik.dtu.dk">Peter Willendrup</a></em></p></td>
 <p>tabular input (<a
 href="https://github.com/McStasMcXtrace/McCode/wiki/Single-crystal---and-generating-its-input">lau</a>
 / laz)</p></td>
-<td>Powder <a
-href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Diffraction">diffraction</a>,
-<a
-href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Imaging">imaging</a> </td>
+<td>Powder diffraction,
+imaging </td>
 </tr>
 <tr class="even">
 <td>4</td>
@@ -71,10 +68,8 @@ href="https://www.mcstas.org/download/components/contrib/Sample_nxs.html">Sample
 HZB</em></a></p></td>
 <td><p>Debye-scherrer cones,</p>
 <p>unit-cell / atom input list</p></td>
-<td>Powder <a
-href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Diffraction">diffraction</a>,
-(future: <a
-href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Imaging">imaging</a>)</td>
+<td>Powder diffraction,
+(future: imaging)</td>
 </tr>
 <tr class="odd">
 <td>5</td>
@@ -87,8 +82,7 @@ href="https://github.com/McStasMcXtrace/McCode/wiki/Single-crystal---and-generat
 "Perfect imperfect"</p>
 <p>single crystal with mosaicity / lattice</p>
 <p>variation</p></td>
-<td>Single crystal and MX <a
-href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Diffraction">diffraction</a></td>
+<td>Single crystal and MX diffraction</td>
 </tr>
 <tr class="even">
 <td>6</td>
@@ -138,8 +132,7 @@ href="https://www.mcstas.org/download/components/contrib/Multilayer_Sample.html"
 STFC</em></a></p></td>
 <td>Multilayer-sample (additions of phase via matrix-formalism) with
 incoherent background</td>
-<td><a
-href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Large-scale+Structures">Reflectometry</a></td>
+<td>Reflectometry</td>
 </tr>
 <tr class="even">
 <td>10</td>
@@ -163,10 +156,8 @@ href="mailto:farhi@ill.fr">Emmanuel Farhi</a></em></p></td>
 <p>(liquids, powders etc.)</p></td>
 <td><p><a
 href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Spectroscopy">Inelastic
-scattering</a>, <a
-href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Diffraction">diffraction</a>,</p>
-<p>isotropic materials, <a
-href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Imaging">imaging</a> </p></td>
+scattering</a>, diffraction,</p>
+<p>isotropic materials, imaging </p></td>
 </tr>
 <tr class="even">
 <td>12</td>
@@ -240,10 +231,8 @@ href="https://www.mcstas.org/download/components/contrib/NCrystal_sample.html">N
 <a href="mailto:xcai@dtu.dk">Xiao Xiao Cai, DTU Nutech/ESS</a></td>
 <td>Single crystal and powder diffraction, with isotropic inelastic
 scattering</td>
-<td>Powder and Single_crystal <a
-href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Diffraction">diffraction</a>,
-<a
-href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Imaging">imaging</a> </td>
+<td>Powder and Single_crystal diffraction,
+imaging </td>
 </tr>
 <tr class="odd">
 <td>19</td>
@@ -254,15 +243,13 @@ href="mailto:erkn@fysik.dtu.dk">Erik Knudsen</a>, DTU</em></p></td>
 <td><p>Bragg spots from lattice ala Single_crystal</p>
 <p>plus magnetic lattice. Tabular input (<a
 href="https://github.com/McStasMcXtrace/McCode/wiki/Single-crystal---and-generating-its-input">lau</a>)</p></td>
-<td>Single crystal magnetic <a
-href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Diffraction">diffraction</a></td>
+<td>Single crystal magnetic diffraction</td>
 </tr>
 <tr class="even">
 <td>20</td>
 <td>"Specular reflectometry" (via <a href="https://www.mcstas.org/download/components/optics/Mirror.html">Mirror.comp<a>)</td>
 <td>Use a reflectivity-curve with e.g. <a href="https://www.mcstas.org/download/components/optics/Mirror.html">Mirror.comp<a></td>
-<td><a
-href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Large-scale+Structures">Reflectometry</a>  </td>
+<td>Reflectometry</td>
 </tr>
 <tr class="odd">
 <td>21</td>
@@ -281,10 +268,8 @@ href="mailto:erkn@fysik.dtu.dk">Erik Knudsen</a>, DTU
 Physics</em></p></td>
 <td><p>Engineering-diffraction / imaging oriented</p>
 <p>multigrain sample</p></td>
-<td>Engineering-<a
-href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Diffraction">diffraction</a>
-/ <a
-href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Imaging">imaging</a> </td>
+<td>Engineering-diffraction
+/ imaging </td>
 </tr>
 </tbody>
 </small>
