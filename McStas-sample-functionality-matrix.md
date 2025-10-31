@@ -97,8 +97,7 @@ and</em></p>
 KU</em></a></p></td>
 <td><p>Hard spheres in thin solution and other</p>
 <p>models, defined per-component...</p></td>
-<td><a
-href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Large-scale+Structures">SANS</a></td>
+<td>SANS</td>
 </tr>
 <tr class="odd">
 <td>7</td>
@@ -112,8 +111,7 @@ href="https://www.mcstas.org/download/components/contrib/GISANS_sample.html>GISA
 Frielinghaus, FZJ/JCNS</em></a></p></td>
 <td><p>Experimentally-benchmarked model</p>
 <p>set for SANS</p></td>
-<td><a
-href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Large-scale+Structures">SANS</a> </td>
+<td>SANS </td>
 </tr>
 <tr class="even">
 <td>8</td>
@@ -121,8 +119,7 @@ href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Large-s
 href="https://github.com/McStasMcXtrace/McCode/blob/master/mcstas-comps/samples/SasView_model.comp.Template">SASview_models</a> <br />
 <a href="mailto:mcstas-users@mcstas.org"><em>McStas team</em></a></td>
 <td>"Any" model from SASview / SASmodels</td>
-<td><a
-href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Large-scale+Structures">SANS</a> </td>
+<td>SANS </td>
 </tr>
 <tr class="odd">
 <td>9</td>
@@ -154,9 +151,7 @@ href="mailto:farhi@ill.fr">Emmanuel Farhi</a></em></p></td>
 <td><p>Structure and dynamics</p>
 <p>in isotropic materials</p>
 <p>(liquids, powders etc.)</p></td>
-<td><p><a
-href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Spectroscopy">Inelastic
-scattering</a>, diffraction,</p>
+<td><p>Inelastic scattering>, diffraction,</p>
 <p>isotropic materials, imaging </p></td>
 </tr>
 <tr class="even">
@@ -187,9 +182,7 @@ SNS/ORNL</em></p></td>
 <td><p>Resolution-oriented</p>
 <p>sample component</p>
 <p>Dirac delta-functions in (Q and energy)</p></td>
-<td><a
-href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Spectroscopy">Inelastic
-scattering</a></td>
+<td>Inelastic scattering></td>
 </tr>
 <tr class="odd">
 <td>15</td>
@@ -208,10 +201,8 @@ environment from basic geometries and physics/material properties</td>
 href="https://github.com/McStasMcXtrace/McCode/blob/master/mcstas-comps/contrib/Single_crystal_inelastic.comp">Single_crystal_inelastic</a></p>
 <p><a href="mailto:duc.le@stfc.ac.uk">Duc Le, ISIS STFC</a></p></td>
 <td>4D-equivalent of Isotropic_Sqw / Single_crystal</td>
-<td><p><a
-href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Diffraction">Elastic</a>
-and <a
-href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Spectroscopy">inelastic</a></p>
+<td><p>Elastic
+and inelastic</p>
 <p>experiments with</p>
 <p>crystals</p></td>
 </tr>
