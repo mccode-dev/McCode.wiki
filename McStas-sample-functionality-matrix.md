@@ -26,7 +26,7 @@ Status of McStas sample components relevant for McStas 3.5.x
 <tr class="odd">
 <td>1</td>
 <td><p><a
-href="http://www.mcstas.org/download/components/samples/Incoherent.html">Incoherent</a>
+href="https://www.mcstas.org/download/components/samples/Incoherent.html">Incoherent</a>
 (Vanadium,</p>
 <p>Plexiglass etc.)</p>
 <p><a href="mailto:mcstas-users@mcstas.org"><em>McStas
@@ -39,7 +39,7 @@ href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Imaging
 <tr class="even">
 <td>2</td>
 <td><p><a
-href="http://www.mcstas.org/download/components/samples/Tunneling_sample.html">Tunelling_sample</a></p>
+href="https://www.mcstas.org/download/components/samples/Tunneling_sample.html">Tunelling_sample</a></p>
 <p><em><a href="mailto:mcstas-users@mcstas.org">McStas team</a> / Kim
 Lefmann</em></p></td>
 <td><p>Idem 1, plus tunneling</p>
@@ -51,7 +51,7 @@ Lefmann</em></p></td>
 <tr class="odd">
 <td>3</td>
 <td><p><a
-href="http://www.mcstas.org/download/components/samples/PowderN.html">PowderN</a></p>
+href="https://www.mcstas.org/download/components/samples/PowderN.html">PowderN</a></p>
 <p><em><a href="mailto:mcstas-users@mcstas.org">McStas team</a> / <a
 href="mailto:pkwi@fysik.dtu.dk">Peter Willendrup</a></em></p></td>
 <td><p>Debye-scherrer cones,</p>
@@ -66,7 +66,7 @@ href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Imaging
 <tr class="even">
 <td>4</td>
 <td><p><a
-href="http://www.mcstas.org/download/components/contrib/Sample_nxs.html">Sample_nxs</a></p>
+href="https://www.mcstas.org/download/components/contrib/Sample_nxs.html">Sample_nxs</a></p>
 <p><a href="mailto:boin@helmholtz-berlin.de"><em>Mirko Boin,
 HZB</em></a></p></td>
 <td><p>Debye-scherrer cones,</p>
@@ -79,7 +79,7 @@ href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Imaging
 <tr class="odd">
 <td>5</td>
 <td><a
-href="http://www.mcstas.org/download/components/samples/Single_crystal.html">Single_crystal</a><br />
+href="https://www.mcstas.org/download/components/samples/Single_crystal.html">Single_crystal</a><br />
 <a href="mailto:mcstas-users@mcstas.org"><em>McStas team</em></a></td>
 <td><p>Bragg spots,</p>
 <p>tabular input (<a
@@ -93,9 +93,9 @@ href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Diffrac
 <tr class="even">
 <td>6</td>
 <td><p><a
-href="http://www.mcstas.org/download/components/samples/Sans_spheres.html">Sans_spheres</a></p>
+href="https://www.mcstas.org/download/components/samples/Sans_spheres.html">Sans_spheres</a></p>
 <p>(<a
-href="http://www.mcstas.org/download/components/contrib/SANSCylinders.html">and
+href="https://www.mcstas.org/download/components/contrib/SANSCylinders.html">and
 other similar</a>)<br />
 <em><a href="mailto:mcstas-users@mcstas.org">McStas team</a>
 and</em></p>
@@ -109,7 +109,9 @@ href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Large-s
 <tr class="odd">
 <td>7</td>
 <td><p><a
-href="http://www.mcstas.org/download/components/contrib/SANS_benchmark2.html">SANS_benchmark2</a>
+href="https://www.mcstas.org/download/components/contrib/SANS_benchmark2.html">SANS_benchmark2</a>
+<a
+href="https://www.mcstas.org/download/components/contrib/GISANS_sample.html>GISANS_sample</a>
 (and a few</p>
 <p>other stand-alone models)</p>
 <p><a href="mailto:h.frielinghaus@fz-juelich.de"><em>Heinrich
@@ -131,7 +133,7 @@ href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Large-s
 <tr class="odd">
 <td>9</td>
 <td><p><a
-href="http://www.mcstas.org/download/components/contrib/Multilayer_Sample.html">Multilayer_sample</a></p>
+href="https://www.mcstas.org/download/components/contrib/Multilayer_Sample.html">Multilayer_sample</a></p>
 <p><a href="mailto:robert.dalgliesh@stfc.ac.uk"><em>Rob Dalgliesh, ISIS
 STFC</em></a></p></td>
 <td>Multilayer-sample (additions of phase via matrix-formalism) with
@@ -142,7 +144,7 @@ href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Large-s
 <tr class="even">
 <td>10</td>
 <td><a
-href="http://www.mcstas.org/download/components/samples/Phonon_simple.html">Phonon_simple</a><br />
+href="https://www.mcstas.org/download/components/samples/Phonon_simple.html">Phonon_simple</a><br />
 <em><a href="mailto:mcstas-users@mcstas.org">McStas team</a> / <a
 href="mailto:lefmann@nbi.dk">Kim Lefmann</a></em></td>
 <td><p>Single-branch acoustic</p>
@@ -153,7 +155,7 @@ href="mailto:lefmann@nbi.dk">Kim Lefmann</a></em></td>
 <tr class="odd">
 <td>11</td>
 <td><p><a
-href="http://www.mcstas.org/download/components/samples/Isotropic_Sqw.html">Isotropic_Sqw</a></p>
+href="https://www.mcstas.org/download/components/samples/Isotropic_Sqw.html">Isotropic_Sqw</a></p>
 <p><em><a href="mailto:mcstas-users@mcstas.org">McStas team</a> / <a
 href="mailto:farhi@ill.fr">Emmanuel Farhi</a></em></p></td>
 <td><p>Structure and dynamics</p>
@@ -169,7 +171,7 @@ href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Imaging
 <tr class="even">
 <td>12</td>
 <td><a
-href="http://www.mcstas.org/download/components/samples/Res_sample.html">Res_sample</a><br />
+href="https://www.mcstas.org/download/components/samples/Res_sample.html">Res_sample</a><br />
 <a href="mailto:mcstas-users@mcstas.org"><em>McStas team</em></a></td>
 <td><p>Resolution-oriented</p>
 <p>sample component</p></td>
@@ -178,7 +180,7 @@ href="http://www.mcstas.org/download/components/samples/Res_sample.html">Res_sam
 <tr class="odd">
 <td>13</td>
 <td><a
-href="http://www.mcstas.org/download/components/samples/TOFRes_sample.html">TOFRes_sample</a><br />
+href="https://www.mcstas.org/download/components/samples/TOFRes_sample.html">TOFRes_sample</a><br />
 <em><a href="mailto:mcstas-users@mcstas.org">McStas team</a> / <a
 href="mailto:lefmann@nbi.dk">Kim Lefmann</a></em></td>
 <td><p>Idem Res_sample, with TOF</p>
@@ -246,7 +248,7 @@ href="https://confluence.esss.lu.se/display/DAM/McStas+sample+models+for+Imaging
 <tr class="odd">
 <td>19</td>
 <td><p><a
-href="http://www.mcstas.org/download/components/samples/Single_magnetic_crystal.html">Single_magnetic_crystal</a></p>
+href="https://www.mcstas.org/download/components/samples/Single_magnetic_crystal.html">Single_magnetic_crystal</a></p>
 <p><em><a href="mailto:udby@nbi.dk">Linda Udby</a> KU, + <a
 href="mailto:erkn@fysik.dtu.dk">Erik Knudsen</a>, DTU</em></p></td>
 <td><p>Bragg spots from lattice ala Single_crystal</p>
