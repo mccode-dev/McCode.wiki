@@ -1,12 +1,11 @@
 # McStas sample model functionality-matrix
 
-<img src="https://publicdomainvectors.org/photos/ryanlerch_Workman_Ahead_Roadsign.png" width=50> **2024 update in progress** <img src="https://publicdomainvectors.org/photos/ryanlerch_Workman_Ahead_Roadsign.png" width=50>
+<img src="https://publicdomainvectors.org/photos/ryanlerch_Workman_Ahead_Roadsign.png" width=50> **2025 update in progress** <img src="https://publicdomainvectors.org/photos/ryanlerch_Workman_Ahead_Roadsign.png" width=50>
 
 ( Original master version was available at the
 URL <https://confluence.esss.lu.se/display/MCSTAS/McStas+sample+model+functionality-matrix> )
 
-Status of McStas sample components relevant for McStas 3.4
-(Released September 2023)
+Status of McStas sample components relevant for McStas 3.5.x
 
 
 <table>
