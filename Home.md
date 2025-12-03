@@ -25,6 +25,7 @@
 * [[Using Union in McStas 3.x]]
 
 ## Developer guides
+* [[Build your own McStas/McXtrace via conda-forge]]
 * [[Developer literature]]
 * [[Building McStas/McXtrace]]
 * [[Builds and platforms overview]]
