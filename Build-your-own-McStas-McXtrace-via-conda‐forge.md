@@ -10,7 +10,7 @@
 
 ## Windows 10 and later
 ### Preparation
-1. Get Visual Studio (e.g. the Community edition) via the Windows store <br><img width="750" alt="Windows-store-get-VS" src="https://github.com/user-attachments/assets/ecd13ec7-8283-46f7-8f57-6dfdf544b124" /> and run the "Visual Studio Installer".
+1. Get Visual Studio (e.g. the Community edition) via the Windows store <br><img width="750" alt="Windows-store-get-VS" src="https://github.com/user-attachments/assets/ecd13ec7-8283-46f7-8f57-6dfdf544b124" /><br>and run the "Visual Studio Installer".
 2. Within the installer, select and install "Desktop development with C++" and select `C++/CLI support`, `MSVC v142 - VS 2019` and later build tools for x64/x86 <br><img width="750" alt="MSVC-selection" src="https://github.com/user-attachments/assets/66a35f85-555a-4e70-8f19-7718ff3653ca" />
 3. Enable "Developer Mode" in Windows: <br><img width="750" alt="Developer-mode" src="https://github.com/user-attachments/assets/df1cecf5-be04-4c12-bda2-4d531be9a58a" />
 4. Start `cmd.exe` and get a `conda` system (we recommend using micromamba):<br>`curl -L -o micromamba.exe https://github.com/mamba-org/micromamba-releases/releases/latest/download/micromamba-win-64`
