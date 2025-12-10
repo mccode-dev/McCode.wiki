@@ -19,8 +19,9 @@
 6. Activate the base environment and install `git` and `python`:<br>`micromamba activate base` followed by `micromamba install git python`
 ### Bootstrap conda development environment
 7. Clone the McCode repo (or your personal fork of it), allowing symlink-creation in the process: <br>`git clone -c core.symlinks=true https://github.com/mccode-dev/McCode`
-8. Use the in-repo python script to create a YaML file including build- and runtime-dependencies: <br>`python .\devel\bin\mccode-create-conda-yml -n mcstas-dev > mcstas-dev.yml`<br>(Defaults are for `McStas`, use --help for `McXtrace` settings)
-9. Create and activate the environment:<br>`micromamba create -f mcstas-dev.yml` followed by `micromamba activate mcstas-dev`
+8. Change directory to the git clone `cd McCode`
+9. Use the in-repo python script to create a YaML file including build- and runtime-dependencies: <br>`python .\devel\bin\mccode-create-conda-yml -n mcstas-dev > mcstas-dev.yml`<br>(Defaults are for `McStas`, use --help for `McXtrace` settings)
+10. Create and activate the environment:<br>`micromamba create -f mcstas-dev.yml` followed by `micromamba activate mcstas-dev`
 ### Build McStas
-10. Use the in-repo python script to build `McStas` from your current checkout: <br>`python .\devel\bin\mccode-build-conda`<br>(Defaults are for `McStas`, use --help for `McXtrace` settings)
+11. Use the in-repo python script to build `McStas` from your current checkout: <br>`python .\devel\bin\mccode-build-conda`<br>(Defaults are for `McStas`, use --help for `McXtrace` settings)
 
