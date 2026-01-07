@@ -18,7 +18,6 @@
 
 ## General information
 * [[How McStas/McXtrace works overview]]
-* [[Known issues and FAQ's]]
 * [[Access to the code tree]]
 * [[McStas sample functionality matrix]]
 
