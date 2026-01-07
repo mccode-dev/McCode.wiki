@@ -15,10 +15,6 @@
 ## Guides for component developers
 * [[Component development]]
 
-## Developer guides
-* [[Build your own McStas or McXtrace via conda‐forge]]
-* [[Developer literature]]
-* [[Building McStas/McXtrace]]
-* [[UI test checklist]]
-* [[Debugging the c-code]]
-* [[Variables and Scopes]]
+## Developer information
+* [[Build McStas or McXtrace]]
+* [[Supplemental reading]]
