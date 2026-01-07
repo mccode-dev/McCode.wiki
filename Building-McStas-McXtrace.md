@@ -1,6 +1,10 @@
-<h2>Building McStas McXtrace</h2>
+<h2>Legacy buildscripts for McStas McXtrace</h2>
 
-* Check out a working copy of our git repo at https://github.com/McStasMcXtrace/McCode . (If you then check out the [mcstas-3.2-release](https://github.com/McStasMcXtrace/McCode/tree/mcstas-3.2-release) branch and build from that, you will get a build which is functionally the same as the released McStas 3.2)
+For non-conda platforms we provide a set of `bash` build-scripts. These platforms include:
+* debian packages (as those provided via [mccode.org](https://packages.mccode.org/debian/))
+* “Monolithic” Windows cross-compiled builds - use Ubuntu and the `mingw-gcc` compiler
+
+* Check out a working copy of our git repo at https://github.com/McStasMcXtrace/McCode.
 * Use the `dependency-scripts/getdeps_` scripts for a good guess at needed build dependencies, but also have a look at the file BUILD_DEPS.TXT
 * Use one of the top-level build scripts to start a build, such as
 
