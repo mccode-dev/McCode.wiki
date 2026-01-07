@@ -1,9 +1,13 @@
-The most essential literature to read before starting to code any McStas is
+This page summarises relevant information for development, supplementing this Wiki and the code tree itself.
+
+Please note that most of the PDF-based documentation was written in connection with the McStas 2.x series and therefore out of sync with today’s code base.
+
 * The [http://www.mcstas.org/documentation/manual/mcstas-manual.pdf McStas manual], chapters 
 ** 1 (General introduction - optional)
 ** 3 (Monte Carlo introduction - optional)
 ** 4 (On running McStas)
 ** 5 (kernel and meta-language)
 ** Appendixes A and B could also be relevant.
-* The [http://www.mcstas.org/documentation/manual/mcstas-components.pdf McStas component manual] is mostly good to have as reference information. Chapter 2 is the same as chapter 3 of the ordinary manual. 
+* The [http://www.mcstas.org/documentation/manual/mcstas-components.pdf McStas component manual] is mostly good to have as reference information. The component manual and the main manual overlap; the topic of "Monte Carlo Techniques and simulation
+strategy” is chapter 3 of the main manual as well as chapter 2 of the component manual.
 * It may also be helpful to perform a few simulations as a McStas user - for instance via the McStas tutorial, available via the mcgui -> mcdoc menu
