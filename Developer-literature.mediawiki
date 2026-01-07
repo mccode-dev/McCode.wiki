@@ -1,6 +1,6 @@
 This page summarises relevant information for development, supplementing this Wiki and the code tree itself.
 
-Please note that most of the PDF-based documentation was written in connection with the McStas 2.x series and therefore out of sync with today’s code base.
+Please note that most of the PDF-based documentation was written in connection with the McStas 2.x series and is therefore out of sync with today’s code base...
 
 * The [http://www.mcstas.org/documentation/manual/mcstas-manual.pdf McStas manual], chapters 
 ** 1 (General introduction - optional)
