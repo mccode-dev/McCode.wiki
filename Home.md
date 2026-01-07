@@ -4,19 +4,16 @@
 
 [![mcstas-basictest](https://github.com/McStasMcXtrace/McCode/actions/workflows/mcstas-basictest.yml/badge.svg)](https://github.com/McStasMcXtrace/McCode/actions/workflows/mcstas-basictest.yml)[![mcxtrace-basictest](https://github.com/McStasMcXtrace/McCode/actions/workflows/mcxtrace-basictest.yml/badge.svg)](https://github.com/McStasMcXtrace/McCode/actions/workflows/mcxtrace-basictest.yml)
 
-## Websites and mailinglists
+## General info, websites and mailinglists
+* [[How McStas/McXtrace works overview]]
 * [Official McStas website](https://mcstas.org) and [McStas user mailinglist](https://mailman2.mcstas.org/mailman/listinfo/mcstas-users)
 * [Official McXtrace website](https://mcstas.org) and [McXtrace user mailinglist](https://mailman2.mcxtrace.org/mailman/listinfo/mcxtrace-users)
 
 ## Guides for end-users
 * [[Using McStas or McXtrace]]
 
-## Component development
+## Guides for component developers
 * [[Component development]]
-
-## General information
-* [[How McStas/McXtrace works overview]]
-* [[McStas sample functionality matrix]]
 
 ## Developer guides
 * [[Build your own McStas or McXtrace via conda‐forge]]
