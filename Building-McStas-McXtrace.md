@@ -14,25 +14,3 @@
 
 
 Output from the build scripts will always go to the dist/ folder
-
-
-<h2>Behind a proxy</h2>
-Building McStas McXtrace when behind a proxy server requires an extra build step of specifying the proxy settings.
-
-<h4>Windows</h4>
-<pre>
-set HTTP_PROXY=http://your_proxy_ip:port
-set HTTPS_PROXY=https://your_proxy_ip:port
-</pre>
-
-<h4>macOS</h4>
-<pre>
-set HTTP_PROXY=http://your_proxy_ip:port
-set HTTPS_PROXY=https://your_proxy_ip:port
-</pre>
-
-<h4>Linux</h4>
-<pre>
-set HTTP_PROXY=http://your_proxy_ip:port
-set HTTPS_PROXY=https://your_proxy_ip:port
-</pre>
