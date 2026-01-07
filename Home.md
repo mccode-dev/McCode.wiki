@@ -9,12 +9,9 @@
 * [McXtrace user mailinglist](https://mailman2.mcxtrace.org/mailman/listinfo/mcxtrace-users)
 
 ## Guides for end-users
-* [[McStas tutorial: simplified SANS instrument]]
+* [[Tutorials - basic usage]]
 * [[User documentation for the Python tool set]]
-* [[Generating input-files for Single_crystal and PowderN]]
-* [[HOWTO: McXtrace reflectivity files]]
-* [[HOWTO: McXtrace reflectivity files XrayDB python library]]
-* [[HOWTO: McXtrace absorption files (materials)]]
+* [[Data formats for optics, samples etc.]]
 
 ## Guides for comp/instrument contribution
 * [[Writing Components]]
