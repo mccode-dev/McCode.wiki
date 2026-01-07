@@ -11,8 +11,8 @@
 ## Guides for end-users
 * [[Using McStas or McXtrace]]
 
-## Guides for comp/instrument contribution
-* [[Writing Components]]
+## Component development
+* [[Component development]]
 
 ## General information
 * [[How McStas/McXtrace works overview]]
