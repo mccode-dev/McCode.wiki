@@ -9,9 +9,7 @@
 * [Official McXtrace website](https://mcstas.org) and [McXtrace user mailinglist](https://mailman2.mcxtrace.org/mailman/listinfo/mcxtrace-users)
 
 ## Guides for end-users
-* [[Tutorials and basic usage]]
-* [[User documentation for the Python tool set]]
-* [[Data formats for optics, samples etc.]]
+* [[Using McStas or McXtrace]]
 
 ## Guides for comp/instrument contribution
 * [[Writing Components]]
