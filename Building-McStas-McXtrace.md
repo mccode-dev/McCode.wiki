@@ -4,8 +4,11 @@ For non-conda platforms we provide a set of `bash` build-scripts. These platform
 * debian packages (as those provided via [mccode.org](https://packages.mccode.org/debian/))
 * “Monolithic” Windows cross-compiled builds - use Ubuntu and the `mingw-gcc` compiler
 
+***
+
+Steps for use of the legacy buildscripts:
 * Check out a working copy of our git repo at https://github.com/McStasMcXtrace/McCode.
-* Use the `dependency-scripts/getdeps_` scripts for a good guess at needed build dependencies, but also have a look at the file BUILD_DEPS.TXT
+* Use the `dependency-scripts/getdeps_` scripts for a good guess at required build dependencies
 * Use one of the top-level build scripts to start a build, such as
 
 <pre>
