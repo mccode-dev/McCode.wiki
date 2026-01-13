@@ -12,7 +12,7 @@
 ## Guides for end-users
 * [[Using McStas or McXtrace]]
 
-## Guides for component developers
+## Guides for component developers / contributors
 * [[Component development]]
 
 ## Developer information
