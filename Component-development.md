@@ -5,7 +5,7 @@
 
 
 ### In-component documentation
-* Writing a parsable [[mcdoc header]]
+* Writing a parsable [[mcdoc component header]]
 
 
 ### Component (unit) testing
