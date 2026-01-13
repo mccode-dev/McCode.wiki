@@ -1,6 +1,15 @@
-(For a lightweight introduction to writing a McStas component you may also have a look at [http://ven2010.essworkshop.org/storage/Writing_a_component/Writing%20a%20component%20large.m4v this m4v video] from an old ESS workshop webpage)
+<h3>Component writing exercise:</h3>
 
-First, let us discuss the overall structure of a McStas component, illustrated by the one of the simplest components, Slit.comp. The component realises an aperture or slit, in this case either a rectangular or circular opening in an absorbing material slab.
+For a step-by-step understanding of writing a component, please make use of the [https://github.com/mccode-dev/Schools/tree/master/2025/ISIS_November_2025/3_Thursday_November_6th/2_Writing_a_component semi-transparent mirror] exercise 
+
+
+<hr>
+
+<h3>Component walk-through: Slit()</h3>
+
+The rest of this page takes you through one of the simplest McStas components, Slit.comp.
+
+First, let us discuss the overall structure of a McStas component. The Slit() component realises an aperture or slit, in this case either a rectangular or circular opening in an absorbing material slab.
 
 First we will have a look at the documentation header below. The various '''%-tags''' are parsed by mcdoc to define component online documentation like this [ http://mcstas.org/download/components/optics/Slit.html ]
 
