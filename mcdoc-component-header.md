@@ -1,6 +1,7 @@
-Example component header, taken from Beamstop.comp:
-
-<pre>/*******************************************************************************
+### Example component header
+Inspired from Beamstop.comp, with a few additions for completeness:
+```
+/*******************************************************************************
 *
 * McStas, neutron ray-tracing package
 *         Copyright 1997-2002, All rights reserved
@@ -52,26 +53,37 @@ DEFINE COMPONENT Beamstop
 
 SETTING PARAMETERS (xmin=-0.05, xmax=0.05, ymin=-0.05, ymax=0.05,
 xwidth=0, yheight=0, radius=0)
-</pre>
+```
 
 
-Tips for writing a parseable mccode component header:
+### Tips for writing a parseable mccode component header:
 
-1. Ensure that the identifier `Component: Name` matches the filename (`Name.comp`) and the first code-line of `DEFINE COMPONENT Name`
-2. All header lines should star with a `*`, except the first one shat starts with `/*` (c-style start comment-block). The last one should end by `*/` 
-3. Fill in the `Written by:` (good practice is to include an email-adress), `Date:` and `Origin:` fields
-4. Add a ‘short’ description line before the `%D` tag (will be listed on mcdoc overview page) and a longer description below the `%D` tag (will be visible on the actual component mcdoc page)
-5. Add component input parameter description lines after `%P` and and before `%END`. Such lines should always be of the form
+1. Ensure that the identifier `Component: Name` matches 
+  * the filename (i.e. `Name.comp`)
+  * the first code-line of `DEFINE COMPONENT Name`
+2. The header lines should 
+  * start with a `/*******...`(c-style start comment-block)
+  * all subsequent header lines should start with `*` character 
+  * the last header line should end by `...*****/` 
+3. All of the `%`-tags have a meaning and should be left in the component header
+4. Fill in the 
+  * `Written by:` (good practice is to include an email-adress)
+  * `Date:` and 
+  * `Origin:` fields
+5. Add description information:
+  * A short Description line before the `%D` tag (will be listed on mcdoc overview page) 
+  * A longer description below the `%D` tag (will be visible on the actual component mcdoc page)
+6. Add component input parameter description lines after `%P` and and before `%END`. <br>Such lines should always be of the form
 <pre>* parameter: [unit]  Descriptive information for parameter</pre>
-6. Optionally add links (in `html` syntax) under `%L`
-7. It is possible to include (limited) `LaTeX` formula-syntax in the %D long description, such as:
+7. Optionally add links (in `html` syntax) under `%L`
+8. It is possible to include (limited) `LaTeX` formula-syntax in the %D long description, such as:
 ```
 * <div class="latex">
 * $\frac{\alpha}{\beta}$
 * </div>
 ```
-8. Please keep the lines for `SETTING PARAMETERS` free of any comments such as `// a comment`. Put such things within the input parameter lines! Example:
-<pre>SETTING PARAMETERS (par1=1, int par2=0, string par3=“NULL”, vector par4={0,0,0,0})
+8. Please keep the lines for `SETTING PARAMETERS` free of any comments such as `// a comment`. Put such things within the input parameter lines! <br> An example of a valid parameter line, including all McCode types:
+<pre>SETTING PARAMETERS (par1=1, int par2=0, string par3=“NULL”, vector par4={0,0,0,0})</pre>
 
-### Checking your component doc header
+### Check and correct your component doc header
 You may use `mcdoc` with the `—-dir Directory` parameter to build components under `Directory`. Your own component developments / edited components should appear in the `Local components` table at the bottom of the generated `mcdoc` page.
