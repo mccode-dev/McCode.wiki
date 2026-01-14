@@ -14,7 +14,7 @@ First, let us discuss the overall structure of a McStas component. The Slit() co
 First we will have a look at the documentation header below. The various '''%-tags''' are parsed by mcdoc to define component online documentation like this [ http://mcstas.org/download/components/optics/Slit.html ]
 
 The first part including the '''%I''' information tag signifies who wrote the component and where.
-<pre>
+```
 /*******************************************************************************
 *
 * McStas, neutron ray-tracing package
@@ -31,9 +31,9 @@ The first part including the '''%I''' information tag signifies who wrote the co
 * Origin: Risoe
 * Release: McStas 1.6
 *
-</pre>
+```
  Next, some descriptive text is added, including the '''%D''' description tag. 
-<pre>
+```
 * Rectangular/circular slit with optional insignificance cut
 *
 * %D
@@ -64,7 +64,7 @@ The '''%P''' tag indicates component input parameters, defining e.g. physical pr
 *
 * %E
 *******************************************************************************/
-</pre>
+```
 The optional '''%L''' tag can be used for attaching links to other information - and '''%E''' ends the commentary section.
 
 Next follows some important lines of code that are mandatory for components:
