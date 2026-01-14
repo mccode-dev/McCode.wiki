@@ -10,7 +10,7 @@ The rest of this page takes you through one of the simplest McStas components, S
 
 First, let us discuss the overall structure of a McStas component. The Slit() component realises an aperture or slit, in this case either a rectangular or circular opening in an absorbing material slab.
 
-First we will have a look at the documentation header below. The various <pre>%-tags</pre> are parsed by mcdoc to define component online documentation like this [ http://mcstas.org/download/components/optics/Slit.html ]
+First we will have a look at the documentation header below. The various '''%-tags''' are parsed by mcdoc to define component online documentation like this [ http://mcstas.org/download/components/optics/Slit.html ]
 
 The first part including the `%I` information tag signifies who wrote the component and where.
 ```
@@ -30,11 +30,10 @@ The first part including the `%I` information tag signifies who wrote the compon
 * Origin: Risoe
 * Release: McStas 1.6
 *
-```
+'''
+ Next, some descriptive text is added, including the '''%D''' description tag. 
 
- Next, some descriptive text is added, including the `%D` description tag. 
-
-```
+'''
 * Rectangular/circular slit with optional insignificance cut
 *
 * %D
@@ -46,9 +45,9 @@ The first part including the `%I` information tag signifies who wrote the compon
 * Example: Slit(xmin=-0.01, xmax=0.01, ymin=-0.01, ymax=0.01)
 *          Slit(radius=0.01, cut=1e-10)
 *
-```
+'''
 The '''%P''' tag indicates component input parameters, defining e.g. physical properties and geometry of the component.
-<pre>
+'''
 * %P
 * INPUT PARAMETERS
 *
@@ -65,7 +64,7 @@ The '''%P''' tag indicates component input parameters, defining e.g. physical pr
 *
 * %E
 *******************************************************************************/
-```
+'''
 The optional '''%L''' tag can be used for attaching links to other information - and '''%E''' ends the commentary section.
 
 Next follows some important lines of code that are mandatory for components:
