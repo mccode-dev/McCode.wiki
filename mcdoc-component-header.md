@@ -57,6 +57,7 @@ xwidth=0, yheight=0, radius=0)
 
 
 ### Tips for writing a parseable mccode component header:
+0. Please consult existing components of similar type and write documentation in a similar style.
 
 1. Ensure that the identifier `Component: Name` matches 
   * the filename (i.e. `Name.comp`)
