@@ -4,7 +4,9 @@
 * Tips for [[Writing Components]] <br>(includes an exercise and a walkthrough of Slit.comp)
 
 ### Parameter naming and units
-* Please consult and adhere to our [McStas](https://github.com/mccode-dev/McCode/blob/main/mcstas-comps/NOMENCLATURE.md) or [McXtrace](https://github.com/mccode-dev/McCode/blob/main/mcxtrace-comps/NOMENCLATURE.md) standard naming and units of [SI](https://en.wikipedia.org/wiki/International_System_of_Units) and neutron / X-ray standards.
+Please consult and adhere to our 
+* [McStas NOMENCLATURE](https://github.com/mccode-dev/McCode/blob/main/mcstas-comps/NOMENCLATURE.md) and units of [SI](https://en.wikipedia.org/wiki/International_System_of_Units) and neutron standard units (wavelengths in Å, energy in meV, cross-sections in barns).
+* [McXtrace NOMENCLATURE](https://github.com/mccode-dev/McCode/blob/main/mcxtrace-comps/NOMENCLATURE.md) and units of [SI](https://en.wikipedia.org/wiki/International_System_of_Units) and X-ray standard units (wavelengths in Å, energy in keV, cross-sections in barns or some cases 1/m).
 
 ### In-component documentation
 * Writing a parsable [[mcdoc component header]]
