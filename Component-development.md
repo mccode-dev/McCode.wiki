@@ -7,13 +7,13 @@
 ### In-component documentation
 * Writing a parsable [[mcdoc component header]]
 
-
 ### Component (unit) testing
 * Write an [[example instrument]]
 
 ### Run mctest
-* 
+* The [[mctest]] tool can be used to test a set of McStas/McXtrace instruments
 
-### Make use of standard tools
+### Tools for improving quality of your code
+* Please always be mindful and act on warnings from your c-compiler. 
 * Run the [[mccode linter]]
 * [[Debugging the c-code]]
