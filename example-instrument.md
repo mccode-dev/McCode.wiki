@@ -41,7 +41,7 @@ Fill in the header in a similar way as mentioned in [[mcdoc component header]]
 
 2. Define a relevant instrument geometry, input-parameters with reasonable defaults to describe a test-scenario for the component.
 
-3. Define a `%Example:` within the `%Description section` of this form 
+3. Define an `%Example:` within the `%Description section` of this form 
 ```
 * %Example: parameter1=2.5666 Detector: Monitor_I=7.5965E+02
 ```
