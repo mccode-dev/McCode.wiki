@@ -14,7 +14,7 @@ First we will have a look at the documentation header below. The various '''%-ta
 
 The first part including the '''%I''' information tag signifies who wrote the component and where.
 
-```
+```c
 /*******************************************************************************
 *
 * McStas, neutron ray-tracing package
@@ -35,7 +35,7 @@ The first part including the '''%I''' information tag signifies who wrote the co
 
 Next, some descriptive text is added, including the '''%D''' description tag. 
 
-```
+```c
 * Rectangular/circular slit with optional insignificance cut
 *
 * %D
@@ -49,7 +49,7 @@ Next, some descriptive text is added, including the '''%D''' description tag.
 *
 ```
 The '''%P''' tag indicates component input parameters, defining e.g. physical properties and geometry of the component.
-```
+```c
 * %P
 * INPUT PARAMETERS
 *
@@ -70,19 +70,15 @@ The '''%P''' tag indicates component input parameters, defining e.g. physical pr
 The optional '''%L''' tag can be used for attaching links to other information - and '''%E''' ends the commentary section.
 
 Next follows some important lines of code that are mandatory for components:
-```
+```c
 DEFINE COMPONENT Slit
 ```
 Defines the component type (here Slit) - and must match the filename under which the component is stored, i.e. Slit.comp
-```
-DEFINITION PARAMETERS ()
-```
-Definition parameters defines a list (here empty) of input parameters of "special" type, i.e. not basic c-types like double or int - can e.g. be used for strings (<code>string filename="blahblah"</code>), lists or pointers.
-```
+```c
 SETTING PARAMETERS (xmin=-0.01, xmax=0.01, ymin=-0.01, ymax=0.01, radius=0, 
   cut=0, xwidth=0, yheight=0)
 ```
-Setting parameters are of basic c-type, defaulting to being doubles but can be cast as integers. All definition and setting parameters are prefixed in the generated c-code by the component instance name.
+Setting parameters include basic c-types, defaulting to being doubles but can also be cast as integers. Since McStas 3 SETTING PARAMETERS also allow the types ‘''string somestring=“default”’’’ and ‘’’vector somelist={0,0,0,0}’’’ All setting parameters are prefixed in the generated c-code by the component instance name.
 
 ```
 DECLARE %{
