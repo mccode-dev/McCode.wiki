@@ -88,7 +88,18 @@ Setting parameters are of basic c-type, defaulting to being doubles but can be c
 DECLARE %{
 %}
 ```
-Declare is used to define internal calculation variables and internal component functions. Bear in mind to put these as output parameters if they are to be "private" to the component.
+Declare is used to define internal calculation variables and internal component functions. Bear in mind to put these as output parameters if they are to be "private" to the component. In McStas 3 DECLARE may ONLY contain declarations of the below, simple type since the section becomes a component struct:
+```c
+DECLARE %{
+  int i;
+  double d;
+  double* dd;
+  char staticstring[128];
+  // ..etc
+%}
+```
+
+
 ```
 SHARE %{
 %}
