@@ -28,12 +28,18 @@ options:
   --local LOCAL         Instruments to test are NOT picked up from MCCODE installation, instead from --local=DIR
 ```
 
-Via the `mcviewtest` tool, the test output can be visualised in the form of a html page [McStas nightlies page](https://new-nightly.mcstas.org/2026-01-13_output.html)
+Via the `mcviewtest` tool, the test output can be visualised in the form of a html table [McStas nightlies page](https://new-nightly.mcstas.org/2026-01-13_output.html). The input for such a table is a directory containing folders produced by `mctest`, e.g.:
+```
+mcstas-3.99.99_lint_1e6_Linux
+mcstas-3.99.99_openacc_1e7_Linux
+mcstas-3.99.99_openacc_5e7_Linux
+```
 
-A set of useful example one-liners is listed below. 
+A set of useful example one-liners are listed below. 
 * `mctest --testdir=. ` will test all instruments from your current installation, placing output in a folder below the current folder.
 * `mctest --testdir=. -n1e7` does the same but with a higher-than-default statistic of `1e7`
 * `mctest --testdir=. -n1e7 --mpi=2` does the same but runs with 2 `mpi` tasks
 * `mctest --testdir=. -n1e7 --mpi=2 --instr=PSI` runs only instruments matching `PSI` in the filename
 * `mctest --testdir=. -n1e7 --mpi=2 --local=folder` runs the instruments located within the directory `folder`
 * `mctest --testdir=. -n1e7 --mpi=2 --local=folder --lint` runs the `cppcheck` linter on the instruments located within the directory `folder`
+
