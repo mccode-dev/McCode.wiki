@@ -1,4 +1,4 @@
-Jan. 22nd, 2020.
+Jan. 2025.
 
 The table below describes the variables and parameters that can be defined inthe McCode meta language, and the role they play in the generated code. This is not exhaustive, but describes the most important cases - and conditions for possible name clashes in cogen3.
 
