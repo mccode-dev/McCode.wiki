@@ -1,7 +1,7 @@
 
 ### Basic structure 
-* Instrument/comp/particle parameter/variable scope, access and their use,<br>see table [[Variables and Scopes]]
-* Tips for [[Writing Components]] <br>(includes an exercise and a walkthrough of Slit.comp)
+* For instrument/comp/particle parameters and variable scope see table [[Variables and Scopes]]
+* Basic tips for [[Writing Components]] <br>(includes an exercise and a walkthrough of Slit.comp)
 
 ### Parameter naming and units
 Please consult and adhere to our 
