@@ -1,6 +1,6 @@
 ## Requirements for a new test instrument
 For any new component addition to McStas or McXtrace, a corresponding test instrument must be included. Such an instrument should:
-* Include a parsable mcdoc header with a standard layout - copy from template.instr included here:
+1. Include a parsable mcdoc header with a standard layout - copy from template.instr included here:
 ```
 /*******************************************************************************
 *         McStas instrument definition URL=http://www.mcstas.org
@@ -37,3 +37,4 @@ For any new component addition to McStas or McXtrace, a corresponding test instr
 *******************************************************************************/
 DEFINE INSTRUMENT template(Par1=1)
 ```
+Fill in the header in a similar way as mentioned in [[mcdoc component header]]
