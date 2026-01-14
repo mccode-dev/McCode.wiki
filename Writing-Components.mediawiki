@@ -171,7 +171,7 @@ The END keyword marks the end of the component code.
 
 == Additional information == 
 
-* See McStas manual section 5.5 for instructions on how-to write components
+* See McStas manual section 4.7 for instructions on how-to write components
 
 * See McStas manual appendix B for description of built-in functions used when constructing components
 
