@@ -43,11 +43,13 @@ Fill in the header in a similar way as mentioned in [[mcdoc component header]]
 
 3. Define an `%Example:` within the `%Description section` of this form 
 ```
-* %Example: inputpar=value Detector: targetmonitor_I=value
+* %Example: inputpar=inputvalue Detector: targetmonitor_I=outputvalue
 ```
 exemplified by this line taken from `PSI_DMC`:
 
 ```
 * %Example: lambda=2.5666 Detector: Detector_I=7.5965E+02
 ```
+The final `outputvalue` is what your instrument will be measured against by the McCode continuous integration (CI)
 
+4. Please test your component and instrument manually on as many different operating systems as possible before attempting to contribute the instrument via a Pull Request. [(Please consult our PR template)](https://github.com/mccode-dev/McCode/blob/main/docs/pull_request_template.md)
