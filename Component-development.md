@@ -14,6 +14,6 @@
 * The [[mctest]] tool can be used to test a set of McStas/McXtrace instruments
 
 ### Tools for improving quality of your code
-* Please always be mindful and act on warnings from your c-compiler. 
+* Please always be mindful and act on / minimise the number warnings from your c-compiler! 
 * Run the [[mccode linter]]
 * [[Debugging the c-code]]
