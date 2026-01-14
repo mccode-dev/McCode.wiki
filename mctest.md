@@ -35,10 +35,11 @@ mcstas-3.99.99_openacc_1e7_Linux
 mcstas-3.99.99_openacc_5e7_Linux
 ```
 
-A set of useful example one-liners for `mctest` are listed below. 
+A set of useful example one-liners for `mctest` are listed below. Output folders will be named according to the mccode version, statistics and options selected for `mctest`
 * `mctest --testdir=. ` will test all instruments from your current installation, placing output in a folder below the current folder.
 * `mctest --testdir=. -n1e7` does the same but with a higher-than-default statistic of `1e7`
 * `mctest --testdir=. -n1e7 --mpi=2` does the same but runs with 2 `mpi` tasks
+* `mctest --testdir=. -n1e7 --mpi=2 --suffix=run2` does the same but adds a suffix to the output foldername
 * `mctest --testdir=. -n1e7 --mpi=2 --instr=PSI` runs only instruments matching `PSI` in the filename
 * `mctest --testdir=. -n1e7 --mpi=2 --local=folder` runs the instruments located within the directory `folder`
 * `mctest --testdir=. -n1e7 --mpi=2 --local=folder --lint` runs the `cppcheck` linter on the instruments located within the directory `folder`
