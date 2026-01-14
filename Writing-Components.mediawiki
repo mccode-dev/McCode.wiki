@@ -80,7 +80,7 @@ SETTING PARAMETERS (xmin=-0.01, xmax=0.01, ymin=-0.01, ymax=0.01, radius=0,
 ```
 Setting parameters include basic c-types, defaulting to being doubles but can also be cast as integers. Since McStas 3 SETTING PARAMETERS also allow the types ‘''string somestring=“default”’’’ and ‘’’vector somelist={0,0,0,0}’’’ All setting parameters are prefixed in the generated c-code by the component instance name.
 
-```
+```c
 DECLARE %{
 %}
 ```
@@ -96,12 +96,12 @@ DECLARE %{
 ```
 
 
-```
+```c
 SHARE %{
 %}
 ```
-Share is very much like the Declare block, but is used for code that should be shared for components of the same type - and is only included once in the generated c-code.
-```
+Share is used for code that should be shared for components of the same type - e.g. for function definitions, struct definitions etc.
+```c
 INITIALIZE
 %{
   if (xwidth > 0)  { xmax=xwidth/2;  xmin=-xmax; }
@@ -111,7 +111,7 @@ INITIALIZE
 %}
 ```
 Initialize is used to calculate values for the declared variables, make checks of input variable consistency etc. This is where runtime-errors due to unmeaningful parameters should be placed.
-```
+```c
 TRACE
 %{
     PROP_Z0;
@@ -128,17 +128,17 @@ TRACE
 The Trace section is where the fun begins! :-) An incoming neutron (always with parameters x,y,z,vx,vy,vz,sx,sy,sz,t,p) is typically checked for intersection with the object - here after propagation by PROP_Z0. Other possibilities for intersection include e.g. the <code>cylinder_intersect</code> routine and similar, that calculate intersection times between the object and the neutron equation of motion (including gravitation if this is enabled). 
 
 After propagation something usually "happens" here, i.e. the neutron is scattered, changes direction, is absorbed or equivalent, and a new set of values for the neutron parameters are set accordingly.
-```
+```c
 SAVE %{
 %}
 ```
 Save is an optional section - typically used by monitors for calling the DETECTOR_OUT macros for storing histograms to disk.
-```
+```c
 FINALLY %{
 %}
 ```
 Finally is an optional section that allows to do e.g. memory cleanups at the end of execution.
-```
+```c
 MCDISPLAY
 %{
   magnify("xy");
@@ -164,15 +164,15 @@ MCDISPLAY
 %}
 ```
 Mcdisplay is used to render the object on a graphics display, by means of simple linear outlines of the object.
-```
+```c
 END
 ```
 The END keyword marks the end of the component code.
 
 == Additional information == 
 
-* See McStas manual 2.1 section 5.5 for instructions on how-to write components
+* See McStas manual section 5.5 for instructions on how-to write components
 
-* See McStas manual 2.1 appendix B for description of built-in functions used when constructing components
+* See McStas manual appendix B for description of built-in functions used when constructing components
 
-* Link to McStas manual 2.1  [ http://mcstas.org/documentation/manual/mcstas-2.1-manual.pdf ]
+* Link to McStas manual [ http://mcstas.org/documentation/manual/ ]
