@@ -10,7 +10,7 @@ The rest of this page takes you through one of the simplest McStas components, S
 
 First, let us discuss the overall structure of a McStas component. The Slit() component realises an aperture or slit, in this case either a rectangular or circular opening in an absorbing material slab.
 
-First we will have a look at the documentation header below. The various `%-tags` are parsed by mcdoc to define component online documentation like this [ http://mcstas.org/download/components/optics/Slit.html ]
+First we will have a look at the documentation header below. The various <pre>%-tags</pre> are parsed by mcdoc to define component online documentation like this [ http://mcstas.org/download/components/optics/Slit.html ]
 
 The first part including the `%I` information tag signifies who wrote the component and where.
 ```
