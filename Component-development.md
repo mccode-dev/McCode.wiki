@@ -3,7 +3,6 @@
 * Instrument/comp/particle parameter/variable scope, access and their use,<br>see table [[Variables and Scopes]]
 * Tips for [[Writing Components]] <br>(includes an exercise and a walkthrough of Slit.comp)
 
-
 ### In-component documentation
 * Writing a parsable [[mcdoc component header]]
 
@@ -17,3 +16,6 @@
 * Please always be mindful and act on / minimise the number warnings from your c-compiler! 
 * Run the [[mccode linter]]
 * [[Debugging the c-code]]
+
+### A tip for a good workflow
+* We recommend to use the option to [[Build your own McStas or McXtrace via conda‐forge]] directly from your personal fork of [McCode](https://github.com/mccode-dev/McCode). 
