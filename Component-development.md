@@ -12,10 +12,13 @@
 ### Run mctest
 * The [[mctest]] tool can be used to test a set of McStas/McXtrace instruments
 
-### Tools for improving quality of your code
+### Tips and tools for improving quality of your code
+* Keep it simple - complexity means a harder time debugging.
+* Choose algorithmic simplicity / readability over performance.
+* Document (in language that your colleague also understands) what your code is meant to do. You will even not fully remember yourself in a matter of months!
 * Please always be mindful and act on / minimise the number warnings from your c-compiler! 
 * Run the [[mccode linter]]
-* [[Debugging the c-code]]
+* If you experience weird crashes maybe time for [[Debugging the c-code]]?
 
 ### A tip for a good workflow
 * We recommend to use the option to [[Build your own McStas or McXtrace via conda‐forge]] directly from your personal fork of [McCode](https://github.com/mccode-dev/McCode). 
