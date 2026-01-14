@@ -4,7 +4,6 @@ For a step-by-step understanding of writing a component, please make use of the 
 
 
 <hr>
-
 <h3>Component walk-through: Slit()</h3>
 
 The rest of this page takes you through one of the simplest McStas components, Slit.comp.
@@ -32,7 +31,9 @@ The first part including the '''%I''' information tag signifies who wrote the co
 * Release: McStas 1.6
 *
 ```
+
  Next, some descriptive text is added, including the '''%D''' description tag. 
+
 ```
 * Rectangular/circular slit with optional insignificance cut
 *
