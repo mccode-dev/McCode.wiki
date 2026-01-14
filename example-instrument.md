@@ -18,7 +18,7 @@ For any new component addition to McStas or McXtrace, a corresponding test instr
 * %Description
 * Instrument longer description (type, elements, usage...)
 *
-* Example: mcrun test.instr <parameters=values>
+* Example: mcrun template.instr <parameters=values>
 *
 * once your instrument is written and functional:
 * - replace INSTRUMENT_SITE entry above with your Institution name as a single word
