@@ -43,5 +43,11 @@ Fill in the header in a similar way as mentioned in [[mcdoc component header]]
 
 3. Define an `%Example:` within the `%Description section` of this form 
 ```
-* %Example: parameter1=2.5666 Detector: Monitor_I=7.5965E+02
+* %Example: inputpar=value Detector: targetmonitor_I=value
 ```
+exemplified by this line taken from `PSI_DMC`:
+
+```
+* %Example: lambda=2.5666 Detector: Detector_I=7.5965E+02
+```
+
