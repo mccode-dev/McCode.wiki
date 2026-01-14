@@ -18,7 +18,7 @@
 * Document (in language that your colleague also understands) what your code is meant to do. You will even not fully remember yourself in a matter of months!
 * Please always be mindful and act on / minimise the number warnings from your c-compiler! 
 * Run the [[mccode linter]]
-* If you experience weird crashes maybe time for [[Debugging the c-code]]?
+* If you experience weird crashes it is time for [[Debugging the c-code]]
 
 ### A tip for a good workflow
 * We recommend to use the option to [[Build your own McStas or McXtrace via conda‐forge]] directly from your personal fork of [McCode](https://github.com/mccode-dev/McCode). 
