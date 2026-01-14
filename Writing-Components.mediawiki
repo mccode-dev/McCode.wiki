@@ -13,7 +13,7 @@ First, let us discuss the overall structure of a McStas component. The Slit() co
 First we will have a look at the documentation header below. The various '''%-tags''' are parsed by mcdoc to define component online documentation like this [ http://mcstas.org/download/components/optics/Slit.html ]
 
 The first part including the `%I` information tag signifies who wrote the component and where.
-```
+'''
 /*******************************************************************************
 *
 * McStas, neutron ray-tracing package
@@ -30,7 +30,8 @@ The first part including the `%I` information tag signifies who wrote the compon
 * Origin: Risoe
 * Release: McStas 1.6
 *
-'''
+‘''
+
  Next, some descriptive text is added, including the '''%D''' description tag. 
 
 '''
