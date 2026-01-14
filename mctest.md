@@ -35,7 +35,7 @@ mcstas-3.99.99_openacc_1e7_Linux
 mcstas-3.99.99_openacc_5e7_Linux
 ```
 
-A set of useful example one-liners are listed below. 
+A set of useful example one-liners for `mctest` are listed below. 
 * `mctest --testdir=. ` will test all instruments from your current installation, placing output in a folder below the current folder.
 * `mctest --testdir=. -n1e7` does the same but with a higher-than-default statistic of `1e7`
 * `mctest --testdir=. -n1e7 --mpi=2` does the same but runs with 2 `mpi` tasks
