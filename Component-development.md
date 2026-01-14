@@ -11,6 +11,8 @@
 ### Component (unit) testing
 * Write an [[example instrument]]
 
+### Run mctest
+* 
 
 ### Make use of standard tools
 * Run the [[mccode linter]]
