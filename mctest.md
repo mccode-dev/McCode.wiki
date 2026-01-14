@@ -1,4 +1,4 @@
-mctest (mxtest in McXtrace) is a tool to compile and run a set of instruments, e.g. all instruments in the `examples` folder.
+`mctest` (`mxtest` in McXtrace) is a tool to compile and run a set of instruments, e.g. all instruments in the `examples` folder.
 
 ```
 usage: mctest.py [-h] [--ncount NCOUNT] [-n N] [--mpi MPI] [--openacc] [--config [CONFIG]] [--instr [INSTR]] [--comp COMP] [--mccoderoot [MCCODEROOT]] [--testroot [TESTROOT]]
