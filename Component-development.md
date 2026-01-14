@@ -3,6 +3,9 @@
 * Instrument/comp/particle parameter/variable scope, access and their use,<br>see table [[Variables and Scopes]]
 * Tips for [[Writing Components]] <br>(includes an exercise and a walkthrough of Slit.comp)
 
+### Parameter naming and units
+* Please consult and adhere to our [McStas](https://github.com/mccode-dev/McCode/blob/main/mcstas-comps/NOMENCLATURE.md) or [McXtrace](https://github.com/mccode-dev/McCode/blob/main/mcxtrace-comps/NOMENCLATURE.md) standard naming and units of [SI](https://en.wikipedia.org/wiki/International_System_of_Units) and neutron / X-ray standards.
+
 ### In-component documentation
 * Writing a parsable [[mcdoc component header]]
 
