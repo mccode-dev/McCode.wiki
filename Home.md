@@ -16,6 +16,5 @@
 ## Guides for component developers / contributors
 * [[Component development]]
 
-## Developer information
-* [[Build McStas or McXtrace]]
-* [[Supplemental reading]]
+## Information for core developers / contributors
+* [[Core development]] 
