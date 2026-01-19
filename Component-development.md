@@ -7,7 +7,7 @@
 Please consult and adhere to our 
 * [McStas NOMENCLATURE](https://github.com/mccode-dev/McCode/blob/main/mcstas-comps/NOMENCLATURE.md) and units of [SI](https://en.wikipedia.org/wiki/International_System_of_Units) and neutron standard units (wavelengths in Å, energy in meV, cross-sections in barns).
 * [McXtrace NOMENCLATURE](https://github.com/mccode-dev/McCode/blob/main/mcxtrace-comps/NOMENCLATURE) and units of [SI](https://en.wikipedia.org/wiki/International_System_of_Units) and X-ray standard units (wavelengths in Å, energy in keV, cross-sections in barns or some cases 1/m).
-* Please also consult existing components of similar type and choose similar variable names.
+* Inspire from existing components of similar type and choose similar variable names.
 
 ### In-component documentation
 * Writing a parsable [[mcdoc component header]]
