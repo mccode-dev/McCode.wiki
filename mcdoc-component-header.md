@@ -30,6 +30,7 @@ Inspired from Beamstop.comp, with a few additions for completeness:
 * <div class="latex">
 * $\frac{\alpha}{\beta}$
 * </div>
+* Inline use is possible with <span class="latex”>$\theta$</span>.
 *
 * %PAR
 *
@@ -82,6 +83,7 @@ xwidth=0, yheight=0, radius=0)
 * <div class="latex">
 * $\frac{\alpha}{\beta}$
 * </div>
+* Inline use is possible with <span class="latex”>$\theta$</span>.
 ```
 8. Please keep the lines for `SETTING PARAMETERS` free of any comments such as `// a comment`. Put such things within the input parameter lines! <br> An example of a valid parameter line, including all McCode types:
 <pre>SETTING PARAMETERS (par1=1, int par2=0, string par3=“NULL”, vector par4={0,0,0,0})</pre>
