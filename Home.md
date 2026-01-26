@@ -10,11 +10,11 @@
 * [Official McStas website](https://mcstas.org) and [McStas user mailinglist](https://mailman2.mcstas.org/mailman/listinfo/mcstas-users)
 * [Official McXtrace website](https://mcstas.org) and [McXtrace user mailinglist](https://mailman2.mcxtrace.org/mailman/listinfo/mcxtrace-users)
 
-## Guides for end-users
+## 1. Guides for end-users
 * [[Using McStas or McXtrace]]
 
-## Guides for component developers / contributors
-* [[Component development]]
+## 2. Guides for component developers / contributors
+* [[Component development]] (assumes some knowledge section 1. topics)
 
-## Information for core developers / contributors
-* [[Core development]] 
+## 3. Information for core developers / contributors
+* [[Core development]] (assumes some knowledge section 1. and 2. topics)
