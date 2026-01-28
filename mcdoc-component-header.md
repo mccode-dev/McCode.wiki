@@ -92,4 +92,4 @@ xwidth=0, yheight=0, radius=0)
 You may use `mcdoc` with the `—-dir Directory` parameter to build components under `Directory`. Your own component developments / edited components should appear in the `Local components` table at the bottom of the generated `mcdoc` page.
 
 ### If you have issues spelling etc...
-Please run a spell-checker, please use an AI agent etc. Bad spelling or poor writing does not look serious to another McStas/McXtrace user - or leaves work for others that you should have done yourself!
+Please run a spell-checker. Bad spelling or poor writing does not look serious to another McStas/McXtrace user - or leaves work for others that you should have done yourself!
