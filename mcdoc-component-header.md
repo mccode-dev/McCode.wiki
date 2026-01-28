@@ -1,6 +1,6 @@
 ### Example component header
 Inspired from Beamstop.comp, with a few additions for completeness:
-```
+```c
 /*******************************************************************************
 *
 * McStas, neutron ray-tracing package
@@ -79,7 +79,7 @@ xwidth=0, yheight=0, radius=0)
 <pre>* parameter: [unit]  Descriptive information for parameter</pre>
 7. Optionally add links (in `html` syntax) under `%L`
 8. It is possible to include (limited) `LaTeX` formula-syntax in the %D long description, such as:
-```
+```html
 * <div class="latex">
 * $\frac{\alpha}{\beta}$
 * </div>
