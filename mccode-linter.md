@@ -1,4 +1,11 @@
-We recommend to use the `cppcheck` c-linter to help you spot potential problems with your component / instrument code. Examples of potential issues checked for are
+We recommend to use the `cppcheck` c-linter to help you spot potential problems with your component / instrument code. 
+
+If you are running a conda-forge based environment, to get it is as simple is
+`conda install cppcheck`
+
+Afterwards all is set up for use via `mcrun/mctest`
+
+Examples of potential issues checked for are
 * un-initialised variables
 * indications of ‘undefined behaviour’ 
 * missing error-handling in case of failed `malloc()` or `fopen()` calls
