@@ -1,7 +1,7 @@
 ## Requirements for a new test instrument
 For any new component addition to McStas or McXtrace, a corresponding test instrument must be included. Such an instrument should:
 1. Include a parsable mcdoc header with a standard layout - copy from template.instr included here:
-```
+```c
 /*******************************************************************************
 *         McStas instrument definition URL=http://www.mcstas.org
 *
@@ -42,12 +42,12 @@ Fill in the header in a similar way as mentioned in [[mcdoc component header]]
 2. Define a relevant instrument geometry, input-parameters with reasonable defaults to describe a test-scenario for the component.
 
 3. Define an `%Example:` within the `%Description section` of this form 
-```
+```c
 * %Example: inputpar=inputvalue Detector: targetmonitor_I=outputvalue
 ```
 exemplified by this line taken from `PSI_DMC`:
 
-```
+```c
 * %Example: lambda=2.5666 Detector: Detector_I=7.5965E+02
 ```
 The final `outputvalue` is what your instrument will be measured against by the McCode continuous integration (CI)
