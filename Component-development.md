@@ -26,5 +26,9 @@ Please consult and adhere to our
 * Run the [[mccode linter]]
 * If you experience weird crashes it is time for [[Debugging the c-code]]
 
+### Code (indentation) style
+* Please use the utiltity (python-)script `McCode/devel/bin/mccode-clangformat` to format your new component according to the McCode standard
+`./devel/bin/mccode-clangformat --file mcstas-comps/contrib/My_new.comp`
+
 ### A tip for a good workflow
 * We recommend to use the option to [[Build your own McStas or McXtrace via conda‐forge]] directly from your personal fork of [McCode](https://github.com/mccode-dev/McCode). 
