@@ -18,3 +18,12 @@
 
 ## 3. Information for core developers / contributors
 * [[Core development]] (assumes some knowledge section 1. and 2. topics)
+____________
+
+## 4. Migrating from McStas 2.x to 3.x (and McXtrace 1.x to 3.x)
+* [[Overview of differences in "classic McStas McXtrace" and the 3.x versions]]
+* [[McStas/McXtrace 3 and GPU terminology (table)]]
+* [[HOWTO: Modifying a McStas 2 instrument for use under McStas 3]]
+* [[HOWTO: Modifying a McStas 2 component for use under McStas 3]]
+* [[GPU Debugging tips]]
+* [[Using Union in McStas 3.x]]
