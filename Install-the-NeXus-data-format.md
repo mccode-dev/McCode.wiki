@@ -11,24 +11,32 @@ McStas and McXtrace natively support data-output in the NeXus-format provided th
 ### Ubuntu 18.04 LTS
 NeXus can be installed from the command line. (NeXus for other Linux distributions are installed in a similar manner.)
 
-    Search for NeXus
+Search for NeXus
 
+```bash
 $ apt-cache search libnexus
+```
 
-    Install NeXus
+Install NeXus
 
+```bash
 $ sudo apt-get install libnexus0v5 libnexus0-dev
+```
 
 ### Ubuntu 20.04 LTS
 NeXus can be installed from the command line. (NeXus for other Linux distributions are installed in a similar manner.)
 
-    Search for NeXus
+Search for NeXus
 
+```bash
 $ apt-cache search libnexus
+```
 
-    Install NeXus
+Install NeXus
 
+```
 $ apt-get install libnexus1 libnexus-dev
+```
 
 To generate Mantid-oriented output, use mcrun/mxrun --format=NeXus and compile with
 CFLAGS="-g -O2 -lm -DUSE_NEXUS -l NeXus -I/usr/include/nexus"
@@ -36,22 +44,30 @@ CFLAGS="-g -O2 -lm -DUSE_NEXUS -l NeXus -I/usr/include/nexus"
 ## macOS
 NeXus can be obtained from the Homebrew page. Installation is done from the command line.
 
-    Open a browser and go to the webpage https://brew.sh. If brew is installed, then jump to item 3.
-    Follow the install instructions. Type in a terminal:
+Open a browser and go to the webpage https://brew.sh. If brew is installed, then jump to item 3.
+Follow the install instructions. Type in a terminal:
 
+```bash
 $ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
 
-    Ensure homebrew is fully updated
+Ensure homebrew is fully updated
 
+```bash
 $ brew update &&  brew update
+```
 
-    Install hdf5
+Install hdf5
 
+```bash
 $ brew install hdf5
+```
 
-    Build and install nexusformat via the Legacy “science” tap
+Build and install nexusformat via the Legacy “science” tap
 
+```bash
 $ brew install brewsci/science/nexusformat --build-from-source
+```
 
 ## Windows
 The latest binary NeXus installer for Windows can be found at the [McStas](http://downloads.mcstas.org/mcstas-2.4.1/windows/extras/) web site. Download the NeXus file and follow the install instructions.
