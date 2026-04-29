@@ -1,7 +1,7 @@
 ## Linux / macOS
 ### Preparation
 1. Get yourself a conda-environment, we recommend `micromamba`: <br>`"${SHELL}" <(curl -L micro.mamba.pm/install.sh)`
-2. Clone the McCode repo (or your personal fork of it): <br>`git clone https://github.com/McCode/`
+2. Clone the McCode repo (or your personal fork of it): <br>`git clone https://github.com/mccode-dev/McCode/`
 ### Bootstrap conda development environment
 3. Use the in-repo python script to create a YaML file including build- and runtime-dependencies: <br>`python ./devel/bin/mccode-create-conda-yml -n mcstas-dev > mcstas-dev.yml`<br>(Defaults are for `McStas`, use --help for `McXtrace` settings)
 4. Create the environment: <br>`micromamba create -f mcstas-dev.yml`
