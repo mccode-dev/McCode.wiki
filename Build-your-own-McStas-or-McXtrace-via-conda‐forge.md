@@ -4,7 +4,7 @@
 2. Clone the McCode repo (or your personal fork of it): <br>`git clone https://github.com/mccode-dev/McCode/`
 ### Bootstrap conda development environment
 3. Use the in-repo python script to create a YaML file including build- and runtime-dependencies: <br>`python ./devel/bin/mccode-create-conda-yml -n mcstas-dev > mcstas-dev.yml`<br>(Defaults are for `McStas`, use --help for `McXtrace` settings)
-4. Create the environment: <br>`micromamba create -f mcstas-dev.yml`
+4. Create the environment: <br>`micromamba create -f mcstas-dev.yml` (For some conda variants you may need `conda env create...`)
 5. Activate the environment: <br>`micromamba activate mcstas-dev`
 ### Build McStas
 6. Use the in-repo python script to build `McStas` from your current checkout: <br>`python ./devel/bin/mccode-build-conda`<br>(Defaults are for `McStas`, use --help for `McXtrace` settings)
@@ -21,7 +21,7 @@
 7. Clone the McCode repo (or your personal fork of it), allowing symlink-creation in the process: <br>`git clone -c core.symlinks=true https://github.com/mccode-dev/McCode`
 8. Change directory to the git clone `cd McCode`
 9. Use the in-repo python script to create a YaML file including build- and runtime-dependencies: <br>`python .\devel\bin\mccode-create-conda-yml -n mcstas-dev > mcstas-dev.yml`<br>(Defaults are for `McStas`, use --help for `McXtrace` settings)
-10. Create and activate the environment:<br>`micromamba create -f mcstas-dev.yml` followed by `micromamba activate mcstas-dev`
+10. Create and activate the environment:<br>`micromamba create -f mcstas-dev.yml` followed by `micromamba activate mcstas-dev` (For some conda variants you may need `conda env create...`)
 ### Build McStas
 11. Use the in-repo python script to build `McStas` from your current checkout: <br>`python .\devel\bin\mccode-build-conda`<br>(Defaults are for `McStas`, use --help for `McXtrace` settings)
 
