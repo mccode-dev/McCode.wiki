@@ -44,3 +44,28 @@ A set of useful example one-liners for `mctest` are listed below. Output folders
 * `mctest --testdir=. -n1e7 --mpi=2 --local=folder` runs the instruments located within the directory `folder`
 * `mctest --testdir=. -n1e7 --mpi=2 --local=folder --lint` runs the `cppcheck` linter on the instruments located within the directory `folder`
 
+At the end of a completed test, a summary will be printed with overall status - all good:
+```
+Running tests / getting status...
+BNL_H8         :   Display OK (4s)
+BNL_H8         :   5.12    [val: 9.54331e-10 / 9.84026e-10 = 97 %]
+BNL_H8_simple  :   Display OK (2s)
+BNL_H8_simple  :   2.73    [val: 9.6339e-10 / 9.84026e-10 = 98 %]
+======================================
+Overall test result:
+SUCCESS
+```
+
+In the event of errors this is indicated in the summary in this style:
+```
+Running tests / getting status...
+BNL_H8         :   NO COMPILE
+BNL_H8_CRASH   :   Display FAILED (2s)
+BNL_H8_CRASH   :   3.41    [val: -1 / 9.84026e-10 = -101623331091 %] + !! RUNTIME FAILURE - see run_stdout_1.txt !!  <--- BIG DISCREPANCY??
+BNL_H8_simple  :   Display OK (2s)
+BNL_H8_simple  :   1.50    [val: 0.0 / 9.84026e-10 = 0 %] <--- BIG DISCREPANCY??
+======================================
+Overall test result:
+FAILED! One or more tests errored (1 compile errs / 1 runtime errs / 2 values off)
+```
+(`BNL_H8` had a coding error introduced, `BNL_H8_CRASH` had an `exit(-1)` in initialise introduced and `BNL_H8_simple` runs but produces data that are numerically off i.e.`=0`)
