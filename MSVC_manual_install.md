@@ -1,0 +1,2 @@
+1. Get Visual Studio (e.g. the Community edition) via the Windows store <br><img width="750" alt="Windows-store-get-VS" src="https://github.com/user-attachments/assets/ecd13ec7-8283-46f7-8f57-6dfdf544b124" /><br>and run the "Visual Studio Installer".
+2. Within the installer, select and install "Desktop development with C++" and select `C++/CLI support`, `MSVC v142 - VS 2019` and later build tools for x64/x86 <br><img width="750" alt="MSVC-selection" src="https://github.com/user-attachments/assets/66a35f85-555a-4e70-8f19-7718ff3653ca" />
