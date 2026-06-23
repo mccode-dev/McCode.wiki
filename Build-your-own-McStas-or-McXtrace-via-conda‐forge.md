@@ -11,7 +11,7 @@
 
 ## Windows 10 and later
 ### Preparation
-1. Use the McCode MSVC injector script [install_msvc_for_conda.bat](https://github.com/mccode-dev/McCode/blob/main/INSTALL-McStas/Windows/install_msvc_for_conda.bat) for setting up Visual Studio. (If installing fails, you may try manually using this local guide)
+1. Use the McCode MSVC injector script [install_msvc_for_conda.bat](https://github.com/mccode-dev/McCode/blob/main/INSTALL-McStas/Windows/install_msvc_for_conda.bat) for setting up Visual Studio. (If installing fails, you may try manually using [this local guide](MSVC_manual_install))
 2. Enable "Developer Mode" in Windows: <br><img width="750" alt="Developer-mode" src="https://github.com/user-attachments/assets/df1cecf5-be04-4c12-bda2-4d531be9a58a" />
 3. Start `cmd.exe` and get a `conda` system (we recommend using micromamba):<br>`curl -L -o micromamba.exe https://github.com/mamba-org/micromamba-releases/releases/latest/download/micromamba-win-64`
 4. Set up to initialise cmd.exe for micromamba:<br>`micromamba.exe shell init --shell cmd.exe`<br>(If prompted, our recommendation is to enable long path support)
