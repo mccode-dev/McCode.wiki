@@ -12,6 +12,7 @@
 
 ## 1. Guides for end-users
 * [[Using McStas or McXtrace]]
+* [[McCode tool cheat-sheet]]
 
 ## 2. Guides for component developers / contributors
 * [[Component development]] (assumes some knowledge section 1. topics)
