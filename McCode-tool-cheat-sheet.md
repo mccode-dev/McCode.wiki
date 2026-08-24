@@ -15,8 +15,8 @@ a dash, e.g. `mcplot-html` / `mxplot-html`.
 | Page | Covers |
 |---|---|
 | [Code generators](codegen.md) | `mcstas`/`mcxtrace`, `mcstas-pygen`/`mcxtrace-pygen`, `mcstas-jupylab`/`mcxtrace-jupylab` |
-| [mcgui](mcgui.md) | `mcgui` / `mxgui` |
-| [mcrun](mcrun.md) | `mcrun` / `mxrun` |
+| [mcgui](mcgui_wiki.md) | `mcgui` / `mxgui` |
+| [mcrun](mcrun_wiki.md) | `mcrun` / `mxrun` |
 | [mcplot family](mcplot.md) | `mcplot` / `mxplot`, `mcplotdiff` / `mxplotdiff`, `mccoplot` / `mxcoplot` — html / matplotlib / pyqtgraph / matlab variants |
 | [mcdisplay family](mcdisplay.md) | `mcdisplay` / `mxdisplay` — pyqtgraph (default) / matplotlib / webgl / webgl-classic / cad / matlab variants |
 | [mctest family](mctest.md) | `mctest` / `mxtest`, `mcviewtest` / `mxviewtest` |
