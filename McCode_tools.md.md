@@ -1,7 +1,5 @@
 # McStas / McXtrace User Tools Cheat Sheet
 
-See also [[tools README.md]](tools/README.md)
-
 Source: `McCode/tools/Python` (plus `McCode/tools/matlab` for the legacy Matlab/Octave/iFit variants)
 
 **Naming convention:** almost everything named `mc<something>` on the McStas
