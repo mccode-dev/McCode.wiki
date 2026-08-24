@@ -59,4 +59,4 @@ A convenience wrapper around `mcstas-pygen`/`mcxtrace-pygen`: converts the given
 | `INSTR` | the `.instr` file to convert and open in a new Jupyter Lab notebook |
 
 ---
-[&larr; back to overview](README.md)
+[&larr; back to overview](McCode_tools.md)
