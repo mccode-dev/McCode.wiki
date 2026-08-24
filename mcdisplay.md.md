@@ -1,4 +1,4 @@
-[&larr; back to overview](README.md)
+[&larr; back to overview](McCode_tools.md)
 
 # mcdisplay family
 
@@ -98,4 +98,4 @@ A second, older implementation living under `tools/matlab` as a bash wrapper aro
 *(`-m`/`-o`/`-h` are wrapper-level flags and must come first; the export-format flags and `--inspect` are forwarded as-is to the underlying `.m` script.)*
 
 ---
-[&larr; back to overview](README.md)
+[&larr; back to overview](McCode_tools.md)
