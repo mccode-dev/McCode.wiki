@@ -74,4 +74,4 @@ in help text, and the McStas-only `-g`/`--gravitation` flag, differ).
 | `--meta-list` / `--meta-defined` / `--meta-type` / `--meta-data` | query component metadata |
 
 ---
-[&larr; back to overview](README.md)
+[&larr; back to overview](McCode_tools.md)
