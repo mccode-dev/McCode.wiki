@@ -1,4 +1,4 @@
-[&larr; back to main wiki page](/wiki)
+[&larr; back to main wiki page](wiki)
 # McStas / McXtrace INSTRUMENT grammar
 
 This is one of two companion cheat sheets: this file covers `.instr` **instrument**
@@ -520,4 +520,4 @@ written against, predates the current McStas/McXtrace.
 * `01_Advanced_grammar.pptx` (uploaded slide deck) — cross-checked, gaps noted in §17.
 
 See also: `McStas_McXtrace_COMPONENT_Grammar.md` ([`COMPONENT grammar`](COMPONENT_Grammar.md), `.comp` grammar).
-[&larr; back to main wiki page](/wiki)
+[&larr; back to main wiki page](wiki)
