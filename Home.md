@@ -14,14 +14,18 @@
 * [[Using McStas or McXtrace]]
 * [McCode tool cheat-sheet](McCode_tools.md)
 
-## 2. Guides for component developers / contributors
+## 2. McCode grammar
+* [Instrument grammar](INSTRUMENT_Grammar.md)
+* [Component grammar](Component_Grammar.md)
+
+## 3. Guides for component developers / contributors
 * [[Component development]] (assumes some knowledge section 1. topics)
 
-## 3. Information for core developers / contributors
+## 4. Information for core developers / contributors
 * [[Core development]] (assumes some knowledge section 1. and 2. topics)
 ____________
 
-## 4. Migrating from McStas 2.x to 3.x (and McXtrace 1.x to 3.x)
+## 5. Migrating from McStas 2.x to 3.x (and McXtrace 1.x to 3.x)
 * [[Overview of differences in "classic McStas McXtrace" and the 3.x versions]]
 * [[McStas/McXtrace 3 and GPU terminology (table)]]
 * [[HOWTO: Modifying a McStas 2 instrument for use under McStas 3]]
