@@ -1,2 +1,2 @@
-The image below illustrates how the McStas (and McXtrace) codes are layered, including how users, developers and code generation mechanism interact with the various layers of code. The image is also available here: http://doc.mccode.org/Fig1_mcstas_structure.png
-![](https://doc.mccode.org/Fig1_mcstas_structure.png)
+The image below illustrates how the McStas (and McXtrace) codes are layered, including how users, developers and code generation mechanism interact with the various layers of code. The image is also available here: https://doc.mccode.org/Fig1_mcstas_structure.png
+![Illustration](https://doc.mccode.org/Fig1_mcstas_structure.png)
